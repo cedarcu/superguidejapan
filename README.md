@@ -67,6 +67,22 @@ entry records the going rate so you can prioritise.
 | Agoda / Booking / Rakuten Travel | Hotels & ryokan | 2–7% of stay |
 | Transfers / luggage / insurance | Arrival essentials | insurance ~10–20%, and recurs |
 
+**Shoppers audience** (`shop.html`) — 16 placements:
+
+| Programme | Category | Note |
+|---|---|---|
+| Rakuten Ichiba | everything | Widest authentic-goods catalogue; fill this first |
+| Amazon Japan | everything | Fastest international shipping |
+| ZenMarket / Buyee | proxy buying | Required for Yahoo! Auctions, Mercari, workshop sites |
+| Etsy | kintsugi, vintage kimono | Japanese artisans selling direct in English |
+| Category keys | dolls, tea, kintsugi, katana, kimono, washi, Chiikawa, knives | Point at a marketplace category page or a specialist retailer |
+
+Filling just `rakutenichiba` and `amazonjp` makes most of the shop page clickable,
+because the category keys can point at category pages on those same marketplaces.
+
+Seasonality matters here: Hina dolls sell in January–February only (Hinamatsuri is
+3 March), and shincha sells in spring. Plan those two pushes around the calendar.
+
 Apply to Viator and GetYourGuide first — they pay roughly double the ticket platforms
 on a much larger average order.
 
@@ -112,6 +128,19 @@ comparison table explaining which platform to use for what.
 
 To add a provider: add a key to `affiliates` in `js/config.js`, then reference it as
 `href="#yourkey"` anywhere in the HTML. No other wiring is needed.
+
+### The shop hub
+
+`shop.html` sells authentic Japanese goods. The buying guidance *is* the conversion
+mechanism: readers are nervous about fakes and about shipping, so each category leads
+with how to identify a genuine piece before it links anywhere.
+
+Two sections are deliberately cautious and should stay that way:
+
+- **Katana.** Iaito, modern shinken and antique nihonto have different legal status,
+  and antiques need a Japanese export permit. The page says so before the buy button.
+- **Kintsugi.** Beginner kits are usually synthetic resin and not food safe. Saying so
+  prevents the returns and complaints that would otherwise follow.
 
 ### Adding a guide
 

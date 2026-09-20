@@ -164,6 +164,94 @@ window.SGJ_CONFIG = {
       label: 'Travel insurance',
       url: '',          // TODO: SafetyWing / World Nomads / HeyMondo link
       payout: '~10–20% of premium, and it recurs monthly on nomad policies.'
+    },
+
+    /* --- Marketplaces & proxy buying services (see shop.html) -------
+     * These carry almost everything. Fill these four first: they make
+     * every product category on the shop page clickable at once. */
+    rakutenichiba: {
+      label: 'Rakuten Ichiba',
+      url: '',          // TODO: Rakuten Affiliate (Rakuten Ichiba) link
+      payout: '~2–4% of order. The widest authentic-Japanese-goods catalogue anywhere.'
+    },
+    amazonjp: {
+      label: 'Amazon Japan',
+      url: '',          // TODO: Amazon Associates JP tracking link
+      payout: '~2–8% by category. Fastest international shipping of the marketplaces.'
+    },
+    zenmarket: {
+      label: 'ZenMarket',
+      url: '',          // TODO
+      payout: 'Per-order fee share. Needed for shops that refuse overseas cards.'
+    },
+    buyee: {
+      label: 'Buyee',
+      url: '',          // TODO
+      payout: 'Per-order commission. The default proxy for Yahoo! Auctions and Mercari.'
+    },
+    etsy: {
+      label: 'Etsy',
+      url: '',          // TODO
+      payout: '~4% of order. Best for kintsugi kits and vintage kimono from small sellers.'
+    },
+
+    /* --- Product categories ----------------------------------------
+     * Point each at a category or search page on whichever marketplace
+     * you prefer, or at a specialist retailer's own affiliate programme. */
+    hinadoll: {
+      label: 'Hina dolls (Iwatsuki)',
+      url: '',          // TODO: Iwatsuki doll maker or Rakuten category link
+      payout: 'Very high order value (¥30,000–300,000+). Strictly seasonal: Jan–Feb.'
+    },
+    kimekomi: {
+      label: 'Kimekomi & kokeshi dolls',
+      url: '',          // TODO
+      payout: 'Sells year-round, unlike Hina dolls. Good gift-season traffic.'
+    },
+    shincha: {
+      label: 'Shincha & matcha (Chiran, Kagoshima)',
+      url: '',          // TODO: Chiran-cha producer or Rakuten tea category
+      payout: 'Low order value but genuinely repeat-purchase — the best LTV on this page.'
+    },
+    teaware: {
+      label: 'Teaware',
+      url: '',          // TODO
+      payout: 'Natural attach-on to any tea order.'
+    },
+    kintsugi: {
+      label: 'Kintsugi kits & restored ware',
+      url: '',          // TODO: Etsy / Rakuten kintsugi kit link
+      payout: 'Strong impulse category, and the craft has broad appeal beyond Japan buyers.'
+    },
+    katana: {
+      label: 'Katana, iaito & budo equipment',
+      url: '',          // TODO: Tozando / Seido or similar budo retailer
+      payout: 'High order value. Read the legal note on shop.html before promoting.'
+    },
+    kimono: {
+      label: 'Kimono & yukata',
+      url: '',          // TODO
+      payout: 'Vintage converts better than new — lower price, no sizing anxiety.'
+    },
+    washi: {
+      label: 'Washi paper & stationery',
+      url: '',          // TODO
+      payout: 'Small orders, but stationery buyers come back often.'
+    },
+    chiikawa: {
+      label: 'Chiikawa & character goods',
+      url: '',          // TODO: Amazon JP / Tokyo Otaku Mode / proxy search link
+      payout: 'Highest search volume of any category here. Young audience, small baskets.'
+    },
+    japanbrands: {
+      label: 'Rare Japanese brands',
+      url: '',          // TODO
+      payout: 'Knives, denim, pens, skincare. High intent, high order value.'
+    },
+    knives: {
+      label: 'Japanese kitchen knives',
+      url: '',          // TODO: Seki / Sakai knife retailer
+      payout: '¥15,000–80,000 typical. One of the best-converting gift categories.'
     }
   },
 

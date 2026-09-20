@@ -57,8 +57,9 @@
         <span class="text-red-600 font-extrabold text-xl sm:text-2xl tracking-tight">SuperGuide<span class="text-slate-900">Japan</span></span>
       </a>
 
-      <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-600">
+      <nav class="hidden md:flex items-center gap-5 text-sm font-medium text-slate-600">
         <a href="travel.html" class="hover:text-red-600 transition" data-i18n="nav-travel">Travel</a>
+        <a href="shop.html" class="hover:text-red-600 transition" data-i18n="nav-shop">Shop</a>
         <a href="index.html#hub-a" class="hover:text-red-600 transition" data-i18n="nav-living">Living in Japan</a>
         <a href="index.html#hubs" class="hover:text-red-600 transition" data-i18n="nav-guides">Guides</a>
         <a href="services.html" class="hover:text-red-600 transition" data-i18n="nav-services">Services</a>
@@ -74,6 +75,18 @@
         </select>
         <a href="services.html" class="hidden sm:inline-block bg-red-600 text-white text-sm font-semibold px-4 py-2 rounded-lg hover:bg-red-700 transition">Get Help</a>
       </div>
+    </div>
+  
+    <!-- Mobile nav: below md the desktop nav is hidden, so without this the
+         Travel and Shop pages are unreachable except from the footer. -->
+    <div class="md:hidden border-t border-slate-200 bg-white">
+      <nav class="flex gap-1 overflow-x-auto px-3 py-2 text-sm font-medium text-slate-600 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+        <a href="travel.html" class="shrink-0 px-3 py-1.5 rounded-lg hover:bg-slate-100 hover:text-red-600 transition" data-i18n="nav-travel">Travel</a>
+        <a href="shop.html" class="shrink-0 px-3 py-1.5 rounded-lg hover:bg-slate-100 hover:text-red-600 transition" data-i18n="nav-shop">Shop</a>
+        <a href="index.html#hub-a" class="shrink-0 px-3 py-1.5 rounded-lg hover:bg-slate-100 hover:text-red-600 transition" data-i18n="nav-living">Living in Japan</a>
+        <a href="index.html#hubs" class="shrink-0 px-3 py-1.5 rounded-lg hover:bg-slate-100 hover:text-red-600 transition" data-i18n="nav-guides">Guides</a>
+        <a href="services.html" class="shrink-0 px-3 py-1.5 rounded-lg hover:bg-slate-100 hover:text-red-600 transition" data-i18n="nav-services">Services</a>
+      </nav>
     </div>
   </header>
 <!-- Hero Section -->
@@ -201,6 +214,30 @@
       </div>
     </section>
 
+    <!-- Shop hub: authentic crafts, the highest order values on the site. -->
+    <section id="hub-shop" class="mb-16">
+      <div class="bg-white border-2 border-slate-200 rounded-3xl p-8 sm:p-12 shadow-sm">
+        <div class="flex flex-col lg:flex-row lg:items-center gap-8">
+          <div class="flex-1">
+            <div class="inline-block bg-red-50 text-red-700 text-xs font-bold uppercase tracking-wide px-3 py-1 rounded-full mb-4">Authentic crafts</div>
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900">Shop the real thing</h2>
+            <p class="mt-3 text-slate-600 max-w-2xl">Hina dolls from Iwatsuki, shincha from Chiran, kintsugi, kimono, washi, iaito and Chiikawa goods — with the authenticity checks that separate a workshop piece from a factory copy, and how to get it shipped.</p>
+            <div class="mt-5 flex flex-wrap gap-2 text-sm">
+              <span class="bg-slate-100 text-slate-700 px-3 py-1.5 rounded-lg">🎎 Hina dolls</span>
+              <span class="bg-slate-100 text-slate-700 px-3 py-1.5 rounded-lg">🍵 Shincha &amp; matcha</span>
+              <span class="bg-slate-100 text-slate-700 px-3 py-1.5 rounded-lg">🏺 Kintsugi</span>
+              <span class="bg-slate-100 text-slate-700 px-3 py-1.5 rounded-lg">👘 Kimono</span>
+              <span class="bg-slate-100 text-slate-700 px-3 py-1.5 rounded-lg">🔪 Knives</span>
+              <span class="bg-slate-100 text-slate-700 px-3 py-1.5 rounded-lg">🐹 Chiikawa</span>
+            </div>
+          </div>
+          <div class="shrink-0">
+            <a href="shop.html" class="inline-block bg-slate-900 text-white font-bold px-8 py-4 rounded-xl hover:bg-slate-800 transition shadow-md">Open the shop →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- Hub C: Explore Japan (Top 10 Travel Guides) -->
     <section id="hub-c" class="mb-16">
       <div class="mb-8">
@@ -297,6 +334,7 @@
           <p class="font-bold text-slate-900 mb-3">Super Guide Japan</p>
           <ul class="space-y-2 text-slate-600">
             <li><a href="travel.html" class="hover:text-red-600">Book Travel</a></li>
+            <li><a href="shop.html" class="hover:text-red-600">Shop Authentic Japan</a></li>
             <li><a href="services.html" class="hover:text-red-600">Services &amp; Pricing</a></li>
             <li><a href="about.html" class="hover:text-red-600">About Us</a></li>
             <li><a href="privacy-policy.html" class="hover:text-red-600">Privacy &amp; Disclosures</a></li>

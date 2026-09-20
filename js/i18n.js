@@ -36,6 +36,9 @@ const translations = {
     "hub-d-desc": "Top 10 Anime Movies, Documentaries, and Legendary Artists",
 
     // Added: services, newsletter, nav
+    "nav-shop": "Shop",
+    "shop-title": "Shop Authentic Japan",
+    "shop-desc": "Hina dolls from Iwatsuki, shincha from Chiran, kintsugi, kimono, washi and knives — where to buy the real thing, how to tell it from a copy, and how to get it shipped to you.",
     "cta-travel": "Book Tours & Tickets",
     "nav-travel": "Travel",
     "travel-title": "Book Your Japan Trip",
@@ -92,6 +95,9 @@ const translations = {
     "hub-d-desc": "トップ10アニメ映画、ドキュメンタリー、伝説のアーティスト",
 
     // Added: services, newsletter, nav
+    "nav-shop": "ショップ",
+    "shop-title": "本物の日本を買う",
+    "shop-desc": "岩槻の雛人形、知覧の新茶、金継ぎ、着物、和紙、包丁 — 本物をどこで買うか、偽物との見分け方、そして海外への発送方法をご紹介します。",
     "cta-travel": "ツアー・チケットを予約",
     "nav-travel": "旅行予約",
     "travel-title": "日本旅行を予約する",
@@ -148,6 +154,9 @@ const translations = {
     "hub-d-desc": "शीर्ष 10 एनिमे चलचित्र, वृत्तचित्र र दिग्गज कलाकारहरू",
 
     // Added: services, newsletter, nav
+    "nav-shop": "पसल",
+    "shop-title": "प्रामाणिक जापानी सामान किन्नुहोस्",
+    "shop-desc": "इवात्सुकीका हिना पुतली, चिरानको शिन्चा, किन्त्सुगी, किमोनो, वाशी र चक्कु — साँचो सामान कहाँ किन्ने, नक्कलीबाट कसरी छुट्याउने, र आफ्नो देशसम्म कसरी पठाउने।",
     "cta-travel": "टुर र टिकट बुक गर्नुहोस्",
     "nav-travel": "यात्रा बुकिङ",
     "travel-title": "आफ्नो जापान यात्रा बुक गर्नुहोस्",
@@ -204,6 +213,9 @@ const translations = {
     "hub-d-desc": "शीर्ष 10 एनीमे फिल्में, वृत्तचित्र, और महान कलाकार",
 
     // Added: services, newsletter, nav
+    "nav-shop": "शॉप",
+    "shop-title": "असली जापानी सामान खरीदें",
+    "shop-desc": "इवात्सुकी की हिना गुड़ियाँ, चिरान की शिंचा, किंत्सुगी, किमोनो, वाशी और चाकू — असली सामान कहाँ से खरीदें, नक़ल को कैसे पहचानें, और उसे अपने देश कैसे मँगवाएँ।",
     "cta-travel": "टूर और टिकट बुक करें",
     "nav-travel": "यात्रा बुकिंग",
     "travel-title": "अपनी जापान यात्रा बुक करें",

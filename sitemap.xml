@@ -19,6 +19,15 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://superguidejapan.com/travel.html?lang=hi"/>
   </url>
   <url>
+    <loc>https://superguidejapan.com/shop.html</loc>
+    <lastmod>2026-09-20</lastmod>
+    <priority>0.95</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://superguidejapan.com/shop.html?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://superguidejapan.com/shop.html?lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="ne" href="https://superguidejapan.com/shop.html?lang=ne"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://superguidejapan.com/shop.html?lang=hi"/>
+  </url>
+  <url>
     <loc>https://superguidejapan.com/services.html</loc>
     <lastmod>2026-09-20</lastmod>
     <priority>0.90</priority>
