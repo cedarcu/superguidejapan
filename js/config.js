@@ -48,7 +48,7 @@ window.SGJ_CONFIG = {
    * Set either one (or both). Empty = no script loaded, no cookies.
    * ---------------------------------------------------------------- */
   analytics: {
-    ga4: '',            // TODO: 'G-XXXXXXXXXX'
+    ga4: 'G-NFWMGZ1FYY',
     plausible: ''       // TODO: 'superguidejapan.com'  (cookieless, no consent banner needed)
   },
 
