@@ -40,6 +40,10 @@ forms: { endpoint: 'https://script.google.com/macros/s/AKfy.../exec' }
 
 That single endpoint serves both the consultation form and the newsletter.
 
+Note the quota: a free `gmail.com` account sends 100 emails/day, which is about 50
+submissions in the default mode or ~99 in digest mode. Leads are always written to
+the sheet even if email sending fails, so the cap never costs you one.
+
 *Alternative:* leave `endpoint` empty and set `forms.consultation` /
 `forms.newsletter` to [Formspree](https://formspree.io) endpoints instead. Simpler
 to set up, but no auto-reply and no spreadsheet.

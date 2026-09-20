@@ -19,7 +19,7 @@ window.SGJ_CONFIG = {
    * Leave a value empty ('') and its button disappears automatically.
    * ---------------------------------------------------------------- */
   contact: {
-    email: 'hello@superguidejapan.com',      // TODO: real inbox
+    email: 'superguidejapan@gmail.com',      // shown publicly in the footer
     phone: '',                                // TODO: e.g. '+81-3-1234-5678'
     whatsapp: '',                             // TODO: digits only, e.g. '819012345678'
     line: '',                                 // TODO: LINE official account URL

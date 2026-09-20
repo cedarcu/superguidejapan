@@ -19,11 +19,24 @@
 /* ====================== CONFIG — EDIT THIS ====================== */
 var CONFIG = {
   // Where you want to be notified of new enquiries.
-  notifyEmail: 'hello@superguidejapan.com',
+  notifyEmail: 'superguidejapan@gmail.com',
 
   // The name and reply-to address the visitor sees on the auto-reply.
   fromName: 'Super Guide Japan',
-  replyTo: 'hello@superguidejapan.com',
+  replyTo: 'superguidejapan@gmail.com',
+
+  // How you want to hear about new submissions.
+  //
+  //   'instant' — an email per submission. Costs 2 emails per lead.
+  //   'digest'  — one summary email a day. Costs 1 email per lead, so it
+  //               roughly doubles how many you can take on a free Gmail
+  //               account. Requires the daily trigger (see README).
+  //   'off'     — no notification; watch the spreadsheet yourself.
+  //
+  // A free gmail.com account can send 100 emails a day. Workspace allows
+  // 1,500. Rows are always written to the sheet regardless of the quota,
+  // so a lead is never lost even if email sending fails.
+  notifyMode: 'instant',
 
   // Only accept posts from your own site. Leave [] to accept anything
   // (useful while testing from a local server).
@@ -97,8 +110,15 @@ function doPost(e) {
       lock.releaseLock();
     }
 
-    notifyOwner(kind, data, email);
-    if (CONFIG.autoReply) sendAutoReply(kind, data, email);
+    // The row is already saved. From here nothing is allowed to throw:
+    // a quota error must not tell the visitor their message failed, or
+    // they will submit again and you will answer the same lead twice.
+    if (CONFIG.notifyMode === 'instant') {
+      safely('notifyOwner', function () { notifyOwner(kind, data, email); });
+    }
+    if (CONFIG.autoReply) {
+      safely('sendAutoReply', function () { sendAutoReply(kind, data, email); });
+    }
 
     return json({ ok: true });
 
@@ -173,6 +193,13 @@ function isDuplicate(kind, email) {
 
 function notifyOwner(kind, data, email) {
   if (!CONFIG.notifyEmail) return;
+
+  // Protect the visitor-facing auto-replies when the daily quota runs low.
+  if (quotaLeft() <= QUOTA_RESERVE) {
+    logError(new Error('notifyOwner skipped: daily email quota nearly exhausted ('
+      + quotaLeft() + ' left). The lead is in the sheet.'), null);
+    return;
+  }
 
   var subject = kind === 'newsletter'
     ? 'New newsletter signup'
@@ -335,6 +362,34 @@ var REPLIES = {
  * Helpers
  * ------------------------------------------------------------- */
 
+/**
+ * Runs fn, swallowing and logging any failure. Used for email sending,
+ * which must never break a submission that is already recorded.
+ */
+function safely(label, fn) {
+  try {
+    fn();
+  } catch (err) {
+    logError(new Error(label + ': ' + (err && err.message || err)), null);
+  }
+}
+
+/**
+ * Free Gmail allows 100 emails a day, Workspace 1,500. Below the reserve
+ * we stop sending owner notifications — the sheet already has the lead —
+ * and keep the remaining quota for visitor auto-replies, which are the
+ * ones someone is actually waiting on.
+ */
+var QUOTA_RESERVE = 10;
+
+function quotaLeft() {
+  try {
+    return MailApp.getRemainingDailyQuota();
+  } catch (err) {
+    return 0;
+  }
+}
+
 function json(obj) {
   return ContentService.createTextOutput(JSON.stringify(obj))
     .setMimeType(ContentService.MimeType.JSON);
@@ -375,6 +430,84 @@ function logError(err, e) {
 
 
 /* ---------------------------------------------------------------
+ * Daily digest
+ *
+ * One summary email a day instead of one per submission. Halves the
+ * email cost per lead, which matters on a free gmail.com account.
+ *
+ * To use: set CONFIG.notifyMode to 'digest', then in the Apps Script
+ * editor go to Triggers (the clock icon) and add:
+ *     function: sendDailyDigest
+ *     event source: Time-driven
+ *     type: Day timer, at whatever hour suits you.
+ * ------------------------------------------------------------- */
+
+function sendDailyDigest() {
+  var since = new Date(Date.now() - 24 * 60 * 60 * 1000);
+  var consultations = rowsSince('consultation', since);
+  var subscribers = rowsSince('newsletter', since);
+
+  if (!consultations.length && !subscribers.length) return;   // stay quiet
+
+  var html = '<div style="font-family:system-ui,-apple-system,sans-serif;max-width:680px">'
+    + '<h2 style="margin:0 0 4px">Super Guide Japan — last 24 hours</h2>'
+    + '<p style="color:#64748b;margin:0 0 20px">'
+    + consultations.length + ' consultation request(s), '
+    + subscribers.length + ' newsletter signup(s).</p>';
+
+  if (consultations.length) {
+    html += '<h3 style="margin:22px 0 8px">Consultation requests</h3>';
+    consultations.forEach(function (r) {
+      // Columns: Timestamp, Name, Email, Phone, Visa, Service, Message, Lang, Page
+      html += '<div style="border:1px solid #e2e8f0;border-radius:10px;padding:14px;'
+        + 'margin-bottom:10px;font-size:14px">'
+        + '<strong>' + escapeHtml(r[1] || '(no name)') + '</strong> &lt;'
+        + '<a href="mailto:' + encodeURI(String(r[2])) + '">' + escapeHtml(String(r[2])) + '</a>&gt;'
+        + '<div style="color:#64748b;margin:4px 0">' + escapeHtml(String(r[5] || ''))
+        + ' · ' + escapeHtml(String(r[4] || 'visa not given'))
+        + ' · ' + escapeHtml(String(r[7] || 'en')) + '</div>'
+        + '<div style="margin-top:6px">' + escapeHtml(String(r[6] || '')).slice(0, 400) + '</div>'
+        + '</div>';
+    });
+  }
+
+  if (subscribers.length) {
+    html += '<h3 style="margin:22px 0 8px">New subscribers</h3><ul style="font-size:14px">';
+    subscribers.forEach(function (r) {
+      html += '<li>' + escapeHtml(String(r[1])) + ' <span style="color:#64748b">('
+        + escapeHtml(String(r[2] || 'en')) + ')</span></li>';
+    });
+    html += '</ul>';
+  }
+
+  html += '<p style="margin-top:24px"><a href="' + SpreadsheetApp.getActiveSpreadsheet().getUrl()
+    + '" style="color:#dc2626">Open the spreadsheet →</a></p></div>';
+
+  safely('sendDailyDigest', function () {
+    MailApp.sendEmail({
+      to: CONFIG.notifyEmail,
+      subject: 'Super Guide Japan: ' + consultations.length + ' request(s), '
+               + subscribers.length + ' signup(s)',
+      htmlBody: html,
+      name: CONFIG.fromName
+    });
+  });
+}
+
+function rowsSince(kind, since) {
+  var sheet = sheetFor(kind);
+  var last = sheet.getLastRow();
+  if (last < 2) return [];
+
+  var width = COLUMNS[kind].length;
+  var values = sheet.getRange(2, 1, last - 1, width).getValues();
+  return values.filter(function (r) {
+    return r[0] instanceof Date && r[0] >= since;
+  });
+}
+
+
+/* ---------------------------------------------------------------
  * Run these manually from the Apps Script editor.
  * ------------------------------------------------------------- */
 
@@ -397,6 +530,17 @@ function sendTestEmails() {
   sendAutoReply('consultation', sample, CONFIG.notifyEmail);
   sendAutoReply('newsletter', { lang: 'en' }, CONFIG.notifyEmail);
   SpreadsheetApp.getActiveSpreadsheet().toast('Three test emails sent to ' + CONFIG.notifyEmail);
+}
+
+/** Prints how many emails you can still send today. */
+function checkEmailQuota() {
+  var left = MailApp.getRemainingDailyQuota();
+  var msg = left + ' emails left today. At 2 per submission that is about '
+    + Math.floor(left / 2) + ' more enquiries in \'instant\' mode, or '
+    + left + ' in \'digest\' mode.';
+  SpreadsheetApp.getActiveSpreadsheet().toast(msg, 'Email quota', 15);
+  console.log(msg);
+  return left;
 }
 
 /** Writes one fake row to each sheet so you can confirm the columns. */

@@ -34,13 +34,21 @@ Go to [sheets.new](https://sheets.new) and name it something like
 In the spreadsheet: **Extensions → Apps Script**. Delete whatever is in
 `Code.gs` and paste in the contents of [`Code.gs`](Code.gs) from this folder.
 
-**3. Edit the CONFIG block** at the top of the script:
+**3. Edit the CONFIG block** at the top of the script.
+
+It already points at `superguidejapan@gmail.com`, so if you are signed in as that
+account there is nothing to change:
 
 ```js
-notifyEmail: 'you@yourdomain.com',   // where new enquiries are emailed
-fromName:    'Super Guide Japan',    // name on the auto-reply
-replyTo:     'you@yourdomain.com',   // where visitor replies go
+notifyEmail: 'superguidejapan@gmail.com',   // where new enquiries are emailed
+fromName:    'Super Guide Japan',           // name on the auto-reply
+replyTo:     'superguidejapan@gmail.com',   // where visitor replies go
+notifyMode:  'instant',                     // or 'digest' — see quota below
 ```
+
+Do all of this while signed in as `superguidejapan@gmail.com`. Whichever account
+owns the script is the one that sends the mail, and it cannot be changed later
+without redeploying.
 
 Leave `allowedOrigins` as-is for production. To test from `localhost`, set it to
 `[]` temporarily.
@@ -104,19 +112,65 @@ filter already applied.
 `Language` tells you which market each lead came from, and `Page` tells you which
 guide produced it. Both are worth watching: they say where to write next.
 
-## Gotchas
+## Email quota on a free Gmail account
 
-- **Email quota.** Consumer Gmail allows 100 recipients/day, Google Workspace
-  1,500. Each submission sends two emails (you + the visitor), so a consumer
-  account tops out around 50 submissions a day.
+A free `gmail.com` account can send **100 emails a day** (Workspace allows 1,500).
+This is the one real constraint of this setup, so it is worth understanding.
+
+| Mode | Emails per submission | Submissions per day |
+|---|---|---|
+| `instant` | 2 (you + the visitor) | ~50 |
+| `digest` | 1 (the visitor only) | ~99 |
+| `off` | 1 (the visitor only) | ~99 |
+
+**Rows are always written to the sheet, whatever happens to the email.** If the
+quota runs out mid-day the submission still succeeds, the visitor still sees the
+confirmation, and the failure is logged to the `Errors` tab. A lead is never lost
+because of the quota — worth knowing, because the naive version of this script
+returns an error to the visitor, who then submits again.
+
+Below 10 remaining emails the script stops sending *your* notifications and saves
+the rest for visitor auto-replies, on the grounds that the lead is already in the
+sheet but the visitor is actually waiting on a reply.
+
+**Switching to digest mode** roughly doubles capacity. Set
+`notifyMode: 'digest'`, then in the Apps Script editor open **Triggers** (clock
+icon) → **Add trigger** → function `sendDailyDigest`, source **Time-driven**,
+type **Day timer**. You get one summary email a day listing every request and
+signup; the spreadsheet remains the live view.
+
+Run `checkEmailQuota()` from the editor at any time to see what is left.
+
+If you outgrow 100/day, a Google Workspace account on your own domain raises it to
+1,500 and lets you send from `hello@superguidejapan.com`.
+
+## Gotchas
 - **Redeploy after editing.** Changes to the script do not go live until you
   **Deploy → Manage deployments → ✏️ → Version: New version → Deploy**. Keeping
   the same deployment keeps the same URL.
-- **Auto-replies can land in spam** early on, because they are sent by Apps
-  Script rather than your mail server. If this matters, set up
-  [SPF and DKIM](https://support.google.com/a/answer/174124) on your domain.
+- **Deliverability is fine on a Gmail account.** Mail goes out through Google's
+  own infrastructure from a real `gmail.com` address, which is already
+  authenticated — you do not need to configure SPF or DKIM. (That only becomes a
+  concern if you later send from a custom domain.)
+- **Everything sends from `superguidejapan@gmail.com`.** Apps Script cannot
+  forge a different sender. If you want replies to show a domain address, add it
+  in Gmail under Settings → Accounts → *Send mail as*, verify it, then set
+  `replyTo` to that address.
 - **The honeypot handles most bots.** If spam still gets through, add reCAPTCHA
   or switch `allowedOrigins` to your domain only.
+
+## Changing the script safely
+
+`Code.gs` has a local test suite that runs the script against a stubbed Apps
+Script runtime — no Google account needed:
+
+```bash
+node google-apps-script/test/run.js
+```
+
+It covers submissions in each language, validation, the honeypot, the duplicate
+guard, quota exhaustion and digest mode. Run it after editing `Code.gs` and
+before redeploying.
 
 ## If you really want a literal Google Form
 
