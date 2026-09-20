@@ -72,6 +72,13 @@
 
     Array.prototype.forEach.call(anchors, function (a) {
       var key = a.getAttribute('href').slice(1);
+
+      // A real section on this page always wins. Without this, a key that
+      // happens to share a name with a section id (#furusato is both an
+      // affiliate partner and a heading on earn.html) would have its
+      // in-page jump link rewritten or stripped.
+      if (document.getElementById(key)) return;
+
       var entry = AFF[key];
       if (!entry) return;               // a real on-page anchor like #hub-a
 

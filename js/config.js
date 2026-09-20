@@ -259,6 +259,162 @@ window.SGJ_CONFIG = {
       label: 'Japanese kitchen knives',
       url: '',          // TODO: Seki / Sakai knife retailer
       payout: '¥15,000–80,000 typical. One of the best-converting gift categories.'
+    },
+
+    /* --- AI tools & online courses (see learn.html) ------------------ */
+    claudeai: {
+      label: 'Claude',
+      url: '',          // TODO: Anthropic referral / affiliate link if available
+      payout: 'Check current programme availability before promoting.'
+    },
+    chatgpt: {
+      label: 'ChatGPT',
+      url: '',          // TODO
+      payout: 'No public affiliate programme at time of writing — link plain if so.'
+    },
+    perplexity: {
+      label: 'Perplexity',
+      url: '',          // TODO
+      payout: 'Referral credit per signup.'
+    },
+    notionai: {
+      label: 'Notion',
+      url: '',          // TODO
+      payout: '~$10 per paid signup, plus recurring on some plans.'
+    },
+    deepl: {
+      label: 'DeepL',
+      url: '',          // TODO
+      payout: 'Recurring on Pro subscriptions. Strong fit for the Japan audience.'
+    },
+    grammarly: {
+      label: 'Grammarly',
+      url: '',          // TODO
+      payout: '~$20 per paid conversion.'
+    },
+    coursera: {
+      label: 'Coursera',
+      url: '',          // TODO
+      payout: '10–45% of course or subscription value.'
+    },
+    udemy: {
+      label: 'Udemy',
+      url: '',          // TODO
+      payout: '~10–15%. Frequent sales convert well.'
+    },
+
+    /* --- Japanese language learning (see learn.html) ----------------- */
+    wanikani: {
+      label: 'WaniKani',
+      url: '',          // TODO
+      payout: 'Subscription. Lifetime plan is a large one-off order value.'
+    },
+    bunpro: {
+      label: 'Bunpro',
+      url: '',          // TODO
+      payout: 'Recurring subscription.'
+    },
+    italki: {
+      label: 'italki',
+      url: '',          // TODO
+      payout: '~$10 per student who books a first lesson. Reliable converter.'
+    },
+    preply: {
+      label: 'Preply',
+      url: '',          // TODO
+      payout: 'Up to ~$100 per acquired student — highest payout on the Learn page.'
+    },
+    japanesepod: {
+      label: 'JapanesePod101',
+      url: '',          // TODO: Innovative Language affiliate
+      payout: '~30–50% of subscription. Long-running programme.'
+    },
+    gogonihon: {
+      label: 'Go! Go! Nihon',
+      url: '',          // TODO: language school placement partner link
+      payout: 'Per enrolled student — the highest value here, and it feeds your visa services.'
+    },
+    jlptbooks: {
+      label: 'JLPT textbooks',
+      url: '',          // TODO: Amazon JP / Rakuten textbook category
+      payout: 'Small but very steady, and it peaks twice a year before the exams.'
+    },
+
+    /* --- Points, cashback & side income (see earn.html) -------------- */
+    hapitas: {
+      label: 'Hapitas',
+      url: '',          // TODO: point site referral link
+      payout: 'Referral share of what your referees earn — compounds over time.'
+    },
+    moppy: {
+      label: 'Moppy',
+      url: '',          // TODO
+      payout: 'Referral bonus plus a share of referee earnings.'
+    },
+    chobirich: {
+      label: 'Chobirich',
+      url: '',          // TODO
+      payout: 'Referral bonus.'
+    },
+    mercard: {
+      label: 'Mercard (Mercari Card)',
+      url: '',          // TODO: Mercari / Mercard referral
+      payout: 'Per approved card. Popular with the resale and second-hand audience.'
+    },
+    paypaycard: {
+      label: 'PayPay Card',
+      url: '',          // TODO
+      payout: 'Per approved card. Pairs with PayPay QR payments.'
+    },
+    eposcard: {
+      label: 'Epos Card',
+      url: '',          // TODO
+      payout: 'Per approved card. Known for being approachable for new residents.'
+    },
+    simnorikae: {
+      label: 'SIM switching (MNP) deals',
+      url: '',          // TODO: comparison or carrier campaign link
+      payout: 'Carrier MNP campaigns pay well and the audience switches yearly.'
+    },
+    rakutenmobile: {
+      label: 'Rakuten Mobile',
+      url: '',          // TODO
+      payout: 'Per line activated, often several thousand points.'
+    },
+    mvno: {
+      label: 'Budget MVNOs (IIJmio, mineo)',
+      url: '',          // TODO
+      payout: 'Per line. Lower payout than the majors but easier approval.'
+    },
+    furusatosites: {
+      label: 'Furusato nozei',
+      url: '',          // TODO: Rakuten Furusato / Satofull / Furunavi
+      payout: 'Percentage of a large basket. Peaks hard every December.'
+    },
+    rakutensec: {
+      label: 'Rakuten Securities',
+      url: '',          // TODO
+      payout: 'Per funded account. See the disclaimer on earn.html.'
+    },
+    sbisec: {
+      label: 'SBI Securities',
+      url: '',          // TODO
+      payout: 'Per funded account. See the disclaimer on earn.html.'
+    },
+    ubereats: {
+      label: 'Uber Eats courier',
+      url: '',          // TODO: courier referral link
+      payout: 'Per activated courier. Check the visa note before promoting.'
+    },
+    crowdworks: {
+      label: 'CrowdWorks',
+      url: '',          // TODO
+      payout: 'Per registered worker.'
+    },
+    macromill: {
+      label: 'Macromill surveys',
+      url: '',          // TODO
+      payout: 'Per registered panellist.'
     }
   },
 

@@ -36,6 +36,12 @@ const translations = {
     "hub-d-desc": "Top 10 Anime Movies, Documentaries, and Legendary Artists",
 
     // Added: services, newsletter, nav
+    "nav-learn": "Learn",
+    "nav-earn": "Earn",
+    "learn-title": "Learn Japanese & Work Smarter",
+    "learn-desc": "The tools that actually move you from “I can read hiragana” to passing JLPT and holding a meeting — plus the AI tools worth paying for when Japanese is not your first language.",
+    "earn-title": "Earn Points & Cashback in Japan",
+    "earn-desc": "Japan runs on points. Done properly, poi-katsu is worth ¥100,000–300,000 a year for an ordinary household — and most of it is money you were going to spend anyway.",
     "nav-shop": "Shop",
     "shop-title": "Shop Authentic Japan",
     "shop-desc": "Hina dolls from Iwatsuki, shincha from Chiran, kintsugi, kimono, washi and knives — where to buy the real thing, how to tell it from a copy, and how to get it shipped to you.",
@@ -95,6 +101,12 @@ const translations = {
     "hub-d-desc": "トップ10アニメ映画、ドキュメンタリー、伝説のアーティスト",
 
     // Added: services, newsletter, nav
+    "nav-learn": "学ぶ",
+    "nav-earn": "稼ぐ",
+    "learn-title": "日本語を学び、賢く働く",
+    "learn-desc": "「ひらがなが読める」段階からJLPT合格、そして会議で話せるレベルへ。日本語が母語でない人にこそ価値のあるAIツールもあわせて紹介します。",
+    "earn-title": "日本でポイント・キャッシュバックを貯める",
+    "earn-desc": "日本はポイント社会です。ポイ活を正しく行えば、一般的な家庭で年間10万〜30万円相当になります。しかもその大半は、もともと使う予定だったお金から生まれるものです。",
     "nav-shop": "ショップ",
     "shop-title": "本物の日本を買う",
     "shop-desc": "岩槻の雛人形、知覧の新茶、金継ぎ、着物、和紙、包丁 — 本物をどこで買うか、偽物との見分け方、そして海外への発送方法をご紹介します。",
@@ -154,6 +166,12 @@ const translations = {
     "hub-d-desc": "शीर्ष 10 एनिमे चलचित्र, वृत्तचित्र र दिग्गज कलाकारहरू",
 
     // Added: services, newsletter, nav
+    "nav-learn": "सिक्नुहोस्",
+    "nav-earn": "कमाउनुहोस्",
+    "learn-title": "जापानी सिक्नुहोस्, चलाखीसँग काम गर्नुहोस्",
+    "learn-desc": "“हिरागाना पढ्न सक्छु” भन्ने अवस्थाबाट JLPT पास गर्ने र बैठकमा बोल्न सक्ने स्तरसम्म पुर्‍याउने साधनहरू — साथै जापानी मातृभाषा नभएकाहरूका लागि उपयोगी AI उपकरणहरू।",
+    "earn-title": "जापानमा पोइन्ट र क्यासब्याक कमाउनुहोस्",
+    "earn-desc": "जापान पोइन्टमा चल्छ। सही तरिकाले पोइ-कात्सु गर्दा सामान्य परिवारका लागि वार्षिक १ लाखदेखि ३ लाख येनसम्म हुन्छ — र त्यसको धेरैजसो तपाईंले जसरी पनि खर्च गर्ने पैसाबाटै आउँछ।",
     "nav-shop": "पसल",
     "shop-title": "प्रामाणिक जापानी सामान किन्नुहोस्",
     "shop-desc": "इवात्सुकीका हिना पुतली, चिरानको शिन्चा, किन्त्सुगी, किमोनो, वाशी र चक्कु — साँचो सामान कहाँ किन्ने, नक्कलीबाट कसरी छुट्याउने, र आफ्नो देशसम्म कसरी पठाउने।",
@@ -213,6 +231,12 @@ const translations = {
     "hub-d-desc": "शीर्ष 10 एनीमे फिल्में, वृत्तचित्र, और महान कलाकार",
 
     // Added: services, newsletter, nav
+    "nav-learn": "सीखें",
+    "nav-earn": "कमाएँ",
+    "learn-title": "जापानी सीखें, समझदारी से काम करें",
+    "learn-desc": "“मैं हिरागाना पढ़ लेता हूँ” से JLPT पास करने और मीटिंग में बात करने तक पहुँचाने वाले साधन — साथ ही वे AI टूल जो तब काम आते हैं जब जापानी आपकी पहली भाषा नहीं है।",
+    "earn-title": "जापान में पॉइंट और कैशबैक कमाएँ",
+    "earn-desc": "जापान पॉइंट पर चलता है। सही ढंग से किया जाए तो पोइ-कात्सु एक सामान्य परिवार के लिए सालाना ¥1,00,000–3,00,000 का होता है — और इसका ज़्यादातर हिस्सा उसी पैसे से आता है जो आप वैसे भी खर्च करने वाले थे।",
     "nav-shop": "शॉप",
     "shop-title": "असली जापानी सामान खरीदें",
     "shop-desc": "इवात्सुकी की हिना गुड़ियाँ, चिरान की शिंचा, किंत्सुगी, किमोनो, वाशी और चाकू — असली सामान कहाँ से खरीदें, नक़ल को कैसे पहचानें, और उसे अपने देश कैसे मँगवाएँ।",

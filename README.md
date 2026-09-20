@@ -100,6 +100,27 @@ because the category keys can point at category pages on those same marketplaces
 Seasonality matters here: Hina dolls sell in January–February only (Hinamatsuri is
 3 March), and shincha sells in spring. Plan those two pushes around the calendar.
 
+**Learners audience** (`learn.html`) — 15 placements:
+
+| Programme | Note |
+|---|---|
+| Preply / italki | Tutors. Preply pays up to ~$100 per acquired student — the highest on the site |
+| Go! Go! Nihon | Language school placement; feeds straight into your visa services |
+| WaniKani / Bunpro / JapanesePod101 | Subscriptions, so they recur |
+| DeepL / Claude / Perplexity / Notion / Grammarly | AI tools; DeepL fits this audience best |
+| Coursera / Udemy | 10–45% of course value |
+
+**Earners audience** (`earn.html`) — 16 placements, and the highest intent on the site:
+
+| Programme | Note |
+|---|---|
+| Furusato nozei | Large baskets, and December is the whole season |
+| Rakuten / Mercard / PayPay / Epos cards | Per approved card — the best per-conversion payout |
+| SIM switching (MNP), Rakuten Mobile, MVNOs | Carrier campaigns; the audience switches yearly |
+| Hapitas / Moppy / Chobirich | Point sites pay a share of referee earnings, so they compound |
+| Uber Eats / CrowdWorks / Macromill | Side income; see the visa note on the page |
+| Rakuten / SBI Securities | Account bonuses only — the page carries a not-financial-advice disclaimer |
+
 Apply to Viator and GetYourGuide first — they pay roughly double the ticket platforms
 on a much larger average order.
 
@@ -159,6 +180,23 @@ Two sections are deliberately cautious and should stay that way:
   and antiques need a Japanese export permit. The page says so before the buy button.
 - **Kintsugi.** Beginner kits are usually synthetic resin and not food safe. Saying so
   prevents the returns and complaints that would otherwise follow.
+
+### Learn and Earn hubs
+
+`learn.html` covers Japanese study platforms, tutors, schools and AI tools.
+`earn.html` covers the Japanese points economy — furusato nozei, credit cards,
+SIM switching, point sites and side income.
+
+Three things on these pages are deliberate and should stay:
+
+- **`earn.html` warns against applying for several credit cards at once.** We are
+  paid per approval, so the incentive runs the other way; a cluster of
+  applications gets you auto-rejected for about six months.
+- **The side-income section leads with visa rules**, because student and
+  dependent visa holders need permission before any paid work. Point earning is
+  not work and is called out as unaffected.
+- **The brokerage entries carry a not-financial-advice disclaimer** and point only
+  at the signup bonus.
 
 ### Adding a guide
 

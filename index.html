@@ -57,10 +57,11 @@
         <span class="text-red-600 font-extrabold text-xl sm:text-2xl tracking-tight">SuperGuide<span class="text-slate-900">Japan</span></span>
       </a>
 
-      <nav class="hidden md:flex items-center gap-5 text-sm font-medium text-slate-600">
+      <nav class="hidden lg:flex items-center gap-5 text-sm font-medium text-slate-600">
         <a href="travel.html" class="hover:text-red-600 transition" data-i18n="nav-travel">Travel</a>
         <a href="shop.html" class="hover:text-red-600 transition" data-i18n="nav-shop">Shop</a>
-        <a href="index.html#hub-a" class="hover:text-red-600 transition" data-i18n="nav-living">Living in Japan</a>
+        <a href="learn.html" class="hover:text-red-600 transition" data-i18n="nav-learn">Learn</a>
+        <a href="earn.html" class="hover:text-red-600 transition" data-i18n="nav-earn">Earn</a>
         <a href="index.html#hubs" class="hover:text-red-600 transition" data-i18n="nav-guides">Guides</a>
         <a href="services.html" class="hover:text-red-600 transition" data-i18n="nav-services">Services</a>
       </nav>
@@ -77,12 +78,14 @@
       </div>
     </div>
   
-    <!-- Mobile nav: below md the desktop nav is hidden, so without this the
-         Travel and Shop pages are unreachable except from the footer. -->
-    <div class="md:hidden border-t border-slate-200 bg-white">
+    <!-- Mobile nav: the desktop bar is hidden below lg, so without this
+         the revenue pages are unreachable except from the footer. -->
+    <div class="lg:hidden border-t border-slate-200 bg-white">
       <nav class="flex gap-1 overflow-x-auto px-3 py-2 text-sm font-medium text-slate-600 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
         <a href="travel.html" class="shrink-0 px-3 py-1.5 rounded-lg hover:bg-slate-100 hover:text-red-600 transition" data-i18n="nav-travel">Travel</a>
         <a href="shop.html" class="shrink-0 px-3 py-1.5 rounded-lg hover:bg-slate-100 hover:text-red-600 transition" data-i18n="nav-shop">Shop</a>
+        <a href="learn.html" class="shrink-0 px-3 py-1.5 rounded-lg hover:bg-slate-100 hover:text-red-600 transition" data-i18n="nav-learn">Learn</a>
+        <a href="earn.html" class="shrink-0 px-3 py-1.5 rounded-lg hover:bg-slate-100 hover:text-red-600 transition" data-i18n="nav-earn">Earn</a>
         <a href="index.html#hub-a" class="shrink-0 px-3 py-1.5 rounded-lg hover:bg-slate-100 hover:text-red-600 transition" data-i18n="nav-living">Living in Japan</a>
         <a href="index.html#hubs" class="shrink-0 px-3 py-1.5 rounded-lg hover:bg-slate-100 hover:text-red-600 transition" data-i18n="nav-guides">Guides</a>
         <a href="services.html" class="shrink-0 px-3 py-1.5 rounded-lg hover:bg-slate-100 hover:text-red-600 transition" data-i18n="nav-services">Services</a>
@@ -238,6 +241,33 @@
       </div>
     </section>
 
+    <!-- Learn & Earn: the two hubs aimed at residents rather than visitors. -->
+    <section id="hub-learn-earn" class="mb-16 grid md:grid-cols-2 gap-6">
+      <div class="bg-white border-2 border-slate-200 rounded-3xl p-8 shadow-sm flex flex-col">
+        <div class="inline-block self-start bg-blue-50 text-blue-700 text-xs font-bold uppercase tracking-wide px-3 py-1 rounded-full mb-4">Learn</div>
+        <h2 class="text-2xl font-extrabold text-slate-900">Japanese &amp; AI tools</h2>
+        <p class="mt-3 text-slate-600 flex-1">WaniKani, Bunpro, italki and language schools — plus the AI tools that make reading a Japanese contract or tax letter survivable.</p>
+        <div class="mt-5 flex flex-wrap gap-2 text-sm">
+          <span class="bg-slate-100 text-slate-700 px-3 py-1.5 rounded-lg">🈶 JLPT prep</span>
+          <span class="bg-slate-100 text-slate-700 px-3 py-1.5 rounded-lg">💬 Tutors</span>
+          <span class="bg-slate-100 text-slate-700 px-3 py-1.5 rounded-lg">🤖 AI tools</span>
+        </div>
+        <a href="learn.html" class="mt-6 inline-block self-start bg-slate-900 text-white font-bold px-7 py-3 rounded-xl hover:bg-slate-800 transition">Start learning →</a>
+      </div>
+
+      <div class="bg-white border-2 border-slate-200 rounded-3xl p-8 shadow-sm flex flex-col">
+        <div class="inline-block self-start bg-green-50 text-green-700 text-xs font-bold uppercase tracking-wide px-3 py-1 rounded-full mb-4">Earn</div>
+        <h2 class="text-2xl font-extrabold text-slate-900">Points &amp; cashback</h2>
+        <p class="mt-3 text-slate-600 flex-1">Poi-katsu done properly: furusato nozei, the right credit card, SIM switching campaigns and point sites — worth six figures of yen a year.</p>
+        <div class="mt-5 flex flex-wrap gap-2 text-sm">
+          <span class="bg-slate-100 text-slate-700 px-3 py-1.5 rounded-lg">🎁 Furusato nozei</span>
+          <span class="bg-slate-100 text-slate-700 px-3 py-1.5 rounded-lg">💳 Cards</span>
+          <span class="bg-slate-100 text-slate-700 px-3 py-1.5 rounded-lg">📶 SIM 乗り換え</span>
+        </div>
+        <a href="earn.html" class="mt-6 inline-block self-start bg-green-700 text-white font-bold px-7 py-3 rounded-xl hover:bg-green-800 transition">Start earning →</a>
+      </div>
+    </section>
+
     <!-- Hub C: Explore Japan (Top 10 Travel Guides) -->
     <section id="hub-c" class="mb-16">
       <div class="mb-8">
@@ -335,6 +365,8 @@
           <ul class="space-y-2 text-slate-600">
             <li><a href="travel.html" class="hover:text-red-600">Book Travel</a></li>
             <li><a href="shop.html" class="hover:text-red-600">Shop Authentic Japan</a></li>
+            <li><a href="learn.html" class="hover:text-red-600">Learn Japanese &amp; AI</a></li>
+            <li><a href="earn.html" class="hover:text-red-600">Earn Points &amp; Cashback</a></li>
             <li><a href="services.html" class="hover:text-red-600">Services &amp; Pricing</a></li>
             <li><a href="about.html" class="hover:text-red-600">About Us</a></li>
             <li><a href="privacy-policy.html" class="hover:text-red-600">Privacy &amp; Disclosures</a></li>
