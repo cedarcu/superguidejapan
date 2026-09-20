@@ -35,6 +35,20 @@ const translations = {
     "hub-d-title": "Japanese Culture & Anime",
     "hub-d-desc": "Top 10 Anime Movies, Documentaries, and Legendary Artists",
 
+    // Added: services, newsletter, nav
+    "nav-services": "Services",
+    "nav-guides": "Guides",
+    "nav-pricing": "Pricing",
+    "news-title": "Get the free Japan Arrival Checklist",
+    "news-desc": "The 30 things to sort out in your first two weeks — visa, bank, SIM, city hall, rubbish rules. One email, no spam.",
+    "news-placeholder": "your@email.com",
+    "news-button": "Send me the checklist",
+    "svc-title": "Professional Services & Consultation",
+    "svc-desc": "Expert help for foreigners navigating Japan's administrative, legal and professional systems. Transparent fixed prices — no hourly surprises.",
+    "svc-book": "Book this service",
+    "svc-from": "from",
+    "form-title": "Request a Consultation",
+    "form-submit": "Submit Request",
     // Footer
     "footer-rights": "© 2026 superguidejapan.com. All rights reserved.",
     "footer-disclaimer": "Independent guide. Not affiliated with JR Group or Japan National Tourism Organization."
@@ -73,6 +87,20 @@ const translations = {
     "hub-d-title": "日本の文化とアニメ",
     "hub-d-desc": "トップ10アニメ映画、ドキュメンタリー、伝説のアーティスト",
 
+    // Added: services, newsletter, nav
+    "nav-services": "サービス",
+    "nav-guides": "ガイド",
+    "nav-pricing": "料金",
+    "news-title": "無料の「日本到着チェックリスト」を入手",
+    "news-desc": "最初の2週間で片付けるべき30項目 — ビザ、銀行、SIM、市役所、ゴミ出しルール。メール1通のみ、スパムなし。",
+    "news-placeholder": "your@email.com",
+    "news-button": "チェックリストを送る",
+    "svc-title": "専門サービス＆相談",
+    "svc-desc": "日本の行政・法務・就職の手続きに悩む外国人のための専門サポート。明朗な固定料金で、追加請求はありません。",
+    "svc-book": "このサービスを予約",
+    "svc-from": "〜から",
+    "form-title": "相談を申し込む",
+    "form-submit": "送信する",
     // Footer
     "footer-rights": "© 2026 superguidejapan.com. 無断複写・転載を禁じます。",
     "footer-disclaimer": "独立したガイド。JRグループや日本政府観光局とは提携していません。"
@@ -111,6 +139,20 @@ const translations = {
     "hub-d-title": "जापानी संस्कृति र एनिमे",
     "hub-d-desc": "शीर्ष 10 एनिमे चलचित्र, वृत्तचित्र र दिग्गज कलाकारहरू",
 
+    // Added: services, newsletter, nav
+    "nav-services": "सेवाहरू",
+    "nav-guides": "गाइडहरू",
+    "nav-pricing": "मूल्य",
+    "news-title": "निःशुल्क जापान आगमन चेकलिस्ट प्राप्त गर्नुहोस्",
+    "news-desc": "पहिलो दुई हप्तामा मिलाउनुपर्ने ३० कुरा — भिसा, बैंक, सिम, सिटी हल, फोहोर नियम। एउटै इमेल, स्प्याम छैन।",
+    "news-placeholder": "your@email.com",
+    "news-button": "मलाई चेकलिस्ट पठाउनुहोस्",
+    "svc-title": "व्यावसायिक सेवाहरू र परामर्श",
+    "svc-desc": "जापानको प्रशासनिक, कानुनी र व्यावसायिक प्रणाली बुझ्न विदेशीहरूका लागि विशेषज्ञ सहयोग। पारदर्शी निश्चित मूल्य — लुकेको शुल्क छैन।",
+    "svc-book": "यो सेवा बुक गर्नुहोस्",
+    "svc-from": "बाट",
+    "form-title": "परामर्शको लागि अनुरोध",
+    "form-submit": "अनुरोध पठाउनुहोस्",
     // Footer
     "footer-rights": "© 2026 superguidejapan.com. सबै अधिकार सुरक्षित।",
     "footer-disclaimer": "स्वतन्त्र गाइड। JR समूह वा जापान राष्ट्रिय पर्यटन संगठनसँग सम्बद्ध छैन।"
@@ -149,41 +191,77 @@ const translations = {
     "hub-d-title": "जापानी संस्कृति और एनीमे",
     "hub-d-desc": "शीर्ष 10 एनीमे फिल्में, वृत्तचित्र, और महान कलाकार",
 
+    // Added: services, newsletter, nav
+    "nav-services": "सेवाएँ",
+    "nav-guides": "गाइड",
+    "nav-pricing": "मूल्य",
+    "news-title": "मुफ़्त जापान अराइवल चेकलिस्ट पाएँ",
+    "news-desc": "पहले दो हफ़्तों में निपटाने वाली 30 चीज़ें — वीज़ा, बैंक, सिम, सिटी हॉल, कचरा नियम। एक ईमेल, कोई स्पैम नहीं।",
+    "news-placeholder": "your@email.com",
+    "news-button": "मुझे चेकलिस्ट भेजें",
+    "svc-title": "पेशेवर सेवाएँ और परामर्श",
+    "svc-desc": "जापान की प्रशासनिक, कानूनी और पेशेवर प्रणालियों को समझने में विदेशियों के लिए विशेषज्ञ सहायता। पारदर्शी निश्चित मूल्य — कोई छिपा शुल्क नहीं।",
+    "svc-book": "यह सेवा बुक करें",
+    "svc-from": "से",
+    "form-title": "परामर्श का अनुरोध",
+    "form-submit": "अनुरोध भेजें",
     // Footer
     "footer-rights": "© 2026 superguidejapan.com. सर्वाधिकार सुरक्षित।",
     "footer-disclaimer": "स्वतंत्र गाइड। जेआर ग्रुप या जापान राष्ट्रीय पर्यटन संगठन से संबद्ध नहीं।"
   }
 };
 
-function changeLanguage(lang) {
-  if (!translations[lang]) return;
-  localStorage.setItem('sgj_lang', lang);
+const RTL_LANGS = [];
 
-  // Update select dropdown if it exists
+function changeLanguage(lang) {
+  if (!translations[lang]) lang = 'en';
+  try { localStorage.setItem('sgj_lang', lang); } catch (e) { /* private mode */ }
+
+  // Tell browsers and search engines which language is actually rendered.
+  document.documentElement.lang = lang;
+  document.documentElement.dir = RTL_LANGS.indexOf(lang) === -1 ? 'ltr' : 'rtl';
+
   const select = document.getElementById('lang-select');
   if (select) select.value = lang;
 
+  const dict = translations[lang];
   document.querySelectorAll('[data-i18n]').forEach(el => {
     const key = el.getAttribute('data-i18n');
-    if (translations[lang][key]) {
-      // Check if it's an input/textarea with placeholder or a normal element
-      if (el.tagName === 'INPUT' || el.tagName === 'TEXTAREA') {
-        el.placeholder = translations[lang][key];
-      } else {
-        el.innerHTML = translations[lang][key];
-      }
+    const value = dict[key];
+    if (value === undefined) return;
+
+    // textContent, not innerHTML: translations are data, and one stray
+    // '<' in a future string should never become markup.
+    if (el.tagName === 'INPUT' || el.tagName === 'TEXTAREA') {
+      el.placeholder = value;
+    } else {
+      el.textContent = value;
     }
   });
+
+  if (typeof window.sgjTrack === 'function') {
+    window.sgjTrack('language_change', { lang: lang });
+  }
+}
+
+function detectLanguage() {
+  let saved = null;
+  try { saved = localStorage.getItem('sgj_lang'); } catch (e) { /* ignore */ }
+  if (saved && translations[saved]) return saved;
+
+  // ?lang=ne wins over the browser default, so links can be shared per-language.
+  const param = new URLSearchParams(location.search).get('lang');
+  if (param && translations[param]) return param;
+
+  const browser = (navigator.language || 'en').slice(0, 2).toLowerCase();
+  return translations[browser] ? browser : 'en';
 }
 
 document.addEventListener('DOMContentLoaded', () => {
-  const savedLang = localStorage.getItem('sgj_lang') || 'en';
-  changeLanguage(savedLang);
+  changeLanguage(detectLanguage());
 
   const select = document.getElementById('lang-select');
   if (select) {
-    select.addEventListener('change', (e) => {
-      changeLanguage(e.target.value);
-    });
+    select.addEventListener('change', (e) => changeLanguage(e.target.value));
   }
 });
