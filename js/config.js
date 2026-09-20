@@ -117,6 +117,53 @@ window.SGJ_CONFIG = {
       label: 'JR Pass',
       url: '',          // TODO: JRPass.com / Klook rail partner link
       payout: '~3–5% of a ¥50,000 pass — high average order value.'
+    },
+
+    /* --- Tours, activities & travel booking (see travel.html) ------- */
+    his: {
+      label: 'HIS Visit Japan',
+      url: '',          // TODO: hisvisitjapan.com affiliate / partner link
+      payout: 'Japan-based agency with its own inbound tours. Best margins on multi-day packages.'
+    },
+    tripcom: {
+      label: 'Trip.com',
+      url: '',          // TODO: Trip.com affiliate link
+      payout: '~2–4% hotels, ~1–2% flights. The only partner here that also sells Shinkansen seats.'
+    },
+    viator: {
+      label: 'Viator',
+      url: '',          // TODO: Viator / TripAdvisor partner link
+      payout: '~8% of tour value — the highest rate of any activity partner.'
+    },
+    getyourguide: {
+      label: 'GetYourGuide',
+      url: '',          // TODO
+      payout: '~8% of booking. Strong English-language guided tours.'
+    },
+    veltra: {
+      label: 'Veltra',
+      url: '',          // TODO
+      payout: '~3–6%. Japan-based, best coverage of rural and niche experiences.'
+    },
+    rakutentravel: {
+      label: 'Rakuten Travel',
+      url: '',          // TODO
+      payout: '~2–4% of stay. Best inventory for traditional ryokan.'
+    },
+    airporttransfer: {
+      label: 'Airport transfer',
+      url: '',          // TODO: Klook / KKday airport transfer deep link
+      payout: 'High intent, books early. Deep-link straight to the Japan transfer page.'
+    },
+    luggage: {
+      label: 'Luggage delivery',
+      url: '',          // TODO: Klook / Yamato takuhaibin partner link
+      payout: 'Low value per order but very high conversion from arrival guides.'
+    },
+    insurance: {
+      label: 'Travel insurance',
+      url: '',          // TODO: SafetyWing / World Nomads / HeyMondo link
+      payout: '~10–20% of premium, and it recurs monthly on nomad policies.'
     }
   },
 

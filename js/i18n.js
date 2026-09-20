@@ -36,6 +36,10 @@ const translations = {
     "hub-d-desc": "Top 10 Anime Movies, Documentaries, and Legendary Artists",
 
     // Added: services, newsletter, nav
+    "cta-travel": "Book Tours & Tickets",
+    "nav-travel": "Travel",
+    "travel-title": "Book Your Japan Trip",
+    "travel-desc": "We compare the booking platforms that actually work well in Japan, and point you at the right one for each part of your trip. Prices are the same as going direct.",
     "nav-services": "Services",
     "nav-guides": "Guides",
     "nav-pricing": "Pricing",
@@ -88,6 +92,10 @@ const translations = {
     "hub-d-desc": "トップ10アニメ映画、ドキュメンタリー、伝説のアーティスト",
 
     // Added: services, newsletter, nav
+    "cta-travel": "ツアー・チケットを予約",
+    "nav-travel": "旅行予約",
+    "travel-title": "日本旅行を予約する",
+    "travel-desc": "日本で実際に使いやすい予約サイトを比較し、旅程の各場面に最適なサービスをご案内します。料金は公式サイトから直接予約する場合と同じです。",
     "nav-services": "サービス",
     "nav-guides": "ガイド",
     "nav-pricing": "料金",
@@ -140,6 +148,10 @@ const translations = {
     "hub-d-desc": "शीर्ष 10 एनिमे चलचित्र, वृत्तचित्र र दिग्गज कलाकारहरू",
 
     // Added: services, newsletter, nav
+    "cta-travel": "टुर र टिकट बुक गर्नुहोस्",
+    "nav-travel": "यात्रा बुकिङ",
+    "travel-title": "आफ्नो जापान यात्रा बुक गर्नुहोस्",
+    "travel-desc": "जापानमा साँच्चै राम्रोसँग काम गर्ने बुकिङ प्लेटफर्महरू हामी तुलना गर्छौं, र तपाईंको यात्राको हरेक भागका लागि सही विकल्प सुझाउँछौं। मूल्य सिधै बुक गर्दा जत्तिकै हो।",
     "nav-services": "सेवाहरू",
     "nav-guides": "गाइडहरू",
     "nav-pricing": "मूल्य",
@@ -192,6 +204,10 @@ const translations = {
     "hub-d-desc": "शीर्ष 10 एनीमे फिल्में, वृत्तचित्र, और महान कलाकार",
 
     // Added: services, newsletter, nav
+    "cta-travel": "टूर और टिकट बुक करें",
+    "nav-travel": "यात्रा बुकिंग",
+    "travel-title": "अपनी जापान यात्रा बुक करें",
+    "travel-desc": "हम उन बुकिंग प्लेटफ़ॉर्म की तुलना करते हैं जो जापान में वाकई अच्छे से काम करते हैं, और आपकी यात्रा के हर हिस्से के लिए सही विकल्प बताते हैं। क़ीमत सीधे बुक करने जितनी ही रहती है।",
     "nav-services": "सेवाएँ",
     "nav-guides": "गाइड",
     "nav-pricing": "मूल्य",

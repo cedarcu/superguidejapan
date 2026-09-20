@@ -46,13 +46,29 @@ as much per year as 15 affiliate card signups.
 Apply to these, then paste each URL into `affiliates.*.url`. The `payout` note on each
 entry records the going rate so you can prioritise.
 
+**Residents audience** (guides):
+
 | Programme | Where it earns | Indicative payout |
 |---|---|---|
 | Rakuten Card | `rakuten-card-points-guide.html`, homepage | ¥3,000–8,000 / approved card |
 | Wise | visa costs, housing, banking guides | £10–50 / first transfer |
-| Airalo / Ubigi (eSIM) | SIM & banking guide | 10–15% of order |
-| Klook / KKday | theme parks, must-visit spots | 2–8% of booking |
-| Agoda / Booking.com | budget hotels & onsen | 4–7% of stay |
+| Airalo / Ubigi (eSIM) | SIM & banking guide, travel hub | 10–15% of order |
+
+**Travellers audience** (`travel.html`) — 25 placements across 15 partners:
+
+| Programme | Section | Indicative payout |
+|---|---|---|
+| Viator / GetYourGuide | Tours & day trips | ~8% of tour value (highest rate) |
+| HIS Visit Japan | Tours & day trips | Japan-based agency, own-operated tours |
+| Veltra | Tours & day trips | ~3–6%, rural coverage |
+| Klook / KKday | Attraction tickets | 2–8% of booking |
+| Trip.com | Flights, Shinkansen, hotels | ~2–4% hotels, ~1–2% flights |
+| JR Pass | Rail | ~3–5% of a ~¥50,000 pass |
+| Agoda / Booking / Rakuten Travel | Hotels & ryokan | 2–7% of stay |
+| Transfers / luggage / insurance | Arrival essentials | insurance ~10–20%, and recurs |
+
+Apply to Viator and GetYourGuide first — they pay roughly double the ticket platforms
+on a much larger average order.
 
 Links are rendered with `rel="sponsored nofollow noopener"` and `target="_blank"`, and
 a visible disclosure is injected automatically on any page carrying a live one — both
@@ -87,6 +103,15 @@ get rejected. On approval set `ads.publisherId`, flip `enabled`, and put the sam
 Every page carries meta description, canonical, `hreflang` for all four languages,
 Open Graph / Twitter cards and JSON-LD (`Article` + `BreadcrumbList` on guides,
 `ProfessionalService` with priced offers on services).
+
+### The travel hub
+
+`travel.html` is the main page for the traveller audience, organised by booking intent
+(tours → tickets → rail → stays → arrival essentials) rather than by provider, with a
+comparison table explaining which platform to use for what.
+
+To add a provider: add a key to `affiliates` in `js/config.js`, then reference it as
+`href="#yourkey"` anywhere in the HTML. No other wiring is needed.
 
 ### Adding a guide
 
