@@ -174,11 +174,20 @@
    * Forms. Posts JSON to the configured endpoint, shows inline
    * success/error, and fires a conversion event. Without an endpoint
    * the form falls back to a mailto: so leads are still never lost.
+   *
+   * `forms.endpoint` (a Google Apps Script Web App) handles both forms
+   * and takes priority; the per-form keys are a fallback for services
+   * like Formspree.
    * ------------------------------------------------------------- */
   function wireForm(form) {
     var kind = form.getAttribute('data-form');            // 'consultation' | 'newsletter'
-    var endpoint = (CFG.forms || {})[kind] || '';
-    var status = form.querySelector('[data-form-status]');
+    var forms = CFG.forms || {};
+    var endpoint = forms.endpoint || forms[kind] || '';
+    // The consultation form nests its status element; the footer newsletter
+    // form keeps it as a sibling so it does not become a flex item and land
+    // beside the input. Look in both places or subscribers get no feedback.
+    var status = form.querySelector('[data-form-status]')
+      || (form.parentElement && form.parentElement.querySelector('[data-form-status]'));
     var submit = form.querySelector('[type="submit"]');
 
     function say(msg, ok) {
@@ -197,6 +206,13 @@
 
       var data = Object.fromEntries(new FormData(form).entries());
       delete data._gotcha;
+
+      // Context the backend needs: which form, which language the visitor
+      // was reading (so the auto-reply matches), and where they converted.
+      data.form = kind;
+      data.lang = document.documentElement.lang || 'en';
+      data.page = location.pathname;
+      data.origin = location.origin;
 
       if (!endpoint) {
         var to = (CFG.contact || {}).email;
@@ -217,13 +233,24 @@
       var original = submit.textContent;
       submit.textContent = 'Sending…';
 
+      // Apps Script does not answer CORS preflight requests, so the body
+      // must go as text/plain — which is a "simple request" and skips the
+      // preflight entirely. The script JSON.parses it on the other side.
+      var isAppsScript = endpoint.indexOf('script.google.com') !== -1;
+
       fetch(endpoint, {
         method: 'POST',
-        headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+        headers: isAppsScript
+          ? { 'Content-Type': 'text/plain;charset=utf-8' }
+          : { 'Content-Type': 'application/json', Accept: 'application/json' },
         body: JSON.stringify(data)
       })
         .then(function (r) {
           if (!r.ok) throw new Error('Request failed: ' + r.status);
+          return r.json().catch(function () { return { ok: true }; });
+        })
+        .then(function (result) {
+          if (result && result.ok === false) throw new Error(result.error || 'rejected');
           form.reset();
           say(kind === 'newsletter'
             ? 'Check your inbox — your checklist is on the way.'

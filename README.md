@@ -21,15 +21,28 @@ Do these in order; the list is sorted by revenue per hour of effort.
 
 ### 1. Lead capture — do this first (highest value)
 
-The consultation form previously had no `action`, so **every lead submitted was
-silently discarded.** It now posts to `forms.consultation`.
+The consultation form originally had no `action`, so **every lead submitted was
+silently discarded.** It now posts to a backend, and until one is configured it
+falls back to opening a `mailto:` — usable, but it loses a large share of
+submissions on mobile.
 
-1. Create a form at [formspree.io](https://formspree.io) (free tier: 50 submissions/month).
-2. Paste the endpoint into `forms.consultation` in `js/config.js`.
-3. Do the same for `forms.newsletter`.
+**Recommended: Google Sheets + auto-reply.** Free, no server, ~10 minutes.
+Every submission lands in a Google Sheet, you get an email you can reply to
+directly, and the visitor gets an auto-reply in whichever of the four languages
+they were reading. Full instructions:
+**[`google-apps-script/README.md`](google-apps-script/README.md)**.
 
-Until an endpoint is set the form falls back to opening a `mailto:` — usable, but it
-loses maybe half of submissions, so this is worth ten minutes.
+Then set one value in `js/config.js`:
+
+```js
+forms: { endpoint: 'https://script.google.com/macros/s/AKfy.../exec' }
+```
+
+That single endpoint serves both the consultation form and the newsletter.
+
+*Alternative:* leave `endpoint` empty and set `forms.consultation` /
+`forms.newsletter` to [Formspree](https://formspree.io) endpoints instead. Simpler
+to set up, but no auto-reply and no spreadsheet.
 
 ### 2. Services pricing
 
@@ -112,6 +125,7 @@ get rejected. On approval set `ads.publisherId`, flip `enabled`, and put the sam
 | File | Role |
 |---|---|
 | `js/config.js` | All IDs, URLs, prices, endpoints. The only file to edit to go live. |
+| `google-apps-script/` | Form backend: writes to Google Sheets, emails you, auto-replies to the visitor. |
 | `js/site.js` | Affiliate resolution, analytics, forms, contact hydration, ad slots. |
 | `js/i18n.js` | Four-language dictionary + runtime switcher. |
 | `sitemap.xml` / `robots.txt` | Regenerate the sitemap when you add a guide. |

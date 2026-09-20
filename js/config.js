@@ -32,8 +32,15 @@ window.SGJ_CONFIG = {
    * Sign up at formspree.io, create a form, paste the endpoint here.
    * ---------------------------------------------------------------- */
   forms: {
-    consultation: '',   // TODO: 'https://formspree.io/f/xxxxxxxx'
-    newsletter: ''      // TODO: Formspree / ConvertKit / Buttondown endpoint
+    // RECOMMENDED: one Google Apps Script Web App handles both forms,
+    // writes every submission to a Google Sheet, emails you, and sends the
+    // visitor an auto-reply in their own language.
+    // Setup: google-apps-script/README.md  (about 10 minutes, free).
+    endpoint: '',       // TODO: 'https://script.google.com/macros/s/AKfy.../exec'
+
+    // Optional per-form overrides. Only used when `endpoint` above is empty.
+    consultation: '',   // e.g. a Formspree endpoint
+    newsletter: ''
   },
 
   /* ------------------------------------------------------------------
