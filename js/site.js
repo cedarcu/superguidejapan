@@ -4,16 +4,26 @@
  *
  * Responsibilities:
  *   1. Resolve affiliate placeholder anchors (#klook, #rakuten, ...) to real URLs
- *   2. Load analytics (only if configured) and track affiliate clicks
+ *      (with graceful fallback to internal links via data-fallback-href)
+ *   2. Load analytics (only if configured) and track conversions
  *   3. Wire the consultation + newsletter forms to a real endpoint
  *   4. Hydrate contact details, hiding channels that are not set up yet
  *   5. Render ad slots only when AdSense is actually enabled
+ *   6. Preselect ?service= on services.html & inject guide share bars
  */
 (function () {
   'use strict';
 
   var CFG = window.SGJ_CONFIG || {};
   var AFF = CFG.affiliates || {};
+
+  var SERVICE_SLUGS = {
+    visa: 'Visa Documentation & Review',
+    translation: 'Certified Translation',
+    'city-hall': 'Residence Card & City Hall Support',
+    rirekisho: 'Rirekisho & Job Application Pack',
+    retainer: 'Settle-In Support (monthly retainer)'
+  };
 
   /* ---------------------------------------------------------------
    * Analytics — loaded only when an ID is present, so a fresh clone
@@ -64,8 +74,10 @@
    * After:  <a href="https://real.link" target="_blank"
    *            rel="sponsored nofollow noopener">...</a> + click tracking.
    *
-   * If the key has no URL yet the anchor is downgraded to plain text
-   * rather than left as a link that visibly does nothing.
+   * If the key has no URL yet:
+   *   - With `data-fallback-href`, route to that real internal guide/hub
+   *     so hero/quick-action cards stay alive and useful.
+   *   - Otherwise downgrade to plain text so visitors never hit a dead anchor.
    * ------------------------------------------------------------- */
   function resolveAffiliateLinks() {
     var anchors = document.querySelectorAll('a[href^="#"]');
@@ -83,12 +95,22 @@
       if (!entry) return;               // a real on-page anchor like #hub-a
 
       if (!entry.url) {
+        var fallback = a.getAttribute('data-fallback-href');
+        if (fallback) {
+          a.href = fallback;
+          a.removeAttribute('data-aff-pending');
+          a.addEventListener('click', function () {
+            track('affiliate_fallback_click', {
+              partner: key,
+              target: fallback,
+              page: location.pathname
+            });
+          });
+          return;
+        }
+
         // Not monetised yet. Remove the link semantics so nothing looks
         // clickable, but keep whatever was inside it.
-        //
-        // A card (an anchor wrapping elements) keeps its layout and children,
-        // just dimmed. A plain text button would otherwise stay button-shaped
-        // while doing nothing, so that collapses to muted text instead.
         var isCard = a.querySelector('div, h2, h3, p, img');
         var replacement = document.createElement(isCard ? 'div' : 'span');
 
@@ -139,6 +161,150 @@
       'through them we may earn a commission at no extra cost to you. It is what keeps ' +
       'these guides free.';
     main.insertBefore(note, main.firstChild);
+  }
+
+  /* ---------------------------------------------------------------
+   * Service deep-linking on services.html (?service=visa etc.)
+   * ------------------------------------------------------------- */
+  function preselectServiceFromQuery() {
+    var select = document.getElementById('f-service');
+    if (!select) return;
+
+    var raw = new URLSearchParams(location.search).get('service');
+    if (!raw) return;
+
+    var normalized = raw.trim().toLowerCase();
+    var target = SERVICE_SLUGS[normalized] || raw.trim();
+
+    for (var i = 0; i < select.options.length; i++) {
+      if (select.options[i].text.trim().toLowerCase() === target.toLowerCase()) {
+        select.selectedIndex = i;
+        track('service_deeplink', { service: select.options[i].text.trim() });
+        break;
+      }
+    }
+  }
+
+  /* ---------------------------------------------------------------
+   * Track clicks on internal CTAs routing visitors to services.html
+   * ------------------------------------------------------------- */
+  function wireServiceCtaTracking() {
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest('a[href]');
+      if (!a) return;
+      var href = a.getAttribute('href') || '';
+      if (href.indexOf('services.html') !== -1 || /^\/services(\?|#|$)/.test(href)) {
+        track('cta_to_services', {
+          from: location.pathname,
+          href: href
+        });
+      }
+    });
+  }
+
+  /* ---------------------------------------------------------------
+   * Lightweight social share strip for guide pages.
+   * Preserves ?lang= when the active language is not English.
+   * ------------------------------------------------------------- */
+  function injectGuideShareBar() {
+    if (location.pathname.indexOf('/guides/') === -1) return;
+    if (document.querySelector('[data-share-bar]')) return;
+
+    var main = document.querySelector('main');
+    if (!main) return;
+
+    var readNext = main.querySelector('nav[class*="border-t"]');
+
+    function getShareUrl() {
+      var lang = document.documentElement.lang || 'en';
+      var base = (CFG.site && CFG.site.origin ? CFG.site.origin : location.origin) +
+        location.pathname.replace(/\.html$/, '');
+      if (lang && lang !== 'en') return base + '?lang=' + encodeURIComponent(lang);
+      return base;
+    }
+
+    function t(key, fallback) {
+      return typeof window.sgjTranslate === 'function'
+        ? (window.sgjTranslate(key) || fallback)
+        : fallback;
+    }
+
+    var wrap = document.createElement('div');
+    wrap.setAttribute('data-share-bar', '');
+    wrap.className = 'not-prose my-8 p-4 bg-white border border-slate-200 rounded-2xl flex flex-wrap items-center justify-between gap-3';
+
+    var label = document.createElement('span');
+    label.className = 'text-sm font-semibold text-slate-700';
+    label.setAttribute('data-i18n', 'share-title');
+    label.textContent = t('share-title', 'Share this guide');
+
+    var btnGroup = document.createElement('div');
+    btnGroup.className = 'flex flex-wrap gap-2 text-xs font-semibold';
+
+    function makeShareLink(channel, text, cls, urlBuilder) {
+      var a = document.createElement('a');
+      a.href = '#';
+      a.target = '_blank';
+      a.rel = 'noopener noreferrer';
+      a.className = 'px-3 py-2 rounded-lg transition ' + cls;
+      a.textContent = text;
+      a.addEventListener('click', function (e) {
+        e.preventDefault();
+        var shareUrl = getShareUrl();
+        var title = document.title;
+        var dest = urlBuilder(shareUrl, title);
+        track('guide_share', { channel: channel, page: location.pathname });
+        window.open(dest, '_blank', 'noopener,noreferrer');
+      });
+      return a;
+    }
+
+    btnGroup.appendChild(makeShareLink(
+      'whatsapp',
+      'WhatsApp',
+      'bg-green-600 text-white hover:bg-green-700',
+      function (u, title) { return 'https://wa.me/?text=' + encodeURIComponent(title + ' — ' + u); }
+    ));
+
+    btnGroup.appendChild(makeShareLink(
+      'facebook',
+      'Facebook',
+      'bg-blue-600 text-white hover:bg-blue-700',
+      function (u) { return 'https://www.facebook.com/sharer/sharer.php?u=' + encodeURIComponent(u); }
+    ));
+
+    btnGroup.appendChild(makeShareLink(
+      'x',
+      'X / Twitter',
+      'bg-slate-900 text-white hover:bg-slate-800',
+      function (u, title) { return 'https://twitter.com/intent/tweet?text=' + encodeURIComponent(title) + '&url=' + encodeURIComponent(u); }
+    ));
+
+    var copyBtn = document.createElement('button');
+    copyBtn.type = 'button';
+    copyBtn.className = 'px-3 py-2 rounded-lg border border-slate-300 text-slate-700 hover:bg-slate-100 transition';
+    copyBtn.setAttribute('data-i18n', 'share-copy');
+    copyBtn.textContent = t('share-copy', 'Copy link');
+    copyBtn.addEventListener('click', function () {
+      var shareUrl = getShareUrl();
+      track('guide_share', { channel: 'copy_link', page: location.pathname });
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(shareUrl).then(function () {
+          copyBtn.textContent = t('share-copied', 'Copied!');
+          setTimeout(function () { copyBtn.textContent = t('share-copy', 'Copy link'); }, 2000);
+        }).catch(function () { /* ignore */ });
+      }
+    });
+    btnGroup.appendChild(copyBtn);
+
+    wrap.appendChild(label);
+    wrap.appendChild(btnGroup);
+
+    if (readNext) {
+      main.insertBefore(wrap, readNext);
+    } else {
+      main.appendChild(wrap);
+    }
   }
 
   /* ---------------------------------------------------------------
@@ -323,5 +489,8 @@
     hydrateContact();
     wireForms();
     renderAds();
+    preselectServiceFromQuery();
+    wireServiceCtaTracking();
+    injectGuideShareBar();
   });
 })();

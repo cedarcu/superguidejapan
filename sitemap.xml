@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://superguidejapan.com/</loc>
-    <lastmod>2026-09-20</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <priority>1.00</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://superguidejapan.com/?lang=en"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://superguidejapan.com/?lang=ja"/>
@@ -10,192 +10,219 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://superguidejapan.com/?lang=hi"/>
   </url>
   <url>
-    <loc>https://superguidejapan.com/travel.html</loc>
-    <lastmod>2026-09-20</lastmod>
+    <loc>https://superguidejapan.com/travel</loc>
+    <lastmod>2026-12-29</lastmod>
     <priority>0.95</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://superguidejapan.com/travel.html?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://superguidejapan.com/travel.html?lang=ja"/>
-    <xhtml:link rel="alternate" hreflang="ne" href="https://superguidejapan.com/travel.html?lang=ne"/>
-    <xhtml:link rel="alternate" hreflang="hi" href="https://superguidejapan.com/travel.html?lang=hi"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://superguidejapan.com/travel?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://superguidejapan.com/travel?lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="ne" href="https://superguidejapan.com/travel?lang=ne"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://superguidejapan.com/travel?lang=hi"/>
   </url>
   <url>
-    <loc>https://superguidejapan.com/shop.html</loc>
-    <lastmod>2026-09-20</lastmod>
+    <loc>https://superguidejapan.com/shop</loc>
+    <lastmod>2026-12-29</lastmod>
     <priority>0.95</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://superguidejapan.com/shop.html?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://superguidejapan.com/shop.html?lang=ja"/>
-    <xhtml:link rel="alternate" hreflang="ne" href="https://superguidejapan.com/shop.html?lang=ne"/>
-    <xhtml:link rel="alternate" hreflang="hi" href="https://superguidejapan.com/shop.html?lang=hi"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://superguidejapan.com/shop?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://superguidejapan.com/shop?lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="ne" href="https://superguidejapan.com/shop?lang=ne"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://superguidejapan.com/shop?lang=hi"/>
   </url>
   <url>
-    <loc>https://superguidejapan.com/learn.html</loc>
-    <lastmod>2026-09-20</lastmod>
+    <loc>https://superguidejapan.com/learn</loc>
+    <lastmod>2026-12-29</lastmod>
     <priority>0.90</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://superguidejapan.com/learn.html?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://superguidejapan.com/learn.html?lang=ja"/>
-    <xhtml:link rel="alternate" hreflang="ne" href="https://superguidejapan.com/learn.html?lang=ne"/>
-    <xhtml:link rel="alternate" hreflang="hi" href="https://superguidejapan.com/learn.html?lang=hi"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://superguidejapan.com/learn?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://superguidejapan.com/learn?lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="ne" href="https://superguidejapan.com/learn?lang=ne"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://superguidejapan.com/learn?lang=hi"/>
   </url>
   <url>
-    <loc>https://superguidejapan.com/earn.html</loc>
-    <lastmod>2026-09-20</lastmod>
+    <loc>https://superguidejapan.com/earn</loc>
+    <lastmod>2026-12-29</lastmod>
     <priority>0.90</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://superguidejapan.com/earn.html?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://superguidejapan.com/earn.html?lang=ja"/>
-    <xhtml:link rel="alternate" hreflang="ne" href="https://superguidejapan.com/earn.html?lang=ne"/>
-    <xhtml:link rel="alternate" hreflang="hi" href="https://superguidejapan.com/earn.html?lang=hi"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://superguidejapan.com/earn?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://superguidejapan.com/earn?lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="ne" href="https://superguidejapan.com/earn?lang=ne"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://superguidejapan.com/earn?lang=hi"/>
   </url>
   <url>
-    <loc>https://superguidejapan.com/services.html</loc>
-    <lastmod>2026-09-20</lastmod>
+    <loc>https://superguidejapan.com/services</loc>
+    <lastmod>2026-12-29</lastmod>
     <priority>0.90</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://superguidejapan.com/services.html?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://superguidejapan.com/services.html?lang=ja"/>
-    <xhtml:link rel="alternate" hreflang="ne" href="https://superguidejapan.com/services.html?lang=ne"/>
-    <xhtml:link rel="alternate" hreflang="hi" href="https://superguidejapan.com/services.html?lang=hi"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://superguidejapan.com/services?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://superguidejapan.com/services?lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="ne" href="https://superguidejapan.com/services?lang=ne"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://superguidejapan.com/services?lang=hi"/>
   </url>
   <url>
-    <loc>https://superguidejapan.com/about.html</loc>
-    <lastmod>2026-09-20</lastmod>
+    <loc>https://superguidejapan.com/about</loc>
+    <lastmod>2026-12-29</lastmod>
     <priority>0.40</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://superguidejapan.com/about.html?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://superguidejapan.com/about.html?lang=ja"/>
-    <xhtml:link rel="alternate" hreflang="ne" href="https://superguidejapan.com/about.html?lang=ne"/>
-    <xhtml:link rel="alternate" hreflang="hi" href="https://superguidejapan.com/about.html?lang=hi"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://superguidejapan.com/about?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://superguidejapan.com/about?lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="ne" href="https://superguidejapan.com/about?lang=ne"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://superguidejapan.com/about?lang=hi"/>
   </url>
   <url>
-    <loc>https://superguidejapan.com/privacy-policy.html</loc>
-    <lastmod>2026-09-20</lastmod>
+    <loc>https://superguidejapan.com/privacy-policy</loc>
+    <lastmod>2026-12-29</lastmod>
     <priority>0.30</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://superguidejapan.com/privacy-policy.html?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://superguidejapan.com/privacy-policy.html?lang=ja"/>
-    <xhtml:link rel="alternate" hreflang="ne" href="https://superguidejapan.com/privacy-policy.html?lang=ne"/>
-    <xhtml:link rel="alternate" hreflang="hi" href="https://superguidejapan.com/privacy-policy.html?lang=hi"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://superguidejapan.com/privacy-policy?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://superguidejapan.com/privacy-policy?lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="ne" href="https://superguidejapan.com/privacy-policy?lang=ne"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://superguidejapan.com/privacy-policy?lang=hi"/>
   </url>
   <url>
-    <loc>https://superguidejapan.com/guides/budget-shopping-japan.html</loc>
-    <lastmod>2026-09-20</lastmod>
+    <loc>https://superguidejapan.com/guides/budget-shopping-japan</loc>
+    <lastmod>2026-12-29</lastmod>
     <priority>0.80</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://superguidejapan.com/guides/budget-shopping-japan.html?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://superguidejapan.com/guides/budget-shopping-japan.html?lang=ja"/>
-    <xhtml:link rel="alternate" hreflang="ne" href="https://superguidejapan.com/guides/budget-shopping-japan.html?lang=ne"/>
-    <xhtml:link rel="alternate" hreflang="hi" href="https://superguidejapan.com/guides/budget-shopping-japan.html?lang=hi"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://superguidejapan.com/guides/budget-shopping-japan?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://superguidejapan.com/guides/budget-shopping-japan?lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="ne" href="https://superguidejapan.com/guides/budget-shopping-japan?lang=ne"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://superguidejapan.com/guides/budget-shopping-japan?lang=hi"/>
   </url>
   <url>
-    <loc>https://superguidejapan.com/guides/foreigner-housing-guide.html</loc>
-    <lastmod>2026-09-20</lastmod>
-    <priority>0.80</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://superguidejapan.com/guides/foreigner-housing-guide.html?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://superguidejapan.com/guides/foreigner-housing-guide.html?lang=ja"/>
-    <xhtml:link rel="alternate" hreflang="ne" href="https://superguidejapan.com/guides/foreigner-housing-guide.html?lang=ne"/>
-    <xhtml:link rel="alternate" hreflang="hi" href="https://superguidejapan.com/guides/foreigner-housing-guide.html?lang=hi"/>
+    <loc>https://superguidejapan.com/guides/certified-translation-japan-immigration</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://superguidejapan.com/guides/certified-translation-japan-immigration?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://superguidejapan.com/guides/certified-translation-japan-immigration?lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="ne" href="https://superguidejapan.com/guides/certified-translation-japan-immigration?lang=ne"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://superguidejapan.com/guides/certified-translation-japan-immigration?lang=hi"/>
   </url>
   <url>
-    <loc>https://superguidejapan.com/guides/japan-manners-and-etiquette.html</loc>
-    <lastmod>2026-09-20</lastmod>
-    <priority>0.80</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://superguidejapan.com/guides/japan-manners-and-etiquette.html?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://superguidejapan.com/guides/japan-manners-and-etiquette.html?lang=ja"/>
-    <xhtml:link rel="alternate" hreflang="ne" href="https://superguidejapan.com/guides/japan-manners-and-etiquette.html?lang=ne"/>
-    <xhtml:link rel="alternate" hreflang="hi" href="https://superguidejapan.com/guides/japan-manners-and-etiquette.html?lang=hi"/>
+    <loc>https://superguidejapan.com/guides/foreigner-housing-guide</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://superguidejapan.com/guides/foreigner-housing-guide?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://superguidejapan.com/guides/foreigner-housing-guide?lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="ne" href="https://superguidejapan.com/guides/foreigner-housing-guide?lang=ne"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://superguidejapan.com/guides/foreigner-housing-guide?lang=hi"/>
   </url>
   <url>
-    <loc>https://superguidejapan.com/guides/rakuten-card-points-guide.html</loc>
-    <lastmod>2026-09-20</lastmod>
+    <loc>https://superguidejapan.com/guides/japan-manners-and-etiquette</loc>
+    <lastmod>2026-12-29</lastmod>
     <priority>0.80</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://superguidejapan.com/guides/rakuten-card-points-guide.html?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://superguidejapan.com/guides/rakuten-card-points-guide.html?lang=ja"/>
-    <xhtml:link rel="alternate" hreflang="ne" href="https://superguidejapan.com/guides/rakuten-card-points-guide.html?lang=ne"/>
-    <xhtml:link rel="alternate" hreflang="hi" href="https://superguidejapan.com/guides/rakuten-card-points-guide.html?lang=hi"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://superguidejapan.com/guides/japan-manners-and-etiquette?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://superguidejapan.com/guides/japan-manners-and-etiquette?lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="ne" href="https://superguidejapan.com/guides/japan-manners-and-etiquette?lang=ne"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://superguidejapan.com/guides/japan-manners-and-etiquette?lang=hi"/>
   </url>
   <url>
-    <loc>https://superguidejapan.com/guides/sim-banking-setup.html</loc>
-    <lastmod>2026-09-20</lastmod>
+    <loc>https://superguidejapan.com/guides/rakuten-card-points-guide</loc>
+    <lastmod>2026-12-29</lastmod>
     <priority>0.80</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://superguidejapan.com/guides/sim-banking-setup.html?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://superguidejapan.com/guides/sim-banking-setup.html?lang=ja"/>
-    <xhtml:link rel="alternate" hreflang="ne" href="https://superguidejapan.com/guides/sim-banking-setup.html?lang=ne"/>
-    <xhtml:link rel="alternate" hreflang="hi" href="https://superguidejapan.com/guides/sim-banking-setup.html?lang=hi"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://superguidejapan.com/guides/rakuten-card-points-guide?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://superguidejapan.com/guides/rakuten-card-points-guide?lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="ne" href="https://superguidejapan.com/guides/rakuten-card-points-guide?lang=ne"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://superguidejapan.com/guides/rakuten-card-points-guide?lang=hi"/>
   </url>
   <url>
-    <loc>https://superguidejapan.com/guides/student-visa-and-costs.html</loc>
-    <lastmod>2026-09-20</lastmod>
-    <priority>0.80</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://superguidejapan.com/guides/student-visa-and-costs.html?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://superguidejapan.com/guides/student-visa-and-costs.html?lang=ja"/>
-    <xhtml:link rel="alternate" hreflang="ne" href="https://superguidejapan.com/guides/student-visa-and-costs.html?lang=ne"/>
-    <xhtml:link rel="alternate" hreflang="hi" href="https://superguidejapan.com/guides/student-visa-and-costs.html?lang=hi"/>
+    <loc>https://superguidejapan.com/guides/rirekisho-and-job-hunting-japan</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://superguidejapan.com/guides/rirekisho-and-job-hunting-japan?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://superguidejapan.com/guides/rirekisho-and-job-hunting-japan?lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="ne" href="https://superguidejapan.com/guides/rirekisho-and-job-hunting-japan?lang=ne"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://superguidejapan.com/guides/rirekisho-and-job-hunting-japan?lang=hi"/>
   </url>
   <url>
-    <loc>https://superguidejapan.com/guides/top-10-anime-artists.html</loc>
-    <lastmod>2026-09-20</lastmod>
-    <priority>0.80</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://superguidejapan.com/guides/top-10-anime-artists.html?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://superguidejapan.com/guides/top-10-anime-artists.html?lang=ja"/>
-    <xhtml:link rel="alternate" hreflang="ne" href="https://superguidejapan.com/guides/top-10-anime-artists.html?lang=ne"/>
-    <xhtml:link rel="alternate" hreflang="hi" href="https://superguidejapan.com/guides/top-10-anime-artists.html?lang=hi"/>
+    <loc>https://superguidejapan.com/guides/sim-banking-setup</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://superguidejapan.com/guides/sim-banking-setup?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://superguidejapan.com/guides/sim-banking-setup?lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="ne" href="https://superguidejapan.com/guides/sim-banking-setup?lang=ne"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://superguidejapan.com/guides/sim-banking-setup?lang=hi"/>
   </url>
   <url>
-    <loc>https://superguidejapan.com/guides/top-10-anime-documentaries.html</loc>
-    <lastmod>2026-09-20</lastmod>
-    <priority>0.80</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://superguidejapan.com/guides/top-10-anime-documentaries.html?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://superguidejapan.com/guides/top-10-anime-documentaries.html?lang=ja"/>
-    <xhtml:link rel="alternate" hreflang="ne" href="https://superguidejapan.com/guides/top-10-anime-documentaries.html?lang=ne"/>
-    <xhtml:link rel="alternate" hreflang="hi" href="https://superguidejapan.com/guides/top-10-anime-documentaries.html?lang=hi"/>
+    <loc>https://superguidejapan.com/guides/student-visa-and-costs</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://superguidejapan.com/guides/student-visa-and-costs?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://superguidejapan.com/guides/student-visa-and-costs?lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="ne" href="https://superguidejapan.com/guides/student-visa-and-costs?lang=ne"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://superguidejapan.com/guides/student-visa-and-costs?lang=hi"/>
   </url>
   <url>
-    <loc>https://superguidejapan.com/guides/top-10-anime-movies.html</loc>
-    <lastmod>2026-09-20</lastmod>
+    <loc>https://superguidejapan.com/guides/top-10-anime-artists</loc>
+    <lastmod>2026-12-29</lastmod>
     <priority>0.80</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://superguidejapan.com/guides/top-10-anime-movies.html?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://superguidejapan.com/guides/top-10-anime-movies.html?lang=ja"/>
-    <xhtml:link rel="alternate" hreflang="ne" href="https://superguidejapan.com/guides/top-10-anime-movies.html?lang=ne"/>
-    <xhtml:link rel="alternate" hreflang="hi" href="https://superguidejapan.com/guides/top-10-anime-movies.html?lang=hi"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://superguidejapan.com/guides/top-10-anime-artists?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://superguidejapan.com/guides/top-10-anime-artists?lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="ne" href="https://superguidejapan.com/guides/top-10-anime-artists?lang=ne"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://superguidejapan.com/guides/top-10-anime-artists?lang=hi"/>
   </url>
   <url>
-    <loc>https://superguidejapan.com/guides/top-10-budget-hotels-onsen.html</loc>
-    <lastmod>2026-09-20</lastmod>
+    <loc>https://superguidejapan.com/guides/top-10-anime-documentaries</loc>
+    <lastmod>2026-12-29</lastmod>
     <priority>0.80</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://superguidejapan.com/guides/top-10-budget-hotels-onsen.html?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://superguidejapan.com/guides/top-10-budget-hotels-onsen.html?lang=ja"/>
-    <xhtml:link rel="alternate" hreflang="ne" href="https://superguidejapan.com/guides/top-10-budget-hotels-onsen.html?lang=ne"/>
-    <xhtml:link rel="alternate" hreflang="hi" href="https://superguidejapan.com/guides/top-10-budget-hotels-onsen.html?lang=hi"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://superguidejapan.com/guides/top-10-anime-documentaries?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://superguidejapan.com/guides/top-10-anime-documentaries?lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="ne" href="https://superguidejapan.com/guides/top-10-anime-documentaries?lang=ne"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://superguidejapan.com/guides/top-10-anime-documentaries?lang=hi"/>
   </url>
   <url>
-    <loc>https://superguidejapan.com/guides/top-10-must-try-foods.html</loc>
-    <lastmod>2026-09-20</lastmod>
+    <loc>https://superguidejapan.com/guides/top-10-anime-movies</loc>
+    <lastmod>2026-12-29</lastmod>
     <priority>0.80</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://superguidejapan.com/guides/top-10-must-try-foods.html?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://superguidejapan.com/guides/top-10-must-try-foods.html?lang=ja"/>
-    <xhtml:link rel="alternate" hreflang="ne" href="https://superguidejapan.com/guides/top-10-must-try-foods.html?lang=ne"/>
-    <xhtml:link rel="alternate" hreflang="hi" href="https://superguidejapan.com/guides/top-10-must-try-foods.html?lang=hi"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://superguidejapan.com/guides/top-10-anime-movies?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://superguidejapan.com/guides/top-10-anime-movies?lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="ne" href="https://superguidejapan.com/guides/top-10-anime-movies?lang=ne"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://superguidejapan.com/guides/top-10-anime-movies?lang=hi"/>
   </url>
   <url>
-    <loc>https://superguidejapan.com/guides/top-10-must-visit-japan.html</loc>
-    <lastmod>2026-09-20</lastmod>
+    <loc>https://superguidejapan.com/guides/top-10-budget-hotels-onsen</loc>
+    <lastmod>2026-12-29</lastmod>
     <priority>0.80</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://superguidejapan.com/guides/top-10-must-visit-japan.html?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://superguidejapan.com/guides/top-10-must-visit-japan.html?lang=ja"/>
-    <xhtml:link rel="alternate" hreflang="ne" href="https://superguidejapan.com/guides/top-10-must-visit-japan.html?lang=ne"/>
-    <xhtml:link rel="alternate" hreflang="hi" href="https://superguidejapan.com/guides/top-10-must-visit-japan.html?lang=hi"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://superguidejapan.com/guides/top-10-budget-hotels-onsen?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://superguidejapan.com/guides/top-10-budget-hotels-onsen?lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="ne" href="https://superguidejapan.com/guides/top-10-budget-hotels-onsen?lang=ne"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://superguidejapan.com/guides/top-10-budget-hotels-onsen?lang=hi"/>
   </url>
   <url>
-    <loc>https://superguidejapan.com/guides/top-10-theme-parks.html</loc>
-    <lastmod>2026-09-20</lastmod>
+    <loc>https://superguidejapan.com/guides/top-10-must-try-foods</loc>
+    <lastmod>2026-12-29</lastmod>
     <priority>0.80</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://superguidejapan.com/guides/top-10-theme-parks.html?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://superguidejapan.com/guides/top-10-theme-parks.html?lang=ja"/>
-    <xhtml:link rel="alternate" hreflang="ne" href="https://superguidejapan.com/guides/top-10-theme-parks.html?lang=ne"/>
-    <xhtml:link rel="alternate" hreflang="hi" href="https://superguidejapan.com/guides/top-10-theme-parks.html?lang=hi"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://superguidejapan.com/guides/top-10-must-try-foods?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://superguidejapan.com/guides/top-10-must-try-foods?lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="ne" href="https://superguidejapan.com/guides/top-10-must-try-foods?lang=ne"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://superguidejapan.com/guides/top-10-must-try-foods?lang=hi"/>
   </url>
   <url>
-    <loc>https://superguidejapan.com/guides/top-10-things-to-buy.html</loc>
-    <lastmod>2026-09-20</lastmod>
+    <loc>https://superguidejapan.com/guides/top-10-must-visit-japan</loc>
+    <lastmod>2026-12-29</lastmod>
     <priority>0.80</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://superguidejapan.com/guides/top-10-things-to-buy.html?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://superguidejapan.com/guides/top-10-things-to-buy.html?lang=ja"/>
-    <xhtml:link rel="alternate" hreflang="ne" href="https://superguidejapan.com/guides/top-10-things-to-buy.html?lang=ne"/>
-    <xhtml:link rel="alternate" hreflang="hi" href="https://superguidejapan.com/guides/top-10-things-to-buy.html?lang=hi"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://superguidejapan.com/guides/top-10-must-visit-japan?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://superguidejapan.com/guides/top-10-must-visit-japan?lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="ne" href="https://superguidejapan.com/guides/top-10-must-visit-japan?lang=ne"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://superguidejapan.com/guides/top-10-must-visit-japan?lang=hi"/>
+  </url>
+  <url>
+    <loc>https://superguidejapan.com/guides/top-10-theme-parks</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.80</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://superguidejapan.com/guides/top-10-theme-parks?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://superguidejapan.com/guides/top-10-theme-parks?lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="ne" href="https://superguidejapan.com/guides/top-10-theme-parks?lang=ne"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://superguidejapan.com/guides/top-10-theme-parks?lang=hi"/>
+  </url>
+  <url>
+    <loc>https://superguidejapan.com/guides/top-10-things-to-buy</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.80</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://superguidejapan.com/guides/top-10-things-to-buy?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://superguidejapan.com/guides/top-10-things-to-buy?lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="ne" href="https://superguidejapan.com/guides/top-10-things-to-buy?lang=ne"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://superguidejapan.com/guides/top-10-things-to-buy?lang=hi"/>
+  </url>
+  <url>
+    <loc>https://superguidejapan.com/guides/zairyu-card-city-hall-guide</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://superguidejapan.com/guides/zairyu-card-city-hall-guide?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://superguidejapan.com/guides/zairyu-card-city-hall-guide?lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="ne" href="https://superguidejapan.com/guides/zairyu-card-city-hall-guide?lang=ne"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://superguidejapan.com/guides/zairyu-card-city-hall-guide?lang=hi"/>
   </url>
 </urlset>

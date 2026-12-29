@@ -11,6 +11,7 @@
   <link rel="alternate" hreflang="ne" href="https://superguidejapan.com/?lang=ne">
   <link rel="alternate" hreflang="hi" href="https://superguidejapan.com/?lang=hi">
   <link rel="alternate" hreflang="x-default" href="https://superguidejapan.com/">
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
   <meta name="theme-color" content="#dc2626">
 
   <meta property="og:type" content="website">
@@ -18,9 +19,13 @@
   <meta property="og:title" content="Super Guide Japan — Travel & Living Guides for Japan (EN/JA/NE/HI)">
   <meta property="og:description" content="Practical, verified guides for travelling and living in Japan: visas, Rakuten points, housing, banking, eSIMs, food and anime. Available in English, Japanese, Nepali and Hindi.">
   <meta property="og:url" content="https://superguidejapan.com/">
+  <meta property="og:image" content="https://superguidejapan.com/assets/og-default.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Super Guide Japan — Travel & Living Guides for Japan (EN/JA/NE/HI)">
   <meta name="twitter:description" content="Practical, verified guides for travelling and living in Japan: visas, Rakuten points, housing, banking, eSIMs, food and anime. Available in English, Japanese, Nepali and Hindi.">
+  <meta name="twitter:image" content="https://superguidejapan.com/assets/og-default.png">
 
   <script type="application/ld+json">
 {
@@ -35,6 +40,19 @@
     "ne",
     "hi"
   ]
+}
+  </script>
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Super Guide Japan",
+  "url": "https://superguidejapan.com/",
+  "logo": "https://superguidejapan.com/assets/favicon.svg",
+  "image": "https://superguidejapan.com/assets/og-default.png",
+  "email": "superguidejapan@gmail.com",
+  "availableLanguage": ["en", "ja", "ne", "hi"]
 }
   </script>
 
@@ -74,7 +92,7 @@
           <option value="ne">🇳🇵 नेपाली</option>
           <option value="hi">🇮🇳 हिन्दी</option>
         </select>
-        <a href="services.html" class="hidden sm:inline-block bg-red-600 text-white text-sm font-semibold px-4 py-2 rounded-lg hover:bg-red-700 transition">Get Help</a>
+        <a href="services.html" class="inline-flex items-center shrink-0 bg-red-600 text-white text-xs sm:text-sm font-semibold px-3 sm:px-4 py-2 rounded-lg hover:bg-red-700 transition" data-i18n="nav-get-help">Get Help</a>
       </div>
     </div>
   
@@ -112,27 +130,27 @@
         <a href="guides/japan-manners-and-etiquette.html" class="bg-white text-slate-700 border border-slate-300 font-semibold py-3 px-6 rounded-lg hover:bg-slate-50 transition shadow-sm" data-i18n="cta-manners">Japan Manners Checklist</a>
       </div>
 
-      <!-- Quick Essentials Bar (Affiliates) -->
+      <!-- Quick Essentials Bar (Affiliates with live internal fallbacks) -->
       <div class="mt-10 grid grid-cols-2 sm:grid-cols-4 gap-3 max-w-3xl mx-auto text-left">
-        <a href="#rakuten" class="p-4 bg-slate-50 rounded-xl border border-slate-200 hover:border-red-400 transition block">
+        <a href="#rakuten" data-fallback-href="guides/rakuten-card-points-guide.html" class="p-4 bg-slate-50 rounded-xl border border-slate-200 hover:border-red-400 hover:shadow-sm transition block">
           <div class="text-xl">💳</div>
           <div class="font-semibold text-slate-900 text-sm mt-1">Rakuten Card</div>
-          <div class="text-xs text-slate-500">Welcome Bonus</div>
+          <div class="text-xs text-slate-500" data-i18n="quick-rakuten-sub">Guide &amp; Bonus</div>
         </a>
-        <a href="#esim" class="p-4 bg-slate-50 rounded-xl border border-slate-200 hover:border-red-400 transition block">
+        <a href="#esim" data-fallback-href="travel.html#essentials" class="p-4 bg-slate-50 rounded-xl border border-slate-200 hover:border-red-400 hover:shadow-sm transition block">
           <div class="text-xl">📶</div>
           <div class="font-semibold text-slate-900 text-sm mt-1">Japan eSIM</div>
-          <div class="text-xs text-slate-500">Instant connection</div>
+          <div class="text-xs text-slate-500" data-i18n="quick-esim-sub">Instant Connection</div>
         </a>
-        <a href="#wise" class="p-4 bg-slate-50 rounded-xl border border-slate-200 hover:border-red-400 transition block">
+        <a href="#wise" data-fallback-href="guides/sim-banking-setup.html" class="p-4 bg-slate-50 rounded-xl border border-slate-200 hover:border-red-400 hover:shadow-sm transition block">
           <div class="text-xl">💸</div>
           <div class="font-semibold text-slate-900 text-sm mt-1">Wise</div>
-          <div class="text-xs text-slate-500">Cheap Remittance</div>
+          <div class="text-xs text-slate-500" data-i18n="quick-wise-sub">Banking &amp; Transfers</div>
         </a>
-        <a href="#klook" class="p-4 bg-slate-50 rounded-xl border border-slate-200 hover:border-red-400 transition block">
+        <a href="#klook" data-fallback-href="travel.html#tickets" class="p-4 bg-slate-50 rounded-xl border border-slate-200 hover:border-red-400 hover:shadow-sm transition block">
           <div class="text-xl">🎟️</div>
           <div class="font-semibold text-slate-900 text-sm mt-1">Klook/KKday</div>
-          <div class="text-xs text-slate-500">Discount Tickets</div>
+          <div class="text-xs text-slate-500" data-i18n="quick-klook-sub">Tickets &amp; Tours</div>
         </a>
       </div>
     </div>
@@ -178,19 +196,56 @@
           <h3 class="font-bold text-lg text-slate-900">SIM & Banking Setup</h3>
           <p class="text-sm text-slate-600 mt-2">Opening a Yucho bank account and getting a local SIM.</p>
         </a>
+        <a href="guides/rirekisho-and-job-hunting-japan.html" class="block bg-white p-6 rounded-2xl border border-slate-200 hover:shadow-lg transition">
+          <div class="text-3xl mb-4">💼</div>
+          <h3 class="font-bold text-lg text-slate-900">Rirekisho &amp; Job Hunting</h3>
+          <p class="text-sm text-slate-600 mt-2">Format rules, era dates, Self-PR and common mistakes.</p>
+        </a>
+        <a href="guides/zairyu-card-city-hall-guide.html" class="block bg-white p-6 rounded-2xl border border-slate-200 hover:shadow-lg transition">
+          <div class="text-3xl mb-4">🪪</div>
+          <h3 class="font-bold text-lg text-slate-900">Zairyu Card &amp; City Hall</h3>
+          <p class="text-sm text-slate-600 mt-2">14-day registration, renewal, insurance and counter phrases.</p>
+        </a>
+        <a href="guides/certified-translation-japan-immigration.html" class="block bg-white p-6 rounded-2xl border border-slate-200 hover:shadow-lg transition">
+          <div class="text-3xl mb-4">📝</div>
+          <h3 class="font-bold text-lg text-slate-900">Certified Translation</h3>
+          <p class="text-sm text-slate-600 mt-2">What Immigration and City Halls accept for certificates.</p>
+        </a>
       </div>
     </section>
 
     <!-- Hub B: Professional Services -->
-    <section id="hub-b" class="mb-16 bg-blue-50 -mx-4 sm:-mx-6 px-4 sm:px-6 py-12 rounded-3xl">
+    <section id="hub-b" class="mb-16 bg-blue-50 border border-blue-200 px-6 sm:px-10 py-12 rounded-3xl">
       <div class="max-w-4xl mx-auto text-center mb-8">
-        <h2 class="text-2xl font-bold text-blue-900" data-i18n="hub-b-title">Professional Services & Consultation</h2>
-        <p class="text-sm text-blue-700 mt-2" data-i18n="hub-b-desc">Visa Help, Translation, Rirekisho Writing, 1-on-1 Support</p>
+        <div class="inline-block bg-blue-100 text-blue-800 text-xs font-bold px-3 py-1 rounded-full mb-3" data-i18n="hub-b-lang-note">Support available in English, 日本語, नेपाली and हिन्दी</div>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-blue-900" data-i18n="hub-b-title">Professional Services &amp; Consultation</h2>
+        <p class="text-sm sm:text-base text-blue-800 mt-2" data-i18n="hub-b-desc">Fixed-price Visa Review, Certified Translation, City Hall Support &amp; Rirekisho Writing</p>
       </div>
-      <div class="max-w-3xl mx-auto text-center">
-        <a href="services.html" class="inline-block bg-blue-600 text-white font-bold py-4 px-8 rounded-xl hover:bg-blue-700 transition shadow-md">
-          Explore Our Premium Services →
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 max-w-5xl mx-auto mb-8">
+        <a href="services.html?service=visa#request" class="bg-white p-5 rounded-2xl border border-blue-200 hover:border-blue-500 hover:shadow-md transition flex flex-col">
+          <div class="text-2xl mb-2">🛂</div>
+          <div class="font-bold text-slate-900 text-sm" data-i18n="svc-1-title">Visa Documentation &amp; Review</div>
+          <div class="text-blue-700 font-extrabold text-lg mt-auto pt-3">¥15,000<span class="text-xs font-medium text-slate-500"> +</span></div>
         </a>
+        <a href="services.html?service=translation#request" class="bg-white p-5 rounded-2xl border border-blue-200 hover:border-blue-500 hover:shadow-md transition flex flex-col">
+          <div class="text-2xl mb-2">📝</div>
+          <div class="font-bold text-slate-900 text-sm" data-i18n="svc-2-title">Certified Translation</div>
+          <div class="text-blue-700 font-extrabold text-lg mt-auto pt-3">¥4,500<span class="text-xs font-medium text-slate-500"> /page</span></div>
+        </a>
+        <a href="services.html?service=city-hall#request" class="bg-white p-5 rounded-2xl border border-blue-200 hover:border-blue-500 hover:shadow-md transition flex flex-col">
+          <div class="text-2xl mb-2">🪪</div>
+          <div class="font-bold text-slate-900 text-sm" data-i18n="svc-3-title">Residence Card &amp; City Hall Support</div>
+          <div class="text-blue-700 font-extrabold text-lg mt-auto pt-3">¥9,800<span class="text-xs font-medium text-slate-500"> +</span></div>
+        </a>
+        <a href="services.html?service=rirekisho#request" class="bg-white p-5 rounded-2xl border border-blue-200 hover:border-blue-500 hover:shadow-md transition flex flex-col">
+          <div class="text-2xl mb-2">💼</div>
+          <div class="font-bold text-slate-900 text-sm" data-i18n="svc-4-title">Rirekisho &amp; Job Application Pack</div>
+          <div class="text-blue-700 font-extrabold text-lg mt-auto pt-3">¥12,000<span class="text-xs font-medium text-slate-500"> +</span></div>
+        </a>
+      </div>
+      <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+        <a href="services.html#request" class="inline-block bg-blue-600 text-white font-bold py-3.5 px-8 rounded-xl hover:bg-blue-700 transition shadow-md" data-i18n="hub-b-cta">Request a Free Quote →</a>
+        <a href="services.html?service=retainer#request" class="inline-block bg-white text-blue-800 border border-blue-300 font-semibold py-3.5 px-6 rounded-xl hover:bg-blue-100 transition text-sm">Settle-In Support — ¥7,900/mo</a>
       </div>
     </section>
 
@@ -349,6 +404,9 @@
             <li><a href="guides/foreigner-housing-guide.html" class="hover:text-red-600">Housing Guide</a></li>
             <li><a href="guides/sim-banking-setup.html" class="hover:text-red-600">SIM &amp; Banking</a></li>
             <li><a href="guides/rakuten-card-points-guide.html" class="hover:text-red-600">Rakuten Card &amp; Points</a></li>
+            <li><a href="guides/rirekisho-and-job-hunting-japan.html" class="hover:text-red-600">Rirekisho &amp; Job Hunting</a></li>
+            <li><a href="guides/zairyu-card-city-hall-guide.html" class="hover:text-red-600">Zairyu Card &amp; City Hall</a></li>
+            <li><a href="guides/certified-translation-japan-immigration.html" class="hover:text-red-600">Certified Translation</a></li>
           </ul>
         </div>
         <div>
