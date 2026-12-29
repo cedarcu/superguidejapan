@@ -36,7 +36,7 @@ window.SGJ_CONFIG = {
     // writes every submission to a Google Sheet, emails you, and sends the
     // visitor an auto-reply in their own language.
     // Setup: google-apps-script/README.md  (about 10 minutes, free).
-    endpoint: '',       // TODO: 'https://script.google.com/macros/s/AKfy.../exec'
+    endpoint: 'https://script.google.com/macros/s/AKfycby-N8dfc7lxrI6A-GKKbYqQNnRK20rp9J1N5zDV6L_9R9pWv52pOdwyKwUrTM8MldxwqQ/exec',
 
     // Optional per-form overrides. Only used when `endpoint` above is empty.
     consultation: '',   // e.g. a Formspree endpoint
