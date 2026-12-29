@@ -81,8 +81,9 @@
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <style> body { font-family: 'Inter', system-ui, sans-serif; } </style>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@400;500;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <style>/* typography moved to css/modern.css */</style>
+  <link rel="stylesheet" href="../css/modern.css">
 
   <script src="../js/config.js"></script>
   <script src="../js/i18n.js"></script>
@@ -133,6 +134,9 @@
 <main class="max-w-3xl mx-auto px-4 sm:px-6 py-12 flex-1">
     <nav aria-label="Breadcrumb" class="text-sm text-slate-500 mb-6"><a href="../index.html" class="hover:text-red-600">Home</a> <span class="mx-1">/</span> <a href="../index.html#hubs" class="hover:text-red-600">Guides</a> <span class="mx-1">/</span> <span class="text-slate-700">Top 10 Must-Visit Spots</span></nav>
     <h1 class="text-3xl sm:text-4xl font-extrabold mb-6 leading-tight">Top 10 Must-Visit Iconic Spots in Japan</h1>
+    <div data-cover-photo class="my-6 rounded-3xl overflow-hidden border border-slate-200 shadow-md sgj-reveal aspect-[16/9] max-h-[380px]">
+      <img src="../assets/images/kyoto-torii.jpg" alt="Early morning sunlight through vermilion torii gates in Kyoto" class="w-full h-full object-cover" loading="eager">
+    </div>
 
     <div class="space-y-6">
       <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">

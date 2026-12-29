@@ -59,8 +59,9 @@
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <style> body { font-family: 'Inter', system-ui, sans-serif; } </style>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@400;500;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <style>/* typography moved to css/modern.css */</style>
+  <link rel="stylesheet" href="css/modern.css">
 
   <script src="js/config.js"></script>
   <script src="js/i18n.js"></script>
@@ -111,102 +112,127 @@
     </div>
   </header>
 <!-- Hero Section -->
-  <section class="bg-white border-b border-slate-200 py-16 sm:py-24">
-    <div class="max-w-4xl mx-auto px-4 sm:px-6 text-center">
-      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-red-50 text-red-700 text-xs font-semibold mb-6">
-        <span>🇯🇵</span> <span data-i18n="hero-updated">Updated for 2026 Travelers & Expats</span>
+  <section class="sgj-hero pt-20 pb-28 sm:pt-28 sm:pb-32 text-white">
+    <div class="sgj-hero-media">
+      <img src="assets/images/hero-japan.jpg" alt="Mount Fuji and Chureito Pagoda framed by cherry blossoms at golden hour" fetchpriority="high">
+    </div>
+    <div class="sgj-hero-scrim"></div>
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 text-center">
+      <div class="sgj-glass inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-white text-xs font-semibold mb-6">
+        <span>🇯🇵</span> <span data-i18n="hero-updated">Updated for 2026 Travelers &amp; Expats</span>
       </div>
-      <h1 class="text-4xl sm:text-6xl font-extrabold text-slate-900 tracking-tight leading-tight">
+      <h1 class="text-4xl sm:text-6xl font-extrabold text-white tracking-tight leading-[1.08] drop-shadow-sm">
         <span data-i18n="hero-title">Explore Japan with Confidence</span>
       </h1>
-      <p class="mt-6 text-lg sm:text-xl text-slate-600 max-w-2xl mx-auto leading-relaxed" data-i18n="hero-desc">
+      <p class="mt-6 text-lg sm:text-xl text-slate-100 max-w-2xl mx-auto leading-relaxed drop-shadow-sm" data-i18n="hero-desc">
         Everything you need to navigate Japan seamlessly: bullet train booking, digital IC cards, best eSIMs, and verified local itineraries.
       </p>
-      
+
       <!-- CTA Buttons -->
-      <div class="mt-8 flex flex-col sm:flex-row justify-center gap-4">
-        <a href="travel.html" class="bg-red-600 text-white font-semibold py-3 px-6 rounded-lg hover:bg-red-700 transition shadow-sm" data-i18n="cta-travel">Book Tours &amp; Tickets</a>
-        <a href="services.html" class="bg-white text-slate-700 border border-slate-300 font-semibold py-3 px-6 rounded-lg hover:bg-slate-50 transition shadow-sm" data-i18n="cta-services">Visa &amp; Translation Services</a>
-        <a href="guides/japan-manners-and-etiquette.html" class="bg-white text-slate-700 border border-slate-300 font-semibold py-3 px-6 rounded-lg hover:bg-slate-50 transition shadow-sm" data-i18n="cta-manners">Japan Manners Checklist</a>
+      <div class="mt-9 flex flex-col sm:flex-row justify-center gap-3.5">
+        <a href="travel.html" class="bg-red-600 text-white font-bold py-3.5 px-7 rounded-xl hover:bg-red-700 transition shadow-lg shadow-red-900/30" data-i18n="cta-travel">Book Tours &amp; Tickets</a>
+        <a href="services.html" class="sgj-glass text-white font-semibold py-3.5 px-7 rounded-xl hover:bg-white/25 transition" data-i18n="cta-services">Visa &amp; Translation Services</a>
+        <a href="guides/japan-manners-and-etiquette.html" class="sgj-glass text-white font-semibold py-3.5 px-7 rounded-xl hover:bg-white/25 transition" data-i18n="cta-manners">Japan Manners Checklist</a>
       </div>
 
       <!-- Quick Essentials Bar (Affiliates with live internal fallbacks) -->
-      <div class="mt-10 grid grid-cols-2 sm:grid-cols-4 gap-3 max-w-3xl mx-auto text-left">
-        <a href="#rakuten" data-fallback-href="guides/rakuten-card-points-guide.html" class="p-4 bg-slate-50 rounded-xl border border-slate-200 hover:border-red-400 hover:shadow-sm transition block">
+      <div class="mt-12 grid grid-cols-2 sm:grid-cols-4 gap-3 max-w-3xl mx-auto text-left">
+        <a href="#rakuten" data-fallback-href="guides/rakuten-card-points-guide.html" class="sgj-glass-light sgj-card p-4 rounded-2xl hover:border-red-400 block text-slate-900">
           <div class="text-xl">💳</div>
-          <div class="font-semibold text-slate-900 text-sm mt-1">Rakuten Card</div>
-          <div class="text-xs text-slate-500" data-i18n="quick-rakuten-sub">Guide &amp; Bonus</div>
+          <div class="font-bold text-slate-900 text-sm mt-1">Rakuten Card</div>
+          <div class="text-xs text-slate-600" data-i18n="quick-rakuten-sub">Guide &amp; Bonus</div>
         </a>
-        <a href="#esim" data-fallback-href="travel.html#essentials" class="p-4 bg-slate-50 rounded-xl border border-slate-200 hover:border-red-400 hover:shadow-sm transition block">
+        <a href="#esim" data-fallback-href="travel.html#essentials" class="sgj-glass-light sgj-card p-4 rounded-2xl hover:border-red-400 block text-slate-900">
           <div class="text-xl">📶</div>
-          <div class="font-semibold text-slate-900 text-sm mt-1">Japan eSIM</div>
-          <div class="text-xs text-slate-500" data-i18n="quick-esim-sub">Instant Connection</div>
+          <div class="font-bold text-slate-900 text-sm mt-1">Japan eSIM</div>
+          <div class="text-xs text-slate-600" data-i18n="quick-esim-sub">Instant Connection</div>
         </a>
-        <a href="#wise" data-fallback-href="guides/sim-banking-setup.html" class="p-4 bg-slate-50 rounded-xl border border-slate-200 hover:border-red-400 hover:shadow-sm transition block">
+        <a href="#wise" data-fallback-href="guides/sim-banking-setup.html" class="sgj-glass-light sgj-card p-4 rounded-2xl hover:border-red-400 block text-slate-900">
           <div class="text-xl">💸</div>
-          <div class="font-semibold text-slate-900 text-sm mt-1">Wise</div>
-          <div class="text-xs text-slate-500" data-i18n="quick-wise-sub">Banking &amp; Transfers</div>
+          <div class="font-bold text-slate-900 text-sm mt-1">Wise</div>
+          <div class="text-xs text-slate-600" data-i18n="quick-wise-sub">Banking &amp; Transfers</div>
         </a>
-        <a href="#klook" data-fallback-href="travel.html#tickets" class="p-4 bg-slate-50 rounded-xl border border-slate-200 hover:border-red-400 hover:shadow-sm transition block">
+        <a href="#klook" data-fallback-href="travel.html#tickets" class="sgj-glass-light sgj-card p-4 rounded-2xl hover:border-red-400 block text-slate-900">
           <div class="text-xl">🎟️</div>
-          <div class="font-semibold text-slate-900 text-sm mt-1">Klook/KKday</div>
-          <div class="text-xs text-slate-500" data-i18n="quick-klook-sub">Tickets &amp; Tours</div>
+          <div class="font-bold text-slate-900 text-sm mt-1">Klook/KKday</div>
+          <div class="text-xs text-slate-600" data-i18n="quick-klook-sub">Tickets &amp; Tours</div>
         </a>
       </div>
     </div>
   </section>
 
   <!-- Main Content Hubs -->
-  <main id="hubs" class="max-w-6xl mx-auto px-4 sm:px-6 py-16 flex-1">
+  <main id="hubs" class="max-w-6xl mx-auto px-4 sm:px-6 py-14 flex-1">
+
+    <!-- Interactive Live Guide Finder -->
+    <section id="guide-finder" class="sgj-reveal -mt-20 relative z-20 mb-14 bg-white border border-slate-200 rounded-2xl shadow-xl shadow-slate-900/5 p-5 sm:p-6">
+      <div class="flex flex-col md:flex-row md:items-center gap-4">
+        <div class="relative flex-1">
+          <span class="pointer-events-none absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-400">🔍</span>
+          <input type="search" data-guide-search data-i18n="search-guides-ph" placeholder="Search guides (visa, Rakuten, Kyoto, housing, Rirekisho...)"
+                 class="w-full rounded-xl border border-slate-200 bg-slate-50 pl-10 pr-4 py-3 text-sm text-slate-900 focus:bg-white focus:border-red-500 focus:ring-2 focus:ring-red-200 outline-none transition">
+        </div>
+        <div class="flex flex-wrap items-center gap-2 text-xs font-semibold">
+          <button type="button" data-filter-btn="all" class="sgj-pill is-active px-3.5 py-2 rounded-full border border-slate-200 bg-white text-slate-700" data-i18n="filter-all">All Guides</button>
+          <button type="button" data-filter-btn="living" class="sgj-pill px-3.5 py-2 rounded-full border border-slate-200 bg-white text-slate-700" data-i18n="filter-living">Living &amp; Visas</button>
+          <button type="button" data-filter-btn="travel" class="sgj-pill px-3.5 py-2 rounded-full border border-slate-200 bg-white text-slate-700" data-i18n="filter-travel">Travel</button>
+          <button type="button" data-filter-btn="culture" class="sgj-pill px-3.5 py-2 rounded-full border border-slate-200 bg-white text-slate-700" data-i18n="filter-culture">Culture &amp; Anime</button>
+          <span data-guide-count class="text-slate-500 pl-1"></span>
+        </div>
+      </div>
+      <div data-guide-empty hidden class="mt-4 pt-4 border-t border-slate-100 text-center text-sm text-slate-600">
+        No guides matched your search. <button type="button" data-guide-reset class="text-red-600 font-semibold underline ml-1">Show all guides</button>
+      </div>
+    </section>
 
     <!-- Hub A: Living, Ethics & Finance -->
-    <section id="hub-a" class="mb-16">
+    <section id="hub-a" data-guide-section class="mb-16 sgj-reveal">
       <div class="mb-8">
-        <h2 class="text-2xl font-bold text-slate-900" data-i18n="hub-a-title">Living, Ethics & Finance</h2>
-        <p class="text-sm text-slate-500" data-i18n="hub-a-desc">Japan Manners & Rules, Rakuten Cards & Points, Visas, Budget Living, Housing, Banking</p>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900" data-i18n="hub-a-title">Living, Ethics &amp; Finance</h2>
+        <p class="text-sm sm:text-base text-slate-500 mt-1" data-i18n="hub-a-desc">Japan Manners &amp; Rules, Rakuten Cards &amp; Points, Visas, Housing, Banking, Rirekisho &amp; Translations</p>
       </div>
       <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-        <a href="guides/japan-manners-and-etiquette.html" class="block bg-white p-6 rounded-2xl border border-slate-200 hover:shadow-lg transition">
+        <a href="guides/japan-manners-and-etiquette.html" data-guide-card data-guide-cat="living" data-guide-tags="manners etiquette rules garbage train onsen" class="sgj-card block bg-white p-6 rounded-2xl border border-slate-200">
           <div class="text-3xl mb-4">🙇‍♂️</div>
-          <h3 class="font-bold text-lg text-slate-900">Japan Manners & Etiquette</h3>
+          <h3 class="font-bold text-lg text-slate-900">Japan Manners &amp; Etiquette</h3>
           <p class="text-sm text-slate-600 mt-2">Essential rules for transport, garbage, and daily life.</p>
         </a>
-        <a href="guides/rakuten-card-points-guide.html" class="block bg-white p-6 rounded-2xl border border-slate-200 hover:shadow-lg transition">
+        <a href="guides/rakuten-card-points-guide.html" data-guide-card data-guide-cat="living" data-guide-tags="credit card points poikatsu spu finance rakuten" class="sgj-card block bg-white p-6 rounded-2xl border border-slate-200">
           <div class="text-3xl mb-4">💳</div>
-          <h3 class="font-bold text-lg text-slate-900">Rakuten Card & Points</h3>
+          <h3 class="font-bold text-lg text-slate-900">Rakuten Card &amp; Points</h3>
           <p class="text-sm text-slate-600 mt-2">How to apply and maximize the Rakuten economy (Poi-katsu).</p>
         </a>
-        <a href="guides/student-visa-and-costs.html" class="block bg-white p-6 rounded-2xl border border-slate-200 hover:shadow-lg transition">
+        <a href="guides/student-visa-and-costs.html" data-guide-card data-guide-cat="living" data-guide-tags="visa student ssw 28 hour work tuition cost" class="sgj-card block bg-white p-6 rounded-2xl border border-slate-200">
           <div class="text-3xl mb-4">🎓</div>
-          <h3 class="font-bold text-lg text-slate-900">Student & SSW Visas</h3>
+          <h3 class="font-bold text-lg text-slate-900">Student &amp; SSW Visas</h3>
           <p class="text-sm text-slate-600 mt-2">Visa types, initial costs, and the 28-hour work rule.</p>
         </a>
-        <a href="guides/budget-shopping-japan.html" class="block bg-white p-6 rounded-2xl border border-slate-200 hover:shadow-lg transition">
+        <a href="guides/budget-shopping-japan.html" data-guide-card data-guide-cat="living" data-guide-tags="cheap 100 yen daiso groceries discount second hand" class="sgj-card block bg-white p-6 rounded-2xl border border-slate-200">
           <div class="text-3xl mb-4">🛒</div>
           <h3 class="font-bold text-lg text-slate-900">Budget Shopping</h3>
           <p class="text-sm text-slate-600 mt-2">100-Yen shops, discount groceries, and second-hand stores.</p>
         </a>
-        <a href="guides/foreigner-housing-guide.html" class="block bg-white p-6 rounded-2xl border border-slate-200 hover:shadow-lg transition">
+        <a href="guides/foreigner-housing-guide.html" data-guide-card data-guide-cat="living" data-guide-tags="apartment rent ur housing key money guarantor contract" class="sgj-card block bg-white p-6 rounded-2xl border border-slate-200">
           <div class="text-3xl mb-4">🏠</div>
           <h3 class="font-bold text-lg text-slate-900">Foreigner Housing Guide</h3>
           <p class="text-sm text-slate-600 mt-2">Zero key money, UR Housing, and dealing with guarantors.</p>
         </a>
-        <a href="guides/sim-banking-setup.html" class="block bg-white p-6 rounded-2xl border border-slate-200 hover:shadow-lg transition">
+        <a href="guides/sim-banking-setup.html" data-guide-card data-guide-cat="living" data-guide-tags="bank yucho sim phone esim juminhyo wise remittance" class="sgj-card block bg-white p-6 rounded-2xl border border-slate-200">
           <div class="text-3xl mb-4">📱</div>
-          <h3 class="font-bold text-lg text-slate-900">SIM & Banking Setup</h3>
+          <h3 class="font-bold text-lg text-slate-900">SIM &amp; Banking Setup</h3>
           <p class="text-sm text-slate-600 mt-2">Opening a Yucho bank account and getting a local SIM.</p>
         </a>
-        <a href="guides/rirekisho-and-job-hunting-japan.html" class="block bg-white p-6 rounded-2xl border border-slate-200 hover:shadow-lg transition">
+        <a href="guides/rirekisho-and-job-hunting-japan.html" data-guide-card data-guide-cat="living" data-guide-tags="resume cv rirekisho shokumu keirekisho job interview" class="sgj-card block bg-white p-6 rounded-2xl border border-slate-200">
           <div class="text-3xl mb-4">💼</div>
           <h3 class="font-bold text-lg text-slate-900">Rirekisho &amp; Job Hunting</h3>
           <p class="text-sm text-slate-600 mt-2">Format rules, era dates, Self-PR and common mistakes.</p>
         </a>
-        <a href="guides/zairyu-card-city-hall-guide.html" class="block bg-white p-6 rounded-2xl border border-slate-200 hover:shadow-lg transition">
+        <a href="guides/zairyu-card-city-hall-guide.html" data-guide-card data-guide-cat="living" data-guide-tags="zairyu residence card city hall ward office pension insurance my number" class="sgj-card block bg-white p-6 rounded-2xl border border-slate-200">
           <div class="text-3xl mb-4">🪪</div>
           <h3 class="font-bold text-lg text-slate-900">Zairyu Card &amp; City Hall</h3>
           <p class="text-sm text-slate-600 mt-2">14-day registration, renewal, insurance and counter phrases.</p>
         </a>
-        <a href="guides/certified-translation-japan-immigration.html" class="block bg-white p-6 rounded-2xl border border-slate-200 hover:shadow-lg transition">
+        <a href="guides/certified-translation-japan-immigration.html" data-guide-card data-guide-cat="living" data-guide-tags="translation certified immigration birth marriage certificate nepali hindi" class="sgj-card block bg-white p-6 rounded-2xl border border-slate-200">
           <div class="text-3xl mb-4">📝</div>
           <h3 class="font-bold text-lg text-slate-900">Certified Translation</h3>
           <p class="text-sm text-slate-600 mt-2">What Immigration and City Halls accept for certificates.</p>
@@ -215,161 +241,179 @@
     </section>
 
     <!-- Hub B: Professional Services -->
-    <section id="hub-b" class="mb-16 bg-blue-50 border border-blue-200 px-6 sm:px-10 py-12 rounded-3xl">
-      <div class="max-w-4xl mx-auto text-center mb-8">
-        <div class="inline-block bg-blue-100 text-blue-800 text-xs font-bold px-3 py-1 rounded-full mb-3" data-i18n="hub-b-lang-note">Support available in English, 日本語, नेपाली and हिन्दी</div>
-        <h2 class="text-2xl sm:text-3xl font-extrabold text-blue-900" data-i18n="hub-b-title">Professional Services &amp; Consultation</h2>
-        <p class="text-sm sm:text-base text-blue-800 mt-2" data-i18n="hub-b-desc">Fixed-price Visa Review, Certified Translation, City Hall Support &amp; Rirekisho Writing</p>
+    <section id="hub-b" class="sgj-hero sgj-reveal mb-16 rounded-3xl px-6 sm:px-10 py-14 text-white shadow-xl">
+      <div class="sgj-hero-media">
+        <img src="assets/images/living-tokyo.jpg" alt="Modern Tokyo neighborhood canal street at twilight" loading="lazy">
       </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 max-w-5xl mx-auto mb-8">
-        <a href="services.html?service=visa#request" class="bg-white p-5 rounded-2xl border border-blue-200 hover:border-blue-500 hover:shadow-md transition flex flex-col">
+      <div class="sgj-hero-scrim"></div>
+      <div class="max-w-4xl mx-auto text-center mb-9">
+        <div class="sgj-glass inline-block text-white text-xs font-bold px-3.5 py-1.5 rounded-full mb-4" data-i18n="hub-b-lang-note">Support available in English, 日本語, नेपाली and हिन्दी</div>
+        <h2 class="text-2xl sm:text-4xl font-extrabold text-white" data-i18n="hub-b-title">Professional Services &amp; Consultation</h2>
+        <p class="text-sm sm:text-base text-slate-100 mt-3" data-i18n="hub-b-desc">Fixed-price Visa Review, Certified Translation, City Hall Support &amp; Rirekisho Writing</p>
+      </div>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 max-w-5xl mx-auto mb-9">
+        <a href="services.html?service=visa#request" class="sgj-glass-light sgj-card p-5 rounded-2xl flex flex-col text-slate-900">
           <div class="text-2xl mb-2">🛂</div>
           <div class="font-bold text-slate-900 text-sm" data-i18n="svc-1-title">Visa Documentation &amp; Review</div>
           <div class="text-blue-700 font-extrabold text-lg mt-auto pt-3">¥15,000<span class="text-xs font-medium text-slate-500"> +</span></div>
         </a>
-        <a href="services.html?service=translation#request" class="bg-white p-5 rounded-2xl border border-blue-200 hover:border-blue-500 hover:shadow-md transition flex flex-col">
+        <a href="services.html?service=translation#request" class="sgj-glass-light sgj-card p-5 rounded-2xl flex flex-col text-slate-900">
           <div class="text-2xl mb-2">📝</div>
           <div class="font-bold text-slate-900 text-sm" data-i18n="svc-2-title">Certified Translation</div>
           <div class="text-blue-700 font-extrabold text-lg mt-auto pt-3">¥4,500<span class="text-xs font-medium text-slate-500"> /page</span></div>
         </a>
-        <a href="services.html?service=city-hall#request" class="bg-white p-5 rounded-2xl border border-blue-200 hover:border-blue-500 hover:shadow-md transition flex flex-col">
+        <a href="services.html?service=city-hall#request" class="sgj-glass-light sgj-card p-5 rounded-2xl flex flex-col text-slate-900">
           <div class="text-2xl mb-2">🪪</div>
           <div class="font-bold text-slate-900 text-sm" data-i18n="svc-3-title">Residence Card &amp; City Hall Support</div>
           <div class="text-blue-700 font-extrabold text-lg mt-auto pt-3">¥9,800<span class="text-xs font-medium text-slate-500"> +</span></div>
         </a>
-        <a href="services.html?service=rirekisho#request" class="bg-white p-5 rounded-2xl border border-blue-200 hover:border-blue-500 hover:shadow-md transition flex flex-col">
+        <a href="services.html?service=rirekisho#request" class="sgj-glass-light sgj-card p-5 rounded-2xl flex flex-col text-slate-900">
           <div class="text-2xl mb-2">💼</div>
           <div class="font-bold text-slate-900 text-sm" data-i18n="svc-4-title">Rirekisho &amp; Job Application Pack</div>
           <div class="text-blue-700 font-extrabold text-lg mt-auto pt-3">¥12,000<span class="text-xs font-medium text-slate-500"> +</span></div>
         </a>
       </div>
       <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
-        <a href="services.html#request" class="inline-block bg-blue-600 text-white font-bold py-3.5 px-8 rounded-xl hover:bg-blue-700 transition shadow-md" data-i18n="hub-b-cta">Request a Free Quote →</a>
-        <a href="services.html?service=retainer#request" class="inline-block bg-white text-blue-800 border border-blue-300 font-semibold py-3.5 px-6 rounded-xl hover:bg-blue-100 transition text-sm">Settle-In Support — ¥7,900/mo</a>
+        <a href="services.html#request" class="inline-block bg-blue-600 text-white font-bold py-3.5 px-8 rounded-xl hover:bg-blue-700 transition shadow-lg" data-i18n="hub-b-cta">Request a Free Quote →</a>
+        <a href="services.html?service=retainer#request" class="sgj-glass inline-block text-white font-semibold py-3.5 px-6 rounded-xl hover:bg-white/25 transition text-sm">Settle-In Support — ¥7,900/mo</a>
       </div>
     </section>
 
-    <!-- Travel booking hub: the highest-intent section for trip planners. -->
-    <section id="hub-travel" class="mb-16">
-      <div class="bg-gradient-to-br from-red-600 to-red-800 text-white rounded-3xl p-8 sm:p-12 shadow-lg">
-        <div class="flex flex-col lg:flex-row lg:items-center gap-8">
-          <div class="flex-1">
-            <div class="inline-block bg-white/20 text-xs font-bold uppercase tracking-wide px-3 py-1 rounded-full mb-4">Plan &amp; book</div>
-            <h2 class="text-2xl sm:text-3xl font-extrabold">Book tours, tickets, rail and stays</h2>
-            <p class="mt-3 text-red-100 max-w-2xl">We compare HIS Visit Japan, Klook, Trip.com, Viator, KKday, Veltra and Rakuten Travel, and tell you which one to use for each part of your trip — including when <em>not</em> to buy a JR Pass.</p>
-            <div class="mt-5 flex flex-wrap gap-2 text-sm">
-              <span class="bg-white/15 px-3 py-1.5 rounded-lg">🗻 Day trips</span>
-              <span class="bg-white/15 px-3 py-1.5 rounded-lg">🎢 Theme park tickets</span>
-              <span class="bg-white/15 px-3 py-1.5 rounded-lg">🚅 Shinkansen &amp; passes</span>
-              <span class="bg-white/15 px-3 py-1.5 rounded-lg">♨️ Ryokan &amp; onsen</span>
-              <span class="bg-white/15 px-3 py-1.5 rounded-lg">📶 eSIM &amp; transfers</span>
-            </div>
-          </div>
-          <div class="shrink-0">
-            <a href="travel.html" class="inline-block bg-white text-red-700 font-bold px-8 py-4 rounded-xl hover:bg-red-50 transition shadow-md">Open the travel hub →</a>
+    <!-- Travel booking hub -->
+    <section id="hub-travel" class="sgj-hero sgj-reveal mb-16 rounded-3xl p-8 sm:p-14 text-white shadow-xl">
+      <div class="sgj-hero-media">
+        <img src="assets/images/travel-shinkansen.jpg" alt="White Shinkansen bullet train passing Mount Fuji" loading="lazy">
+      </div>
+      <div class="sgj-hero-scrim-left"></div>
+      <div class="flex flex-col lg:flex-row lg:items-center gap-8">
+        <div class="flex-1">
+          <div class="sgj-glass inline-block text-xs font-bold uppercase tracking-wide px-3.5 py-1.5 rounded-full mb-4">Plan &amp; book</div>
+          <h2 class="text-2xl sm:text-4xl font-extrabold text-white">Book tours, tickets, rail and stays</h2>
+          <p class="mt-3 text-slate-100 max-w-2xl leading-relaxed">Compare HIS Visit Japan, Klook, Trip.com, Viator, KKday, Veltra and Rakuten Travel — plus test your itinerary in our interactive <strong>JR Pass Calculator</strong>.</p>
+          <div class="mt-5 flex flex-wrap gap-2 text-sm">
+            <span class="sgj-glass px-3 py-1.5 rounded-lg">🗻 Day trips</span>
+            <span class="sgj-glass px-3 py-1.5 rounded-lg">🎢 Theme park tickets</span>
+            <span class="sgj-glass px-3 py-1.5 rounded-lg">🚅 JR Pass Calculator</span>
+            <span class="sgj-glass px-3 py-1.5 rounded-lg">♨️ Ryokan &amp; onsen</span>
+            <span class="sgj-glass px-3 py-1.5 rounded-lg">📶 eSIM &amp; transfers</span>
           </div>
         </div>
-      </div>
-    </section>
-
-    <!-- Shop hub: authentic crafts, the highest order values on the site. -->
-    <section id="hub-shop" class="mb-16">
-      <div class="bg-white border-2 border-slate-200 rounded-3xl p-8 sm:p-12 shadow-sm">
-        <div class="flex flex-col lg:flex-row lg:items-center gap-8">
-          <div class="flex-1">
-            <div class="inline-block bg-red-50 text-red-700 text-xs font-bold uppercase tracking-wide px-3 py-1 rounded-full mb-4">Authentic crafts</div>
-            <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900">Shop the real thing</h2>
-            <p class="mt-3 text-slate-600 max-w-2xl">Hina dolls from Iwatsuki, shincha from Chiran, kintsugi, kimono, washi, iaito and Chiikawa goods — with the authenticity checks that separate a workshop piece from a factory copy, and how to get it shipped.</p>
-            <div class="mt-5 flex flex-wrap gap-2 text-sm">
-              <span class="bg-slate-100 text-slate-700 px-3 py-1.5 rounded-lg">🎎 Hina dolls</span>
-              <span class="bg-slate-100 text-slate-700 px-3 py-1.5 rounded-lg">🍵 Shincha &amp; matcha</span>
-              <span class="bg-slate-100 text-slate-700 px-3 py-1.5 rounded-lg">🏺 Kintsugi</span>
-              <span class="bg-slate-100 text-slate-700 px-3 py-1.5 rounded-lg">👘 Kimono</span>
-              <span class="bg-slate-100 text-slate-700 px-3 py-1.5 rounded-lg">🔪 Knives</span>
-              <span class="bg-slate-100 text-slate-700 px-3 py-1.5 rounded-lg">🐹 Chiikawa</span>
-            </div>
-          </div>
-          <div class="shrink-0">
-            <a href="shop.html" class="inline-block bg-slate-900 text-white font-bold px-8 py-4 rounded-xl hover:bg-slate-800 transition shadow-md">Open the shop →</a>
-          </div>
+        <div class="shrink-0">
+          <a href="travel.html" class="inline-block bg-white text-slate-900 font-bold px-8 py-4 rounded-xl hover:bg-red-50 transition shadow-lg">Open the travel hub <span class="sgj-arrow">→</span></a>
         </div>
       </div>
     </section>
 
-    <!-- Learn & Earn: the two hubs aimed at residents rather than visitors. -->
-    <section id="hub-learn-earn" class="mb-16 grid md:grid-cols-2 gap-6">
-      <div class="bg-white border-2 border-slate-200 rounded-3xl p-8 shadow-sm flex flex-col">
-        <div class="inline-block self-start bg-blue-50 text-blue-700 text-xs font-bold uppercase tracking-wide px-3 py-1 rounded-full mb-4">Learn</div>
-        <h2 class="text-2xl font-extrabold text-slate-900">Japanese &amp; AI tools</h2>
-        <p class="mt-3 text-slate-600 flex-1">WaniKani, Bunpro, italki and language schools — plus the AI tools that make reading a Japanese contract or tax letter survivable.</p>
-        <div class="mt-5 flex flex-wrap gap-2 text-sm">
-          <span class="bg-slate-100 text-slate-700 px-3 py-1.5 rounded-lg">🈶 JLPT prep</span>
-          <span class="bg-slate-100 text-slate-700 px-3 py-1.5 rounded-lg">💬 Tutors</span>
-          <span class="bg-slate-100 text-slate-700 px-3 py-1.5 rounded-lg">🤖 AI tools</span>
+    <!-- Shop hub: split editorial image + copy -->
+    <section id="hub-shop" class="sgj-reveal mb-16">
+      <div class="sgj-card bg-white border border-slate-200 rounded-3xl overflow-hidden shadow-sm grid lg:grid-cols-12">
+        <div class="lg:col-span-5 sgj-card-media min-h-[240px]">
+          <img src="assets/images/shop-crafts.jpg" alt="Kintsugi ceramic bowl, whisked matcha tea, folded indigo kimono and washi paper" loading="lazy" class="sgj-card-img w-full h-full object-cover">
         </div>
-        <a href="learn.html" class="mt-6 inline-block self-start bg-slate-900 text-white font-bold px-7 py-3 rounded-xl hover:bg-slate-800 transition">Start learning →</a>
+        <div class="lg:col-span-7 p-8 sm:p-11 flex flex-col justify-center">
+          <div class="inline-block self-start bg-red-50 text-red-700 text-xs font-bold uppercase tracking-wide px-3 py-1 rounded-full mb-4">Authentic crafts</div>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900">Shop the real thing</h2>
+          <p class="mt-3 text-slate-600 leading-relaxed">Hina dolls from Iwatsuki, shincha from Chiran, kintsugi, kimono, washi, iaito and Chiikawa goods — with the authenticity checks that separate a workshop piece from a factory copy, and how to get it shipped.</p>
+          <div class="mt-5 flex flex-wrap gap-2 text-xs font-medium">
+            <span class="bg-slate-100 text-slate-700 px-3 py-1.5 rounded-lg">🎎 Hina dolls</span>
+            <span class="bg-slate-100 text-slate-700 px-3 py-1.5 rounded-lg">🍵 Shincha &amp; matcha</span>
+            <span class="bg-slate-100 text-slate-700 px-3 py-1.5 rounded-lg">🏺 Kintsugi</span>
+            <span class="bg-slate-100 text-slate-700 px-3 py-1.5 rounded-lg">👘 Kimono</span>
+            <span class="bg-slate-100 text-slate-700 px-3 py-1.5 rounded-lg">🔪 Knives</span>
+          </div>
+          <a href="shop.html" class="mt-7 inline-block self-start bg-slate-900 text-white font-bold px-8 py-3.5 rounded-xl hover:bg-slate-800 transition shadow-md">Open the shop <span class="sgj-arrow">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Learn & Earn dual visual cards -->
+    <section id="hub-learn-earn" class="sgj-reveal mb-16 grid md:grid-cols-2 gap-6">
+      <div class="sgj-card bg-white border border-slate-200 rounded-3xl overflow-hidden shadow-sm flex flex-col">
+        <div class="sgj-card-media h-48">
+          <img src="assets/images/learn-study.jpg" alt="Minimalist sunlit Japanese study desk with notebook, laptop and green tea" loading="lazy" class="sgj-card-img w-full h-full object-cover">
+        </div>
+        <div class="p-7 flex flex-col flex-1">
+          <div class="inline-block self-start bg-blue-50 text-blue-700 text-xs font-bold uppercase tracking-wide px-3 py-1 rounded-full mb-3">Learn</div>
+          <h2 class="text-2xl font-extrabold text-slate-900">Japanese &amp; AI tools</h2>
+          <p class="mt-2.5 text-slate-600 flex-1 text-sm leading-relaxed">WaniKani, Bunpro, italki and language schools — plus an interactive <strong>JLPT Study-Plan Picker</strong> and AI tools for Japanese contracts.</p>
+          <a href="learn.html" class="mt-6 inline-block self-start bg-slate-900 text-white font-bold px-7 py-3 rounded-xl hover:bg-slate-800 transition">Start learning <span class="sgj-arrow">→</span></a>
+        </div>
       </div>
 
-      <div class="bg-white border-2 border-slate-200 rounded-3xl p-8 shadow-sm flex flex-col">
-        <div class="inline-block self-start bg-green-50 text-green-700 text-xs font-bold uppercase tracking-wide px-3 py-1 rounded-full mb-4">Earn</div>
-        <h2 class="text-2xl font-extrabold text-slate-900">Points &amp; cashback</h2>
-        <p class="mt-3 text-slate-600 flex-1">Poi-katsu done properly: furusato nozei, the right credit card, SIM switching campaigns and point sites — worth six figures of yen a year.</p>
-        <div class="mt-5 flex flex-wrap gap-2 text-sm">
-          <span class="bg-slate-100 text-slate-700 px-3 py-1.5 rounded-lg">🎁 Furusato nozei</span>
-          <span class="bg-slate-100 text-slate-700 px-3 py-1.5 rounded-lg">💳 Cards</span>
-          <span class="bg-slate-100 text-slate-700 px-3 py-1.5 rounded-lg">📶 SIM 乗り換え</span>
+      <div class="sgj-card bg-white border border-slate-200 rounded-3xl overflow-hidden shadow-sm flex flex-col">
+        <div class="sgj-card-media h-48">
+          <img src="assets/images/earn-tokyo-night.jpg" alt="Tokyo glass towers illuminated at twilight blue hour" loading="lazy" class="sgj-card-img w-full h-full object-cover">
         </div>
-        <a href="earn.html" class="mt-6 inline-block self-start bg-green-700 text-white font-bold px-7 py-3 rounded-xl hover:bg-green-800 transition">Start earning →</a>
+        <div class="p-7 flex flex-col flex-1">
+          <div class="inline-block self-start bg-green-50 text-green-700 text-xs font-bold uppercase tracking-wide px-3 py-1 rounded-full mb-3">Earn</div>
+          <h2 class="text-2xl font-extrabold text-slate-900">Points &amp; cashback</h2>
+          <p class="mt-2.5 text-slate-600 flex-1 text-sm leading-relaxed">Poi-katsu done properly: furusato nozei, credit cards, SIM switching and an interactive <strong>annual savings estimator</strong>.</p>
+          <a href="earn.html" class="mt-6 inline-block self-start bg-green-700 text-white font-bold px-7 py-3 rounded-xl hover:bg-green-800 transition">Start earning <span class="sgj-arrow">→</span></a>
+        </div>
       </div>
     </section>
 
     <!-- Hub C: Explore Japan (Top 10 Travel Guides) -->
-    <section id="hub-c" class="mb-16">
+    <section id="hub-c" data-guide-section class="mb-16 sgj-reveal">
       <div class="mb-8">
-        <h2 class="text-2xl font-bold text-slate-900" data-i18n="hub-c-title">Explore Japan: Top 10 Travel Guides</h2>
-        <p class="text-sm text-slate-500" data-i18n="hub-c-desc">Iconic Spots, Budget Hotels & Onsen, Food, Theme Parks, Shopping</p>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900" data-i18n="hub-c-title">Explore Japan: Top 10 Travel Guides</h2>
+        <p class="text-sm sm:text-base text-slate-500 mt-1" data-i18n="hub-c-desc">Iconic Spots, Budget Hotels &amp; Onsen, Food, Theme Parks, Shopping</p>
       </div>
       <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-        <a href="guides/top-10-must-visit-japan.html" class="block bg-white p-6 rounded-2xl border border-slate-200 hover:shadow-lg transition">
-          <div class="text-3xl mb-4">⛩️</div>
-          <h3 class="font-bold text-lg text-slate-900">Top 10 Must-Visit Spots</h3>
+        <a href="guides/top-10-must-visit-japan.html" data-guide-card data-guide-cat="travel" data-guide-tags="kyoto tokyo fuji osaka spots sightseeing itinerary" class="sgj-card block bg-white rounded-2xl border border-slate-200 overflow-hidden md:col-span-2 lg:col-span-2 grid sm:grid-cols-2">
+          <div class="sgj-card-media min-h-[180px]">
+            <img src="assets/images/kyoto-torii.jpg" alt="Sunbeams filtering through vermilion torii gates in Kyoto" loading="lazy" class="sgj-card-img w-full h-full object-cover">
+          </div>
+          <div class="p-6 flex flex-col justify-center">
+            <div class="text-xs font-bold uppercase tracking-wide text-red-600 mb-2">Featured guide</div>
+            <h3 class="font-extrabold text-xl text-slate-900">Top 10 Must-Visit Spots</h3>
+            <p class="text-sm text-slate-600 mt-2">From teamLab Planets and Fushimi Inari to Shirakawa-go, with best times and booking tips.</p>
+          </div>
         </a>
-        <a href="guides/top-10-budget-hotels-onsen.html" class="block bg-white p-6 rounded-2xl border border-slate-200 hover:shadow-lg transition">
-          <div class="text-3xl mb-4">🏨</div>
-          <h3 class="font-bold text-lg text-slate-900">Budget Hotels & Onsen</h3>
+        <a href="guides/top-10-must-try-foods.html" data-guide-card data-guide-cat="travel" data-guide-tags="food ramen sushi matcha dining restaurant" class="sgj-card block bg-white rounded-2xl border border-slate-200 overflow-hidden">
+          <div class="sgj-card-media h-36">
+            <img src="assets/images/food-ramen.jpg" alt="Tonkotsu ramen, nigiri sushi and matcha dessert on wooden counter" loading="lazy" class="sgj-card-img w-full h-full object-cover">
+          </div>
+          <div class="p-5">
+            <h3 class="font-bold text-lg text-slate-900">Must-Try Japanese Food</h3>
+            <p class="text-sm text-slate-600 mt-1">Ramen, sushi, street food and regional dishes worth queuing for.</p>
+          </div>
         </a>
-        <a href="guides/top-10-must-try-foods.html" class="block bg-white p-6 rounded-2xl border border-slate-200 hover:shadow-lg transition">
-          <div class="text-3xl mb-4">🍣</div>
-          <h3 class="font-bold text-lg text-slate-900">Must-Try Japanese Food</h3>
+        <a href="guides/top-10-budget-hotels-onsen.html" data-guide-card data-guide-cat="travel" data-guide-tags="hotel onsen ryokan stay accommodation budget" class="sgj-card block bg-white p-6 rounded-2xl border border-slate-200">
+          <div class="text-3xl mb-3">🏨</div>
+          <h3 class="font-bold text-lg text-slate-900">Budget Hotels &amp; Onsen</h3>
+          <p class="text-sm text-slate-600 mt-1">Reliable chains, capsule upgrades and hot-spring stays.</p>
         </a>
-        <a href="guides/top-10-things-to-buy.html" class="block bg-white p-6 rounded-2xl border border-slate-200 hover:shadow-lg transition">
-          <div class="text-3xl mb-4">🛍️</div>
+        <a href="guides/top-10-things-to-buy.html" data-guide-card data-guide-cat="travel" data-guide-tags="souvenirs shopping buy gifts don quijote tax free" class="sgj-card block bg-white p-6 rounded-2xl border border-slate-200">
+          <div class="text-3xl mb-3">🛍️</div>
           <h3 class="font-bold text-lg text-slate-900">Top Things to Buy</h3>
+          <p class="text-sm text-slate-600 mt-1">Tax-free souvenirs, snacks, skincare and craft picks.</p>
         </a>
-        <a href="guides/top-10-theme-parks.html" class="block bg-white p-6 rounded-2xl border border-slate-200 hover:shadow-lg transition">
-          <div class="text-3xl mb-4">🎢</div>
+        <a href="guides/top-10-theme-parks.html" data-guide-card data-guide-cat="travel" data-guide-tags="disney disneysea usj universal studios theme park tickets" class="sgj-card block bg-white p-6 rounded-2xl border border-slate-200">
+          <div class="text-3xl mb-3">🎢</div>
           <h3 class="font-bold text-lg text-slate-900">Best Theme Parks</h3>
+          <p class="text-sm text-slate-600 mt-1">Tokyo DisneySea, USJ, Ghibli Park and ticket strategies.</p>
         </a>
       </div>
     </section>
 
     <!-- Hub D: Culture & Anime -->
-    <section id="hub-d" class="mb-16">
+    <section id="hub-d" data-guide-section class="mb-16 sgj-reveal">
       <div class="mb-8">
-        <h2 class="text-2xl font-bold text-slate-900" data-i18n="hub-d-title">Japanese Culture & Anime</h2>
-        <p class="text-sm text-slate-500" data-i18n="hub-d-desc">Top 10 Anime Movies, Documentaries, and Legendary Artists</p>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900" data-i18n="hub-d-title">Japanese Culture &amp; Anime</h2>
+        <p class="text-sm sm:text-base text-slate-500 mt-1" data-i18n="hub-d-desc">Top 10 Anime Movies, Documentaries, and Legendary Artists</p>
       </div>
       <div class="grid md:grid-cols-3 gap-6">
-        <a href="guides/top-10-anime-movies.html" class="block bg-white p-6 rounded-2xl border border-slate-200 hover:shadow-lg transition">
-          <div class="text-3xl mb-4">🎬</div>
+        <a href="guides/top-10-anime-movies.html" data-guide-card data-guide-cat="culture" data-guide-tags="anime movies ghibli miyazaki film" class="sgj-card block bg-white p-6 rounded-2xl border border-slate-200">
+          <div class="text-3xl mb-3">🎬</div>
           <h3 class="font-bold text-lg text-slate-900">Top 10 Anime Movies</h3>
         </a>
-        <a href="guides/top-10-anime-documentaries.html" class="block bg-white p-6 rounded-2xl border border-slate-200 hover:shadow-lg transition">
-          <div class="text-3xl mb-4">🎥</div>
+        <a href="guides/top-10-anime-documentaries.html" data-guide-card data-guide-cat="culture" data-guide-tags="anime documentaries studios behind scenes" class="sgj-card block bg-white p-6 rounded-2xl border border-slate-200">
+          <div class="text-3xl mb-3">🎥</div>
           <h3 class="font-bold text-lg text-slate-900">Top 10 Anime Documentaries</h3>
         </a>
-        <a href="guides/top-10-anime-artists.html" class="block bg-white p-6 rounded-2xl border border-slate-200 hover:shadow-lg transition">
-          <div class="text-3xl mb-4">🎨</div>
+        <a href="guides/top-10-anime-artists.html" data-guide-card data-guide-cat="culture" data-guide-tags="anime artists directors creators manga" class="sgj-card block bg-white p-6 rounded-2xl border border-slate-200">
+          <div class="text-3xl mb-3">🎨</div>
           <h3 class="font-bold text-lg text-slate-900">Top 10 Anime Artists</h3>
         </a>
       </div>

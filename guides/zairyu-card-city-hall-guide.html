@@ -121,8 +121,9 @@
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <style> body { font-family: 'Inter', system-ui, sans-serif; } </style>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@400;500;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <style>/* typography moved to css/modern.css */</style>
+  <link rel="stylesheet" href="../css/modern.css">
 
   <script src="../js/config.js"></script>
   <script src="../js/i18n.js"></script>
@@ -172,6 +173,9 @@
   <main class="max-w-3xl mx-auto px-4 sm:px-6 py-12 flex-1">
     <nav aria-label="Breadcrumb" class="text-sm text-slate-500 mb-6"><a href="../index.html" class="hover:text-red-600">Home</a> <span class="mx-1">/</span> <a href="../index.html#hubs" class="hover:text-red-600">Guides</a> <span class="mx-1">/</span> <span class="text-slate-700">Zairyu Card &amp; City Hall</span></nav>
     <h1 class="text-3xl sm:text-4xl font-extrabold mb-4 leading-tight">Zairyu Card &amp; City Hall Guide: Deadlines, Insurance &amp; Renewal</h1>
+    <div data-cover-photo class="my-6 rounded-3xl overflow-hidden border border-slate-200 shadow-md sgj-reveal aspect-[16/9] max-h-[380px]">
+      <img src="../assets/images/living-tokyo.jpg" alt="Modern Tokyo neighborhood architecture at dusk" class="w-full h-full object-cover" loading="eager">
+    </div>
     <p class="text-lg text-slate-600 mb-8 leading-relaxed">Japan’s municipal offices handle almost everything tied to your legal stay: your registered address, health insurance, pension, My Number, and tax records. Missing a 14-day deadline or leaving pension bills ignored can hurt your future visa renewal. Use this step-by-step guide to handle every counter cleanly.</p>
 
     <div class="space-y-10">
@@ -274,22 +278,22 @@
       <section>
         <h2 class="text-2xl font-bold text-slate-900 mb-4 border-b pb-2">Frequently Asked Questions</h2>
         <div class="space-y-4">
-          <div class="bg-white border border-slate-200 rounded-xl p-5">
-            <h3 class="font-bold text-slate-900">How many days do I have to register my address at City Hall?</h3>
-            <p class="text-sm text-slate-600 mt-2">You must register your address (転入届) within 14 days of moving into your permanent home.</p>
-          </div>
-          <div class="bg-white border border-slate-200 rounded-xl p-5">
-            <h3 class="font-bold text-slate-900">When can I apply to renew my Zairyu Card (visa)?</h3>
-            <p class="text-sm text-slate-600 mt-2">For most mid-to-long-term visas (6 months or longer), you can apply starting 3 months before your expiration date.</p>
-          </div>
-          <div class="bg-white border border-slate-200 rounded-xl p-5">
-            <h3 class="font-bold text-slate-900">Can students get exempted from National Pension payments?</h3>
-            <p class="text-sm text-slate-600 mt-2">Yes. Apply for the Special Payment System for Students (学生納付特例制度) at City Hall every year to legally defer payments instead of leaving bills unpaid.</p>
-          </div>
-          <div class="bg-white border border-slate-200 rounded-xl p-5">
-            <h3 class="font-bold text-slate-900">What do I need to do at City Hall when moving to a different city?</h3>
-            <p class="text-sm text-slate-600 mt-2">File a moving-out notice (転出届) at your old City Hall to obtain a transfer certificate, then register at your new City Hall (転入届) within 14 days of moving in.</p>
-          </div>
+          <details class="sgj-faq">
+            <summary>How many days do I have to register my address at City Hall?</summary>
+            <div class="sgj-faq-body">You must register your address (転入届) within 14 days of moving into your permanent home.</div>
+          </details>
+          <details class="sgj-faq">
+            <summary>When can I apply to renew my Zairyu Card (visa)?</summary>
+            <div class="sgj-faq-body">For most mid-to-long-term visas (6 months or longer), you can apply starting 3 months before your expiration date.</div>
+          </details>
+          <details class="sgj-faq">
+            <summary>Can students get exempted from National Pension payments?</summary>
+            <div class="sgj-faq-body">Yes. Apply for the Special Payment System for Students (学生納付特例制度) at City Hall every year to legally defer payments instead of leaving bills unpaid.</div>
+          </details>
+          <details class="sgj-faq">
+            <summary>What do I need to do at City Hall when moving to a different city?</summary>
+            <div class="sgj-faq-body">File a moving-out notice (転出届) at your old City Hall to obtain a transfer certificate, then register at your new City Hall (転入届) within 14 days of moving in.</div>
+          </details>
         </div>
       </section>
     </div>

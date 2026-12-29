@@ -179,8 +179,9 @@
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <style> body { font-family: 'Inter', system-ui, sans-serif; } </style>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@400;500;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <style>/* typography moved to css/modern.css */</style>
+  <link rel="stylesheet" href="css/modern.css">
 
   <script src="js/config.js"></script>
   <script src="js/i18n.js"></script>
@@ -233,25 +234,29 @@
   <main class="flex-1">
 
     <!-- Hero -->
-    <section class="bg-white border-b border-slate-200 py-14 sm:py-20">
+    <section class="sgj-hero py-16 sm:py-24 text-white">
+      <div class="sgj-hero-media">
+        <img src="assets/images/shop-crafts.jpg" alt="Japanese kintsugi ceramic bowl, matcha tea, silk kimono and washi paper" fetchpriority="high">
+      </div>
+      <div class="sgj-hero-scrim"></div>
       <div class="max-w-4xl mx-auto px-4 sm:px-6 text-center">
-        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-red-50 text-red-700 text-xs font-semibold mb-6">
+        <div class="sgj-glass inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-white text-xs font-semibold mb-6">
           <span>🎎</span> <span>Authentic crafts, direct from the makers' regions</span>
         </div>
-        <h1 class="text-4xl sm:text-5xl font-extrabold text-slate-900 tracking-tight leading-tight" data-i18n="shop-title">
+        <h1 class="text-4xl sm:text-5xl font-extrabold text-white tracking-tight leading-tight drop-shadow-sm" data-i18n="shop-title">
           Shop Authentic Japan
         </h1>
-        <p class="mt-5 text-lg text-slate-600 max-w-2xl mx-auto leading-relaxed" data-i18n="shop-desc">
+        <p class="mt-5 text-lg text-slate-100 max-w-2xl mx-auto leading-relaxed drop-shadow-sm" data-i18n="shop-desc">
           Hina dolls from Iwatsuki, shincha from Chiran, kintsugi, kimono, washi and knives — where to buy the real thing, how to tell it from a copy, and how to get it shipped to you.
         </p>
-        <div class="mt-8 flex flex-wrap justify-center gap-3 text-sm">
-          <a href="#buying" class="bg-slate-100 hover:bg-slate-200 text-slate-700 font-medium px-4 py-2 rounded-lg transition">How to buy</a>
-          <a href="#dolls" class="bg-slate-100 hover:bg-slate-200 text-slate-700 font-medium px-4 py-2 rounded-lg transition">Hina dolls</a>
-          <a href="#tea" class="bg-slate-100 hover:bg-slate-200 text-slate-700 font-medium px-4 py-2 rounded-lg transition">Tea</a>
-          <a href="#crafts" class="bg-slate-100 hover:bg-slate-200 text-slate-700 font-medium px-4 py-2 rounded-lg transition">Crafts</a>
-          <a href="#wear" class="bg-slate-100 hover:bg-slate-200 text-slate-700 font-medium px-4 py-2 rounded-lg transition">Kimono</a>
-          <a href="#character" class="bg-slate-100 hover:bg-slate-200 text-slate-700 font-medium px-4 py-2 rounded-lg transition">Character goods</a>
-          <a href="#shipping" class="bg-slate-100 hover:bg-slate-200 text-slate-700 font-medium px-4 py-2 rounded-lg transition">Shipping &amp; customs</a>
+        <div class="mt-8 flex flex-wrap justify-center gap-2.5 text-sm">
+          <a href="#buying" class="sgj-glass hover:bg-white/25 text-white font-medium px-4 py-2 rounded-full transition">How to buy</a>
+          <a href="#dolls" class="sgj-glass hover:bg-white/25 text-white font-medium px-4 py-2 rounded-full transition">Hina dolls</a>
+          <a href="#tea" class="sgj-glass hover:bg-white/25 text-white font-medium px-4 py-2 rounded-full transition">Tea</a>
+          <a href="#crafts" class="sgj-glass hover:bg-white/25 text-white font-medium px-4 py-2 rounded-full transition">Crafts</a>
+          <a href="#wear" class="sgj-glass hover:bg-white/25 text-white font-medium px-4 py-2 rounded-full transition">Kimono</a>
+          <a href="#character" class="sgj-glass hover:bg-white/25 text-white font-medium px-4 py-2 rounded-full transition">Character goods</a>
+          <a href="#shipping" class="sgj-glass hover:bg-white/25 text-white font-medium px-4 py-2 rounded-full transition">Shipping &amp; customs</a>
         </div>
       </div>
     </section>
@@ -264,7 +269,7 @@
         <p class="mt-2 text-slate-600 max-w-3xl">Most traditional Japanese workshops sell only through Japanese sites that reject foreign cards and will not ship abroad. There are three ways around that, and picking the right one matters more than which shop you buy from.</p>
 
         <div class="mt-8 grid md:grid-cols-3 gap-6">
-          <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm flex flex-col">
+          <div class="sgj-card bg-white p-6 rounded-2xl border border-slate-200 shadow-sm flex flex-col">
             <div class="text-3xl mb-3">🛒</div>
             <h3 class="text-lg font-bold text-slate-900">1. Marketplaces that ship</h3>
             <p class="mt-2 text-slate-600 text-sm flex-1">Rakuten Ichiba and Amazon Japan both carry genuine makers and ship internationally. Easiest route, and the one to try first.</p>
@@ -274,7 +279,7 @@
             </div>
           </div>
 
-          <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm flex flex-col">
+          <div class="sgj-card bg-white p-6 rounded-2xl border border-slate-200 shadow-sm flex flex-col">
             <div class="text-3xl mb-3">📦</div>
             <h3 class="text-lg font-bold text-slate-900">2. Proxy buying services</h3>
             <p class="mt-2 text-slate-600 text-sm flex-1">They buy on your behalf at a Japanese address, then forward the parcel. The only way to reach Yahoo! Auctions, Mercari Japan and most workshop sites. Expect a service fee plus forwarding.</p>
@@ -284,7 +289,7 @@
             </div>
           </div>
 
-          <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm flex flex-col">
+          <div class="sgj-card bg-white p-6 rounded-2xl border border-slate-200 shadow-sm flex flex-col">
             <div class="text-3xl mb-3">🧵</div>
             <h3 class="text-lg font-bold text-slate-900">3. Direct from small makers</h3>
             <p class="mt-2 text-slate-600 text-sm flex-1">A growing number of Japanese artisans sell on Etsy in English and ship worldwide themselves. Best prices on kintsugi kits and vintage kimono.</p>
@@ -442,17 +447,17 @@
         <p class="mt-2 text-slate-600 max-w-3xl">A new silk kimono is a five-figure purchase. A vintage one in good condition is often a tenth of that, because the domestic second-hand market is enormous and demand inside Japan keeps falling.</p>
 
         <div class="mt-8 grid sm:grid-cols-3 gap-6">
-          <div class="bg-white p-6 rounded-2xl border-2 border-red-200 shadow-sm flex flex-col">
+          <div class="sgj-card bg-white p-6 rounded-2xl border-2 border-red-200 shadow-sm flex flex-col">
             <div class="text-3xl mb-3">👘</div>
             <h3 class="font-bold text-lg text-slate-900">Start with vintage</h3>
             <p class="mt-2 text-slate-600 text-sm flex-1">Far cheaper, already softened, and nobody minds if you learn to tie an obi on it. Check the underarm seams and the collar for staining — those are where age shows first.</p>
           </div>
-          <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm flex flex-col">
+          <div class="sgj-card bg-white p-6 rounded-2xl border border-slate-200 shadow-sm flex flex-col">
             <div class="text-3xl mb-3">📏</div>
             <h3 class="font-bold text-lg text-slate-900">Sizing is by height</h3>
             <p class="mt-2 text-slate-600 text-sm flex-1">Length is adjusted at the waist when you put it on, so height matters more than build. Vintage pieces run short by modern standards — check <span lang="ja">身丈</span> (mitake) against your own height.</p>
           </div>
-          <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm flex flex-col">
+          <div class="sgj-card bg-white p-6 rounded-2xl border border-slate-200 shadow-sm flex flex-col">
             <div class="text-3xl mb-3">🎋</div>
             <h3 class="font-bold text-lg text-slate-900">Yukata for a first try</h3>
             <p class="mt-2 text-slate-600 text-sm flex-1">Cotton, unlined, washable, and worn with far fewer accessories. A complete yukata set costs less than the obi alone on a formal kimono.</p>
@@ -561,6 +566,33 @@
             <p class="font-bold text-slate-900 text-sm">Your own import duty</p>
             <p class="mt-2 text-sm text-slate-600">Most countries charge duty and sales tax above a threshold, collected by the courier before delivery. Budget for it on anything over about ¥20,000 and it will never be a surprise.</p>
           </div>
+        </div>
+      </section>
+
+      <!-- Interactive FAQ Accordion matching FAQPage JSON-LD -->
+      <section class="sgj-reveal mb-14">
+        <h2 class="text-2xl font-bold text-slate-900 mb-5">Frequently Asked Questions</h2>
+        <div class="space-y-3">
+          <details class="sgj-faq" open>
+            <summary>How can I buy from Japanese shops that do not ship internationally?</summary>
+            <div class="sgj-faq-body">Use a proxy buying service such as ZenMarket or Buyee. They purchase on your behalf at a Japanese address and forward the parcel to you, which is the only way to reach Yahoo! Auctions, Mercari Japan and most workshop sites. Rakuten Ichiba and Amazon Japan ship internationally directly and are simpler where the item is available there.</div>
+          </details>
+          <details class="sgj-faq">
+            <summary>When should I buy a Hina doll set?</summary>
+            <div class="sgj-faq-body">January. Hina dolls go on sale after New Year and the better sets sell out by mid-February, ahead of Hinamatsuri on 3 March. Buying early also avoids rush pricing and leaves time for sea freight.</div>
+          </details>
+          <details class="sgj-faq">
+            <summary>Is a beginner kintsugi kit food safe?</summary>
+            <div class="sgj-faq-body">Usually not. Most beginner kits use synthetic resin with brass powder rather than traditional urushi lacquer and gold. If you intend to eat or drink from the repaired piece you need a genuine urushi kit.</div>
+          </details>
+          <details class="sgj-faq">
+            <summary>Can I legally import a katana from Japan?</summary>
+            <div class="sgj-faq-body">It depends on the sword and your country. Unsharpened iaito practice swords are generally straightforward to export. Live sharpened blades depend on local import rules, and antique nihonto require a Japanese registration certificate and export permit from the Agency for Cultural Affairs.</div>
+          </details>
+          <details class="sgj-faq">
+            <summary>When is Japanese shincha available?</summary>
+            <div class="sgj-faq-body">Kagoshima, including Chiran, picks its first flush from around late April — earlier than Uji or Shizuoka because of its southern climate. Order small quantities during spring while fresh.</div>
+          </details>
         </div>
       </section>
 

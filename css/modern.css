@@ -1,0 +1,427 @@
+/*
+ * Super Guide Japan — Modern Editorial & Motion Layer
+ * Progressive-enhancement styles paired with Tailwind CDN and js/site.js.
+ */
+
+:root {
+  --sgj-scroll: 0;
+  --sgj-red: #dc2626;
+  --sgj-red-dark: #b91c1c;
+  --sgj-orange: #f97316;
+  --sgj-ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: clip;
+}
+
+body {
+  font-family: 'Inter', 'Noto Sans JP', system-ui, -apple-system, sans-serif;
+  text-rendering: optimizeLegibility;
+  overflow-x: clip;
+}
+
+/* Keep mobile header (brand + language selector + Get Help) cleanly inside 360–430px */
+@media (max-width: 639px) {
+  header .max-w-6xl {
+    gap: 0.45rem;
+    padding-left: 0.75rem;
+    padding-right: 0.75rem;
+  }
+  header .max-w-6xl > a span {
+    font-size: 1.08rem;
+  }
+  #lang-select {
+    max-width: 104px;
+    padding: 0.35rem 0.45rem;
+    font-size: 0.75rem;
+  }
+  header a[data-i18n="nav-get-help"] {
+    padding: 0.4rem 0.65rem;
+    font-size: 0.75rem;
+    white-space: nowrap;
+  }
+}
+
+h1, h2, h3, .sgj-heading {
+  font-family: 'Plus Jakarta Sans', 'Inter', 'Noto Sans JP', system-ui, sans-serif;
+}
+
+/* ---------------------------------------------------------------
+ * Reading progress bar (top edge)
+ * ------------------------------------------------------------- */
+.sgj-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  z-index: 60;
+  pointer-events: none;
+  background: linear-gradient(90deg, var(--sgj-red), var(--sgj-orange));
+  transform: scaleX(var(--sgj-scroll, 0));
+  transform-origin: left center;
+  will-change: transform;
+}
+
+/* ---------------------------------------------------------------
+ * Glassmorphic sticky header
+ * ------------------------------------------------------------- */
+header.sticky {
+  background: rgba(255, 255, 255, 0.86) !important;
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  transition: box-shadow 0.28s var(--sgj-ease), border-color 0.28s var(--sgj-ease), background-color 0.28s var(--sgj-ease);
+}
+
+header.sticky.is-scrolled {
+  background: rgba(255, 255, 255, 0.94) !important;
+  box-shadow: 0 10px 30px -14px rgba(15, 23, 42, 0.22);
+  border-bottom-color: rgba(203, 213, 225, 0.9);
+}
+
+header nav a.is-active {
+  color: var(--sgj-red) !important;
+  font-weight: 700;
+}
+
+/* ---------------------------------------------------------------
+ * Cinematic Hero surfaces + subtle Ken Burns motion
+ * ------------------------------------------------------------- */
+.sgj-hero {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.sgj-hero-media {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  overflow: hidden;
+}
+
+.sgj-hero-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  animation: sgj-kenburns 22s ease-in-out infinite alternate;
+  will-change: transform;
+}
+
+@keyframes sgj-kenburns {
+  0%   { transform: scale(1.0) translate3d(0, 0, 0); }
+  100% { transform: scale(1.06) translate3d(-0.6%, -0.4%, 0); }
+}
+
+.sgj-hero-scrim {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(
+    180deg,
+    rgba(2, 6, 23, 0.62) 0%,
+    rgba(15, 23, 42, 0.68) 55%,
+    rgba(2, 6, 23, 0.82) 100%
+  );
+}
+
+.sgj-hero-scrim-left {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(
+    110deg,
+    rgba(2, 6, 23, 0.84) 0%,
+    rgba(15, 23, 42, 0.68) 50%,
+    rgba(15, 23, 42, 0.48) 100%
+  );
+}
+
+.sgj-glass {
+  background: rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.sgj-glass-light {
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid rgba(255, 255, 255, 0.65);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+/* ---------------------------------------------------------------
+ * Progressive-enhancement scroll reveal
+ * Only hides content once JS adds `html.sgj-anim`.
+ * ------------------------------------------------------------- */
+html.sgj-anim .sgj-reveal {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity 0.62s var(--sgj-ease), transform 0.62s var(--sgj-ease);
+}
+
+html.sgj-anim .sgj-reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.sgj-delay-1 { transition-delay: 80ms !important; }
+.sgj-delay-2 { transition-delay: 160ms !important; }
+.sgj-delay-3 { transition-delay: 240ms !important; }
+
+/* ---------------------------------------------------------------
+ * Interactive cards + image zoom
+ * ------------------------------------------------------------- */
+.sgj-card {
+  transition: transform 0.28s var(--sgj-ease), box-shadow 0.28s var(--sgj-ease), border-color 0.28s var(--sgj-ease);
+}
+
+.sgj-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 38px -18px rgba(15, 23, 42, 0.22);
+}
+
+.sgj-card-media {
+  overflow: hidden;
+}
+
+.sgj-card-img {
+  transition: transform 0.55s var(--sgj-ease);
+  will-change: transform;
+}
+
+.sgj-card:hover .sgj-card-img {
+  transform: scale(1.05);
+}
+
+.sgj-arrow {
+  display: inline-block;
+  transition: transform 0.22s var(--sgj-ease);
+}
+
+.sgj-card:hover .sgj-arrow,
+a:hover > .sgj-arrow {
+  transform: translateX(4px);
+}
+
+/* ---------------------------------------------------------------
+ * Filter pills & interactive chips
+ * ------------------------------------------------------------- */
+.sgj-pill {
+  transition: background-color 0.2s var(--sgj-ease), color 0.2s var(--sgj-ease), border-color 0.2s var(--sgj-ease), transform 0.16s var(--sgj-ease);
+}
+
+.sgj-pill:active {
+  transform: scale(0.97);
+}
+
+.sgj-pill.is-active {
+  background-color: #0f172a;
+  color: #ffffff;
+  border-color: #0f172a;
+}
+
+.sgj-chip {
+  transition: background-color 0.2s var(--sgj-ease), color 0.2s var(--sgj-ease), border-color 0.2s var(--sgj-ease), box-shadow 0.2s var(--sgj-ease);
+}
+
+.sgj-chip.is-selected {
+  background-color: #fef2f2;
+  border-color: #dc2626;
+  color: #991b1b;
+  box-shadow: 0 4px 12px -4px rgba(220, 38, 38, 0.25);
+}
+
+/* Range slider styling */
+input[type="range"].sgj-range {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 6px;
+  border-radius: 999px;
+  background: #e2e8f0;
+  outline: none;
+}
+
+input[type="range"].sgj-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #dc2626;
+  border: 3px solid #ffffff;
+  box-shadow: 0 2px 8px rgba(220, 38, 38, 0.4);
+  cursor: pointer;
+  transition: transform 0.15s ease;
+}
+
+input[type="range"].sgj-range::-webkit-slider-thumb:hover {
+  transform: scale(1.12);
+}
+
+input[type="range"].sgj-range::-moz-range-thumb {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #dc2626;
+  border: 3px solid #ffffff;
+  box-shadow: 0 2px 8px rgba(220, 38, 38, 0.4);
+  cursor: pointer;
+}
+
+/* ---------------------------------------------------------------
+ * Animated FAQ Accordions (<details class="sgj-faq">)
+ * ------------------------------------------------------------- */
+details.sgj-faq {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 1rem;
+  transition: border-color 0.22s var(--sgj-ease), box-shadow 0.22s var(--sgj-ease);
+}
+
+details.sgj-faq[open] {
+  border-color: #cbd5e1;
+  box-shadow: 0 12px 26px -18px rgba(15, 23, 42, 0.22);
+}
+
+details.sgj-faq > summary {
+  list-style: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.15rem 1.25rem;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+details.sgj-faq > summary::-webkit-details-marker {
+  display: none;
+}
+
+details.sgj-faq > summary::after {
+  content: '+';
+  flex-shrink: 0;
+  width: 1.75rem;
+  height: 1.75rem;
+  border-radius: 999px;
+  background: #f1f5f9;
+  color: #334155;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.1rem;
+  font-weight: 600;
+  transition: transform 0.25s var(--sgj-ease), background-color 0.2s ease, color 0.2s ease;
+}
+
+details.sgj-faq[open] > summary::after {
+  transform: rotate(45deg);
+  background: #dc2626;
+  color: #ffffff;
+}
+
+details.sgj-faq > .sgj-faq-body {
+  padding: 0 1.25rem 1.2rem;
+  font-size: 0.925rem;
+  line-height: 1.6;
+  color: #475569;
+  animation: sgj-fade-in 0.25s var(--sgj-ease);
+}
+
+@keyframes sgj-fade-in {
+  from { opacity: 0; transform: translateY(-4px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ---------------------------------------------------------------
+ * Floating Back-to-Top & Quick-Help Controls
+ * ------------------------------------------------------------- */
+.sgj-float-stack {
+  position: fixed;
+  right: 1.1rem;
+  bottom: 1.1rem;
+  z-index: 45;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.6rem;
+  pointer-events: none;
+}
+
+.sgj-top-btn,
+.sgj-float-help {
+  pointer-events: auto;
+  opacity: 0;
+  transform: translateY(12px);
+  transition: opacity 0.28s var(--sgj-ease), transform 0.28s var(--sgj-ease), box-shadow 0.22s var(--sgj-ease), background-color 0.22s ease;
+}
+
+.sgj-float-stack.is-visible .sgj-top-btn,
+.sgj-float-stack.is-visible .sgj-float-help {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.sgj-top-btn {
+  width: 2.75rem;
+  height: 2.75rem;
+  border-radius: 999px;
+  background: #0f172a;
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  box-shadow: 0 10px 24px -8px rgba(15, 23, 42, 0.45);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.05rem;
+  cursor: pointer;
+}
+
+.sgj-top-btn:hover {
+  background: #dc2626;
+  transform: translateY(-2px);
+}
+
+.sgj-float-help {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.6rem 1rem;
+  border-radius: 999px;
+  background: #dc2626;
+  color: #ffffff;
+  font-size: 0.82rem;
+  font-weight: 700;
+  text-decoration: none;
+  box-shadow: 0 12px 28px -8px rgba(220, 38, 38, 0.52);
+}
+
+.sgj-float-help:hover {
+  background: #b91c1c;
+  transform: translateY(-2px);
+}
+
+/* ---------------------------------------------------------------
+ * Respect user reduced-motion preferences
+ * ------------------------------------------------------------- */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .sgj-hero-media img,
+  details.sgj-faq > .sgj-faq-body { animation: none !important; }
+  html.sgj-anim .sgj-reveal {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+  .sgj-card,
+  .sgj-card-img,
+  .sgj-arrow,
+  .sgj-top-btn,
+  .sgj-float-help { transition: none !important; }
+}

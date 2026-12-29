@@ -125,8 +125,9 @@
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <style> body { font-family: 'Inter', system-ui, sans-serif; } </style>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@400;500;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <style>/* typography moved to css/modern.css */</style>
+  <link rel="stylesheet" href="css/modern.css">
 
   <script src="js/config.js"></script>
   <script src="js/i18n.js"></script>
@@ -179,23 +180,28 @@
   <main class="flex-1">
 
     <!-- Hero -->
-    <section class="bg-white border-b border-slate-200 py-14 sm:py-20">
+    <section class="sgj-hero py-16 sm:py-24 text-white">
+      <div class="sgj-hero-media">
+        <img src="assets/images/travel-shinkansen.jpg" alt="Shinkansen bullet train gliding past Mount Fuji in morning light" fetchpriority="high">
+      </div>
+      <div class="sgj-hero-scrim"></div>
       <div class="max-w-4xl mx-auto px-4 sm:px-6 text-center">
-        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-red-50 text-red-700 text-xs font-semibold mb-6">
+        <div class="sgj-glass inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-white text-xs font-semibold mb-6">
           <span>🎌</span> <span>Tours, tickets, rail &amp; stays</span>
         </div>
-        <h1 class="text-4xl sm:text-5xl font-extrabold text-slate-900 tracking-tight leading-tight" data-i18n="travel-title">
+        <h1 class="text-4xl sm:text-5xl font-extrabold text-white tracking-tight leading-tight drop-shadow-sm" data-i18n="travel-title">
           Book Your Japan Trip
         </h1>
-        <p class="mt-5 text-lg text-slate-600 max-w-2xl mx-auto leading-relaxed" data-i18n="travel-desc">
+        <p class="mt-5 text-lg text-slate-100 max-w-2xl mx-auto leading-relaxed drop-shadow-sm" data-i18n="travel-desc">
           We compare the booking platforms that actually work well in Japan, and point you at the right one for each part of your trip. Prices are the same as going direct.
         </p>
-        <div class="mt-8 flex flex-wrap justify-center gap-3 text-sm">
-          <a href="#tours" class="bg-slate-100 hover:bg-slate-200 text-slate-700 font-medium px-4 py-2 rounded-lg transition">Tours &amp; day trips</a>
-          <a href="#tickets" class="bg-slate-100 hover:bg-slate-200 text-slate-700 font-medium px-4 py-2 rounded-lg transition">Attraction tickets</a>
-          <a href="#rail" class="bg-slate-100 hover:bg-slate-200 text-slate-700 font-medium px-4 py-2 rounded-lg transition">Rail &amp; Shinkansen</a>
-          <a href="#stays" class="bg-slate-100 hover:bg-slate-200 text-slate-700 font-medium px-4 py-2 rounded-lg transition">Hotels &amp; ryokan</a>
-          <a href="#arrival" class="bg-slate-100 hover:bg-slate-200 text-slate-700 font-medium px-4 py-2 rounded-lg transition">Arrival essentials</a>
+        <div class="mt-8 flex flex-wrap justify-center gap-2.5 text-sm">
+          <a href="#tours" class="sgj-glass hover:bg-white/25 text-white font-medium px-4 py-2 rounded-full transition">Tours &amp; day trips</a>
+          <a href="#tickets" class="sgj-glass hover:bg-white/25 text-white font-medium px-4 py-2 rounded-full transition">Attraction tickets</a>
+          <a href="#jr-calculator" class="bg-red-600 hover:bg-red-700 text-white font-semibold px-4 py-2 rounded-full transition shadow-md">JR Pass Calculator</a>
+          <a href="#rail" class="sgj-glass hover:bg-white/25 text-white font-medium px-4 py-2 rounded-full transition">Rail &amp; Shinkansen</a>
+          <a href="#stays" class="sgj-glass hover:bg-white/25 text-white font-medium px-4 py-2 rounded-full transition">Hotels &amp; ryokan</a>
+          <a href="#arrival" class="sgj-glass hover:bg-white/25 text-white font-medium px-4 py-2 rounded-full transition">Arrival essentials</a>
         </div>
       </div>
     </section>
@@ -208,7 +214,7 @@
         <p class="mt-2 text-slate-600 max-w-3xl">Guided trips to Mt Fuji, Nikko, Hakone and Kyoto, plus food tours, tea ceremonies and sumo mornings. Book these early — the good English-language guides sell out weeks ahead in spring and autumn.</p>
 
         <div class="mt-8 grid md:grid-cols-2 gap-6">
-          <div class="bg-white p-6 rounded-2xl border-2 border-red-200 shadow-sm flex flex-col">
+          <div class="sgj-card bg-white p-6 rounded-2xl border-2 border-red-200 shadow-sm flex flex-col">
             <div class="flex items-start justify-between gap-3">
               <div>
                 <div class="inline-block bg-red-100 text-red-700 text-xs font-bold uppercase tracking-wide px-2.5 py-1 rounded-full mb-3">Japan-based</div>
@@ -225,7 +231,7 @@
             <a href="#his" class="mt-5 bg-red-600 text-white text-center font-semibold px-5 py-3 rounded-xl hover:bg-red-700 transition">Browse HIS tours →</a>
           </div>
 
-          <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm flex flex-col">
+          <div class="sgj-card bg-white p-6 rounded-2xl border border-slate-200 shadow-sm flex flex-col">
             <div class="flex items-start justify-between gap-3">
               <div>
                 <div class="inline-block bg-slate-100 text-slate-600 text-xs font-bold uppercase tracking-wide px-2.5 py-1 rounded-full mb-3">Most reviews</div>
@@ -242,7 +248,7 @@
             <a href="#viator" class="mt-5 bg-slate-900 text-white text-center font-semibold px-5 py-3 rounded-xl hover:bg-slate-800 transition">Browse Viator tours →</a>
           </div>
 
-          <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm flex flex-col">
+          <div class="sgj-card bg-white p-6 rounded-2xl border border-slate-200 shadow-sm flex flex-col">
             <div class="flex items-start justify-between gap-3">
               <div>
                 <div class="inline-block bg-slate-100 text-slate-600 text-xs font-bold uppercase tracking-wide px-2.5 py-1 rounded-full mb-3">Flexible</div>
@@ -258,7 +264,7 @@
             <a href="#getyourguide" class="mt-5 bg-slate-900 text-white text-center font-semibold px-5 py-3 rounded-xl hover:bg-slate-800 transition">Browse GetYourGuide →</a>
           </div>
 
-          <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm flex flex-col">
+          <div class="sgj-card bg-white p-6 rounded-2xl border border-slate-200 shadow-sm flex flex-col">
             <div class="flex items-start justify-between gap-3">
               <div>
                 <div class="inline-block bg-slate-100 text-slate-600 text-xs font-bold uppercase tracking-wide px-2.5 py-1 rounded-full mb-3">Off the beaten path</div>
@@ -284,19 +290,19 @@
         <p class="mt-2 text-slate-600 max-w-3xl">Tokyo Disney, USJ, teamLab, Shibuya Sky, observation decks and city passes. Booking ahead is usually cheaper than the gate price, and on busy days some venues sell out before opening.</p>
 
         <div class="mt-8 grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
-          <div class="bg-white p-6 rounded-2xl border-2 border-red-200 shadow-sm flex flex-col">
+          <div class="sgj-card bg-white p-6 rounded-2xl border-2 border-red-200 shadow-sm flex flex-col">
             <div class="text-3xl mb-3">🎢</div>
             <h3 class="text-xl font-bold text-slate-900">Klook</h3>
             <p class="mt-2 text-slate-600 text-sm flex-1">The strongest Japan ticket inventory of any platform, and entry is usually a QR code in the app. Our first check for anything with a turnstile.</p>
             <a href="#klook" class="mt-5 bg-red-600 text-white text-center font-semibold px-5 py-3 rounded-xl hover:bg-red-700 transition">Find tickets →</a>
           </div>
-          <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm flex flex-col">
+          <div class="sgj-card bg-white p-6 rounded-2xl border border-slate-200 shadow-sm flex flex-col">
             <div class="text-3xl mb-3">🎡</div>
             <h3 class="text-xl font-bold text-slate-900">KKday</h3>
             <p class="mt-2 text-slate-600 text-sm flex-1">Frequently undercuts Klook on the same ticket, especially on regional attractions. Worth a second tab open when comparing.</p>
             <a href="#kkday" class="mt-5 bg-slate-900 text-white text-center font-semibold px-5 py-3 rounded-xl hover:bg-slate-800 transition">Compare on KKday →</a>
           </div>
-          <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm flex flex-col">
+          <div class="sgj-card bg-white p-6 rounded-2xl border border-slate-200 shadow-sm flex flex-col">
             <div class="text-3xl mb-3">🏯</div>
             <h3 class="text-xl font-bold text-slate-900">Trip.com</h3>
             <p class="mt-2 text-slate-600 text-sm flex-1">Handy if you are already booking flights or hotels there — tickets land in the same itinerary instead of a fourth app.</p>
@@ -307,19 +313,88 @@
         <p class="mt-6 text-sm text-slate-500">Planning theme parks specifically? Read <a href="guides/top-10-theme-parks.html" class="text-red-600 font-medium hover:underline">our theme park guide</a> first — ticket type matters more than price at Tokyo Disney and USJ.</p>
       </section>
 
+      <!-- ============ INTERACTIVE JR PASS CALCULATOR ============ -->
+      <section id="jr-calculator" data-jr-calc class="sgj-reveal mb-16 scroll-mt-20 bg-white border border-slate-200 rounded-3xl p-6 sm:p-9 shadow-sm">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-6">
+          <div>
+            <div class="inline-block bg-red-50 text-red-700 text-xs font-bold uppercase tracking-wide px-3 py-1 rounded-full mb-2">Interactive tool</div>
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900">Should you buy a JR Pass?</h2>
+            <p class="mt-1.5 text-sm text-slate-600">Toggle your round-trip Shinkansen &amp; express routes below to compare 2026 single-ticket fares against the national JR Pass.</p>
+          </div>
+          <div class="flex gap-2 shrink-0">
+            <button type="button" data-jr-days="7" class="sgj-pill is-active px-3.5 py-2 rounded-xl border border-slate-200 text-xs font-bold">7 Days</button>
+            <button type="button" data-jr-days="14" class="sgj-pill px-3.5 py-2 rounded-xl border border-slate-200 text-xs font-bold bg-white text-slate-700">14 Days</button>
+            <button type="button" data-jr-days="21" class="sgj-pill px-3.5 py-2 rounded-xl border border-slate-200 text-xs font-bold bg-white text-slate-700">21 Days</button>
+          </div>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-2.5">
+          <button type="button" data-jr-leg data-jr-fare="28340" class="sgj-chip is-selected text-left p-3.5 rounded-xl border border-slate-200 bg-slate-50">
+            <div class="font-bold text-sm">Tokyo ⇄ Kyoto / Osaka</div>
+            <div class="text-xs opacity-75 mt-0.5">~¥28,340 round-trip</div>
+          </button>
+          <button type="button" data-jr-leg data-jr-fare="22600" class="sgj-chip text-left p-3.5 rounded-xl border border-slate-200 bg-slate-50 text-slate-800">
+            <div class="font-bold text-sm">Kyoto ⇄ Hiroshima</div>
+            <div class="text-xs opacity-75 mt-0.5">~¥22,600 round-trip</div>
+          </button>
+          <button type="button" data-jr-leg data-jr-fare="28760" class="sgj-chip text-left p-3.5 rounded-xl border border-slate-200 bg-slate-50 text-slate-800">
+            <div class="font-bold text-sm">Tokyo ⇄ Kanazawa</div>
+            <div class="text-xs opacity-75 mt-0.5">~¥28,760 round-trip</div>
+          </button>
+          <button type="button" data-jr-leg data-jr-fare="22820" class="sgj-chip text-left p-3.5 rounded-xl border border-slate-200 bg-slate-50 text-slate-800">
+            <div class="font-bold text-sm">Tokyo ⇄ Sendai</div>
+            <div class="text-xs opacity-75 mt-0.5">~¥22,820 round-trip</div>
+          </button>
+          <button type="button" data-jr-leg data-jr-fare="46860" class="sgj-chip text-left p-3.5 rounded-xl border border-slate-200 bg-slate-50 text-slate-800">
+            <div class="font-bold text-sm">Tokyo ⇄ Hakodate (Hokkaido)</div>
+            <div class="text-xs opacity-75 mt-0.5">~¥46,860 round-trip</div>
+          </button>
+          <button type="button" data-jr-leg data-jr-fare="11200" class="sgj-chip text-left p-3.5 rounded-xl border border-slate-200 bg-slate-50 text-slate-800">
+            <div class="font-bold text-sm">Tokyo ⇄ Nikko (JR)</div>
+            <div class="text-xs opacity-75 mt-0.5">~¥11,200 round-trip</div>
+          </button>
+        </div>
+
+        <div class="mt-6 space-y-3 bg-slate-50 p-4 rounded-2xl border border-slate-200">
+          <div>
+            <div class="flex justify-between text-xs font-semibold text-slate-700 mb-1">
+              <span>Estimated single tickets</span>
+              <span data-jr-single class="text-slate-900 font-extrabold">¥28,340</span>
+            </div>
+            <div class="w-full h-3 bg-slate-200 rounded-full overflow-hidden">
+              <div data-jr-bar-single class="h-full bg-slate-900 rounded-full transition-all duration-300" style="width: 57%"></div>
+            </div>
+          </div>
+          <div>
+            <div class="flex justify-between text-xs font-semibold text-slate-700 mb-1">
+              <span>National JR Pass (Ordinary)</span>
+              <span data-jr-pass class="text-red-700 font-extrabold">¥50,000</span>
+            </div>
+            <div class="w-full h-3 bg-slate-200 rounded-full overflow-hidden">
+              <div data-jr-bar-pass class="h-full bg-red-600 rounded-full transition-all duration-300" style="width: 100%"></div>
+            </div>
+          </div>
+        </div>
+
+        <div data-jr-verdict-box class="mt-5 p-4 rounded-xl border border-amber-300 bg-amber-50 text-amber-900 text-sm font-semibold">
+          <span data-jr-verdict>Buy individual Shinkansen tickets instead — you save roughly ¥21,660 and can ride faster Nozomi trains.</span>
+        </div>
+        <p class="mt-2.5 text-xs text-slate-500">Estimates use typical reserved-seat adult fares. Check exact seasonal fares and regional JR passes before purchasing.</p>
+      </section>
+
       <!-- ============ RAIL ============ -->
-      <section id="rail" class="mb-16 scroll-mt-20">
+      <section id="rail" class="mb-16 scroll-mt-20 sgj-reveal">
         <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900">Rail passes &amp; Shinkansen</h2>
         <p class="mt-2 text-slate-600 max-w-3xl">The nationwide JR Pass only pays for itself on long routes — roughly a Tokyo–Kyoto–Hiroshima return or more. For a Tokyo-and-Kyoto trip, individual Shinkansen tickets are usually cheaper. Check a regional pass before you buy the national one.</p>
 
         <div class="mt-8 grid sm:grid-cols-2 gap-6">
-          <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm flex flex-col">
+          <div class="sgj-card bg-white p-6 rounded-2xl border border-slate-200 shadow-sm flex flex-col">
             <div class="text-3xl mb-3">🚅</div>
             <h3 class="text-xl font-bold text-slate-900">Japan Rail Pass</h3>
             <p class="mt-2 text-slate-600 text-sm flex-1">National and regional passes. Order before you fly — the exchange order still needs to reach you, and tourist-only passes cannot be bought once you are on a resident visa.</p>
             <a href="#jrpass" class="mt-5 bg-red-600 text-white text-center font-semibold px-5 py-3 rounded-xl hover:bg-red-700 transition">Check pass prices →</a>
           </div>
-          <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm flex flex-col">
+          <div class="sgj-card bg-white p-6 rounded-2xl border border-slate-200 shadow-sm flex flex-col">
             <div class="text-3xl mb-3">🎟️</div>
             <h3 class="text-xl font-bold text-slate-900">Individual Shinkansen seats</h3>
             <p class="mt-2 text-slate-600 text-sm flex-1">Trip.com sells single Shinkansen journeys in English with seat selection — the simpler option when a pass will not pay for itself.</p>
@@ -330,31 +405,48 @@
 
       <div data-ad-slot class="my-12" hidden></div>
 
+      <!-- Visual Kyoto Destination Teaser -->
+      <section class="sgj-hero sgj-reveal mb-16 rounded-3xl p-8 sm:p-12 text-white shadow-lg">
+        <div class="sgj-hero-media">
+          <img src="assets/images/kyoto-torii.jpg" alt="Early-morning sunbeams through vermilion torii gates in Kyoto" loading="lazy">
+        </div>
+        <div class="sgj-hero-scrim-left"></div>
+        <div class="max-w-xl">
+          <div class="sgj-glass inline-block text-xs font-bold uppercase tracking-wide px-3 py-1 rounded-full mb-3">Planning your route?</div>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-white">See our Top 10 iconic places &amp; food picks</h2>
+          <p class="mt-2 text-slate-100 text-sm leading-relaxed">Pair your bookings with our honest timing notes so you beat the crowds at Fushimi Inari, teamLab and Shibuya Sky.</p>
+          <div class="mt-5 flex flex-wrap gap-3">
+            <a href="guides/top-10-must-visit-japan.html" class="bg-white text-slate-900 font-bold text-sm px-5 py-2.5 rounded-xl hover:bg-red-50 transition">Top 10 Places →</a>
+            <a href="guides/top-10-must-try-foods.html" class="sgj-glass text-white font-semibold text-sm px-5 py-2.5 rounded-xl hover:bg-white/25 transition">Must-Try Foods</a>
+          </div>
+        </div>
+      </section>
+
       <!-- ============ STAYS ============ -->
-      <section id="stays" class="mb-16 scroll-mt-20">
+      <section id="stays" class="mb-16 scroll-mt-20 sgj-reveal">
         <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900">Hotels &amp; ryokan</h2>
         <p class="mt-2 text-slate-600 max-w-3xl">Japanese hotel pricing moves a lot between platforms, and the domestic sites often hold inventory the international ones never see. Check at least two before booking.</p>
 
         <div class="mt-8 grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
-          <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm flex flex-col">
+          <div class="sgj-card bg-white p-5 rounded-2xl border border-slate-200 shadow-sm flex flex-col">
             <div class="text-2xl mb-2">🏨</div>
             <h3 class="font-bold text-slate-900">Agoda</h3>
             <p class="mt-2 text-slate-600 text-sm flex-1">Usually the sharpest rates on Japanese business hotels.</p>
             <a href="#agoda" class="mt-4 text-red-600 font-semibold text-sm hover:underline">Check prices →</a>
           </div>
-          <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm flex flex-col">
+          <div class="sgj-card bg-white p-5 rounded-2xl border border-slate-200 shadow-sm flex flex-col">
             <div class="text-2xl mb-2">🛏️</div>
             <h3 class="font-bold text-slate-900">Booking.com</h3>
             <p class="mt-2 text-slate-600 text-sm flex-1">Widest choice and the most reliable free-cancellation filter.</p>
             <a href="#booking" class="mt-4 text-red-600 font-semibold text-sm hover:underline">Check prices →</a>
           </div>
-          <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm flex flex-col">
+          <div class="sgj-card bg-white p-5 rounded-2xl border border-slate-200 shadow-sm flex flex-col">
             <div class="text-2xl mb-2">♨️</div>
             <h3 class="font-bold text-slate-900">Rakuten Travel</h3>
             <p class="mt-2 text-slate-600 text-sm flex-1">The best ryokan inventory, and it earns Rakuten points.</p>
             <a href="#rakutentravel" class="mt-4 text-red-600 font-semibold text-sm hover:underline">Check prices →</a>
           </div>
-          <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm flex flex-col">
+          <div class="sgj-card bg-white p-5 rounded-2xl border border-slate-200 shadow-sm flex flex-col">
             <div class="text-2xl mb-2">✈️</div>
             <h3 class="font-bold text-slate-900">Trip.com</h3>
             <p class="mt-2 text-slate-600 text-sm flex-1">Worth checking when you are bundling flights and hotel.</p>
@@ -371,25 +463,25 @@
         <p class="mt-2 text-slate-600 max-w-3xl">The four things worth sorting before you land. Each takes minutes online and is genuinely painful to arrange at the airport.</p>
 
         <div class="mt-8 grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
-          <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm flex flex-col">
+          <div class="sgj-card bg-white p-5 rounded-2xl border border-slate-200 shadow-sm flex flex-col">
             <div class="text-2xl mb-2">📶</div>
             <h3 class="font-bold text-slate-900">eSIM</h3>
             <p class="mt-2 text-slate-600 text-sm flex-1">Activates before you board. No airport counter, no deposit, no Japanese address.</p>
             <a href="#esim" class="mt-4 text-red-600 font-semibold text-sm hover:underline">Compare plans →</a>
           </div>
-          <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm flex flex-col">
+          <div class="sgj-card bg-white p-5 rounded-2xl border border-slate-200 shadow-sm flex flex-col">
             <div class="text-2xl mb-2">🚐</div>
             <h3 class="font-bold text-slate-900">Airport transfer</h3>
             <p class="mt-2 text-slate-600 text-sm flex-1">Narita and Kansai are a long way out. A booked transfer beats decoding train options after a long flight.</p>
             <a href="#airporttransfer" class="mt-4 text-red-600 font-semibold text-sm hover:underline">Book a transfer →</a>
           </div>
-          <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm flex flex-col">
+          <div class="sgj-card bg-white p-5 rounded-2xl border border-slate-200 shadow-sm flex flex-col">
             <div class="text-2xl mb-2">🧳</div>
             <h3 class="font-bold text-slate-900">Luggage delivery</h3>
             <p class="mt-2 text-slate-600 text-sm flex-1">Send the big case ahead overnight. Japanese trains and stairs are not built for it.</p>
             <a href="#luggage" class="mt-4 text-red-600 font-semibold text-sm hover:underline">Send luggage ahead →</a>
           </div>
-          <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm flex flex-col">
+          <div class="sgj-card bg-white p-5 rounded-2xl border border-slate-200 shadow-sm flex flex-col">
             <div class="text-2xl mb-2">🛡️</div>
             <h3 class="font-bold text-slate-900">Travel insurance</h3>
             <p class="mt-2 text-slate-600 text-sm flex-1">Japanese healthcare is excellent and expensive without cover. Buy before departure.</p>

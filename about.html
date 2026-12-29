@@ -46,8 +46,9 @@
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <style> body { font-family: 'Inter', system-ui, sans-serif; } </style>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@400;500;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <style>/* typography moved to css/modern.css */</style>
+  <link rel="stylesheet" href="css/modern.css">
 
   <script src="js/config.js"></script>
   <script src="js/i18n.js"></script>
@@ -97,6 +98,9 @@
   </header>
 <main class="max-w-3xl mx-auto px-4 sm:px-6 py-12 flex-1">
     <h1 class="text-3xl sm:text-4xl font-extrabold mb-6">About Super Guide Japan</h1>
+    <div data-cover-photo class="my-6 rounded-3xl overflow-hidden border border-slate-200 shadow-md sgj-reveal aspect-[16/9] max-h-[380px]">
+      <img src="assets/images/living-tokyo.jpg" alt="Modern Tokyo neighborhood street at twilight" class="w-full h-full object-cover" loading="eager">
+    </div>
     <div class="space-y-6 text-slate-700 leading-relaxed">
       <p class="text-lg text-slate-600">At Super Guide Japan, our mission is to help travelers, international students, SSW workers, and long-term residents navigate Japan with clarity and confidence — in <strong>English, Japanese (日本語), Nepali (नेपाली), and Hindi (हिन्दी)</strong>.</p>
       <p>We understand firsthand how stressful language barriers, municipal forms, housing contracts, bank rejections, and visa renewals can feel. That is why every guide on this site is written to be step-by-step, honest about trade-offs, and practical enough to use right at the City Hall counter.</p>

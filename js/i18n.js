@@ -129,6 +129,14 @@ const translations = {
     "share-copy": "Copy link",
     "share-copied": "Copied!",
 
+    // Interactive Finder & Floating UI
+    "search-guides-ph": "Search guides (visa, Rakuten, Kyoto, housing, Rirekisho...)",
+    "filter-all": "All Guides",
+    "filter-living": "Living & Visas",
+    "filter-travel": "Travel",
+    "filter-culture": "Culture & Anime",
+    "float-help": "Need Help?",
+
     // Footer
     "footer-rights": "© 2026 superguidejapan.com. All rights reserved.",
     "footer-disclaimer": "Independent guide. Not affiliated with JR Group or Japan National Tourism Organization."
@@ -260,6 +268,14 @@ const translations = {
     "share-title": "このガイドを共有",
     "share-copy": "リンクをコピー",
     "share-copied": "コピーしました！",
+
+    // Interactive Finder & Floating UI
+    "search-guides-ph": "ガイドを検索（ビザ、楽天、京都、住居、履歴書...）",
+    "filter-all": "すべて",
+    "filter-living": "生活・ビザ",
+    "filter-travel": "旅行",
+    "filter-culture": "文化・アニメ",
+    "float-help": "無料相談",
 
     // Footer
     "footer-rights": "© 2026 superguidejapan.com. 無断複写・転載を禁じます。",
@@ -393,6 +409,14 @@ const translations = {
     "share-copy": "लिङ्क कपी गर्नुहोस्",
     "share-copied": "कपी भयो!",
 
+    // Interactive Finder & Floating UI
+    "search-guides-ph": "गाइड खोज्नुहोस् (भिसा, राकुटेन, क्योटो, आवास, रिरेकिसो...)",
+    "filter-all": "सबै गाइड",
+    "filter-living": "बसोबास र भिसा",
+    "filter-travel": "यात्रा",
+    "filter-culture": "संस्कृति र एनिमे",
+    "float-help": "सहयोग चाहियो?",
+
     // Footer
     "footer-rights": "© 2026 superguidejapan.com. सबै अधिकार सुरक्षित।",
     "footer-disclaimer": "स्वतन्त्र गाइड। JR समूह वा जापान राष्ट्रिय पर्यटन संगठनसँग सम्बद्ध छैन।"
@@ -524,6 +548,14 @@ const translations = {
     "share-title": "इस गाइड को शेयर करें",
     "share-copy": "लिंक कॉपी करें",
     "share-copied": "कॉपी हो गया!",
+
+    // Interactive Finder & Floating UI
+    "search-guides-ph": "गाइड खोजें (वीज़ा, राकुटेन, क्योटो, आवास, रिरेकिशो...)",
+    "filter-all": "सभी गाइड",
+    "filter-living": "रहन-सहन और वीज़ा",
+    "filter-travel": "यात्रा",
+    "filter-culture": "संस्कृति और एनीमे",
+    "float-help": "सहायता चाहिए?",
 
     // Footer
     "footer-rights": "© 2026 superguidejapan.com. सर्वाधिकार सुरक्षित।",

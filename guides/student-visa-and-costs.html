@@ -122,8 +122,9 @@
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <style> body { font-family: 'Inter', system-ui, sans-serif; } </style>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@400;500;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <style>/* typography moved to css/modern.css */</style>
+  <link rel="stylesheet" href="../css/modern.css">
 
   <script src="../js/config.js"></script>
   <script src="../js/i18n.js"></script>
@@ -174,6 +175,9 @@
 <main class="max-w-3xl mx-auto px-4 sm:px-6 py-12 flex-1">
     <nav aria-label="Breadcrumb" class="text-sm text-slate-500 mb-6"><a href="../index.html" class="hover:text-red-600">Home</a> <span class="mx-1">/</span> <a href="../index.html#hubs" class="hover:text-red-600">Guides</a> <span class="mx-1">/</span> <span class="text-slate-700">Student & SSW Visas</span></nav>
     <h1 class="text-3xl sm:text-4xl font-extrabold mb-6 leading-tight">Student Visa vs SSW Visa (特定技能) & Initial Costs</h1>
+    <div data-cover-photo class="my-6 rounded-3xl overflow-hidden border border-slate-200 shadow-md sgj-reveal aspect-[16/9] max-h-[380px]">
+      <img src="../assets/images/learn-study.jpg" alt="Sunlit Japanese study desk with notebook and tea" class="w-full h-full object-cover" loading="eager">
+    </div>
 
     <div class="space-y-10 mt-8">
       <section>
@@ -318,22 +322,22 @@
       <section>
         <h2 class="text-2xl font-bold text-slate-900 mb-4 border-b pb-2">Frequently Asked Questions</h2>
         <div class="space-y-4">
-          <div class="bg-white border border-slate-200 rounded-xl p-5">
-            <h3 class="font-bold text-slate-900">Can I work full-time on a Japan Student Visa?</h3>
-            <p class="text-sm text-slate-600 mt-2">No. With work permission (資格外活動許可), students may work up to 28 hours per week total across all jobs combined, and up to 40 hours per week during official long school breaks.</p>
-          </div>
-          <div class="bg-white border border-slate-200 rounded-xl p-5">
-            <h3 class="font-bold text-slate-900">How much money should I prepare for the first year as a student in Japan?</h3>
-            <p class="text-sm text-slate-600 mt-2">Plan roughly ¥1,200,000 to ¥1,800,000 including tuition, flights, housing move-in fees and initial living costs until part-time income stabilizes.</p>
-          </div>
-          <div class="bg-white border border-slate-200 rounded-xl p-5">
-            <h3 class="font-bold text-slate-900">What Japanese level is needed for the SSW visa?</h3>
-            <p class="text-sm text-slate-600 mt-2">Most SSW Type 1 industries require passing JLPT N4 or JFT-Basic plus the industry-specific skills test.</p>
-          </div>
-          <div class="bg-white border border-slate-200 rounded-xl p-5">
-            <h3 class="font-bold text-slate-900">Can I switch from a Student Visa to a Work or SSW Visa in Japan?</h3>
-            <p class="text-sm text-slate-600 mt-2">Yes, with a qualifying job offer and clean attendance, tax and 28-hour work record. File a Change of Status of Residence before your Student Visa expires.</p>
-          </div>
+          <details class="sgj-faq">
+            <summary>Can I work full-time on a Japan Student Visa?</summary>
+            <div class="sgj-faq-body">No. With work permission (資格外活動許可), students may work up to 28 hours per week total across all jobs combined, and up to 40 hours per week during official long school breaks.</div>
+          </details>
+          <details class="sgj-faq">
+            <summary>How much money should I prepare for the first year as a student in Japan?</summary>
+            <div class="sgj-faq-body">Plan roughly ¥1,200,000 to ¥1,800,000 including tuition, flights, housing move-in fees and initial living costs until part-time income stabilizes.</div>
+          </details>
+          <details class="sgj-faq">
+            <summary>What Japanese level is needed for the SSW visa?</summary>
+            <div class="sgj-faq-body">Most SSW Type 1 industries require passing JLPT N4 or JFT-Basic plus the industry-specific skills test.</div>
+          </details>
+          <details class="sgj-faq">
+            <summary>Can I switch from a Student Visa to a Work or SSW Visa in Japan?</summary>
+            <div class="sgj-faq-body">Yes, with a qualifying job offer and clean attendance, tax and 28-hour work record. File a Change of Status of Residence before your Student Visa expires.</div>
+          </details>
         </div>
       </section>
     </div>

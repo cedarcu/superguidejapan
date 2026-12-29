@@ -167,8 +167,9 @@
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <style> body { font-family: 'Inter', system-ui, sans-serif; } </style>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@400;500;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <style>/* typography moved to css/modern.css */</style>
+  <link rel="stylesheet" href="css/modern.css">
 
   <script src="js/config.js"></script>
   <script src="js/i18n.js"></script>
@@ -227,22 +228,38 @@
     </p>
   </div>
 
-  <main class="max-w-5xl mx-auto px-4 sm:px-6 py-12 flex-1">
-    <h1 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mb-4" data-i18n="svc-title">Professional Services &amp; Consultation</h1>
-    <p class="text-lg text-slate-600 mb-6 max-w-3xl" data-i18n="svc-desc">Expert help for foreigners navigating Japan's administrative, legal and professional systems. Transparent fixed prices — no hourly surprises.</p>
+  <main class="flex-1">
+    <section class="sgj-hero pt-16 pb-24 sm:pt-24 sm:pb-28 text-white">
+      <div class="sgj-hero-media">
+        <img src="assets/images/living-tokyo.jpg" alt="Inviting Tokyo neighborhood street at twilight" fetchpriority="high">
+      </div>
+      <div class="sgj-hero-scrim"></div>
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 text-center">
+        <div class="sgj-glass inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-xs font-semibold mb-5">
+          <span>🤝</span> <span data-i18n="hub-b-lang-note">Support available in English, 日本語, नेपाली and हिन्दी</span>
+        </div>
+        <h1 class="text-3xl sm:text-5xl font-extrabold text-white tracking-tight leading-tight drop-shadow-sm" data-i18n="svc-title">Professional Services &amp; Consultation</h1>
+        <p class="mt-4 text-lg text-slate-100 max-w-2xl mx-auto leading-relaxed drop-shadow-sm" data-i18n="svc-desc">Expert help for foreigners navigating Japan's administrative, legal and professional systems. Transparent fixed prices — no hourly surprises.</p>
+        <div class="mt-8 flex flex-wrap justify-center gap-3">
+          <a href="#request" class="bg-blue-600 hover:bg-blue-700 text-white font-bold px-7 py-3.5 rounded-xl transition shadow-lg" data-i18n="hub-b-cta">Request a Free Quote →</a>
+        </div>
+      </div>
+    </section>
 
-    <!-- Trust Strip -->
-    <div class="grid grid-cols-2 md:grid-cols-4 gap-3 mb-10">
-      <div class="bg-white border border-slate-200 rounded-xl px-4 py-3 text-sm font-semibold text-slate-800 flex items-center gap-2">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 py-12">
+
+    <!-- Floating Trust Strip -->
+    <div class="sgj-reveal -mt-20 relative z-20 grid grid-cols-2 md:grid-cols-4 gap-3 mb-12">
+      <div class="sgj-glass-light shadow-lg border border-slate-200 rounded-2xl px-4 py-3.5 text-sm font-semibold text-slate-800 flex items-center gap-2">
         <span>🌐</span> <span data-i18n="svc-trust-1">EN / 日本語 / नेपाली / हिन्दी</span>
       </div>
-      <div class="bg-white border border-slate-200 rounded-xl px-4 py-3 text-sm font-semibold text-slate-800 flex items-center gap-2">
+      <div class="sgj-glass-light shadow-lg border border-slate-200 rounded-2xl px-4 py-3.5 text-sm font-semibold text-slate-800 flex items-center gap-2">
         <span>💴</span> <span data-i18n="svc-trust-2">Fixed upfront prices</span>
       </div>
-      <div class="bg-white border border-slate-200 rounded-xl px-4 py-3 text-sm font-semibold text-slate-800 flex items-center gap-2">
+      <div class="sgj-glass-light shadow-lg border border-slate-200 rounded-2xl px-4 py-3.5 text-sm font-semibold text-slate-800 flex items-center gap-2">
         <span>⚡</span> <span data-i18n="svc-trust-3">Reply within 1 business day</span>
       </div>
-      <div class="bg-white border border-slate-200 rounded-xl px-4 py-3 text-sm font-semibold text-slate-800 flex items-center gap-2">
+      <div class="sgj-glass-light shadow-lg border border-slate-200 rounded-2xl px-4 py-3.5 text-sm font-semibold text-slate-800 flex items-center gap-2">
         <span>📝</span> <span data-i18n="svc-trust-4">Written quote before you pay</span>
       </div>
     </div>
@@ -250,7 +267,7 @@
     <!-- Fixed-price services -->
     <div class="grid md:grid-cols-2 gap-6 mb-14">
 
-      <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm flex flex-col">
+      <div class="sgj-card bg-white p-6 rounded-2xl border border-slate-200 shadow-sm flex flex-col">
         <h2 class="text-xl font-bold text-slate-900 flex items-center gap-2"><span>🛂</span> <span data-i18n="svc-1-title">Visa Documentation &amp; Review</span></h2>
         <p class="mt-3 text-slate-600 flex-1" data-i18n="svc-1-desc">Full document check and application preparation for Student, SSW (特定技能) and Work visas. We review every form against the current immigration checklist before you submit.</p>
         <ul class="mt-4 space-y-1 text-sm text-slate-600">
@@ -267,7 +284,7 @@
         </div>
       </div>
 
-      <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm flex flex-col">
+      <div class="sgj-card bg-white p-6 rounded-2xl border border-slate-200 shadow-sm flex flex-col">
         <h2 class="text-xl font-bold text-slate-900 flex items-center gap-2"><span>📝</span> <span data-i18n="svc-2-title">Certified Translation</span></h2>
         <p class="mt-3 text-slate-600 flex-1" data-i18n="svc-2-desc">Certified translation of legal documents, tax forms, birth and marriage certificates and academic transcripts — Nepali or English into Japanese, and back.</p>
         <ul class="mt-4 space-y-1 text-sm text-slate-600">
@@ -284,7 +301,7 @@
         </div>
       </div>
 
-      <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm flex flex-col">
+      <div class="sgj-card bg-white p-6 rounded-2xl border border-slate-200 shadow-sm flex flex-col">
         <h2 class="text-xl font-bold text-slate-900 flex items-center gap-2"><span>🪪</span> <span data-i18n="svc-3-title">Residence Card &amp; City Hall Support</span></h2>
         <p class="mt-3 text-slate-600 flex-1" data-i18n="svc-3-desc">Zairyu Card (在留カード) renewals and updates, address changes, National Health Insurance and pension registration. Accompaniment available in the Tokyo area.</p>
         <ul class="mt-4 space-y-1 text-sm text-slate-600">
@@ -301,7 +318,7 @@
         </div>
       </div>
 
-      <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm flex flex-col">
+      <div class="sgj-card bg-white p-6 rounded-2xl border border-slate-200 shadow-sm flex flex-col">
         <h2 class="text-xl font-bold text-slate-900 flex items-center gap-2"><span>💼</span> <span data-i18n="svc-4-title">Rirekisho &amp; Job Application Pack</span></h2>
         <p class="mt-3 text-slate-600 flex-1" data-i18n="svc-4-desc">A properly formatted Rirekisho (履歴書) and Shokumu Keirekisho (職務経歴書) written in natural business Japanese — the format Japanese recruiters actually expect.</p>
         <ul class="mt-4 space-y-1 text-sm text-slate-600">
@@ -345,15 +362,15 @@
     <section class="mb-14">
       <h2 class="text-2xl font-bold text-slate-900 mb-6" data-i18n="svc-how-title">How it works</h2>
       <div class="grid md:grid-cols-3 gap-5">
-        <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
+        <div class="sgj-card bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
           <h3 class="font-bold text-slate-900 mb-2" data-i18n="svc-step-1-title">1. Send your request</h3>
           <p class="text-sm text-slate-600" data-i18n="svc-step-1-desc">Pick a service below and share your visa type, deadline and question in English, Japanese, Nepali or Hindi.</p>
         </div>
-        <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
+        <div class="sgj-card bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
           <h3 class="font-bold text-slate-900 mb-2" data-i18n="svc-step-2-title">2. Confirm your written quote</h3>
           <p class="text-sm text-slate-600" data-i18n="svc-step-2-desc">We reply within one business day with the exact fixed price, checklist of documents and delivery date.</p>
         </div>
-        <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
+        <div class="sgj-card bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
           <h3 class="font-bold text-slate-900 mb-2" data-i18n="svc-step-3-title">3. Get it completed on time</h3>
           <p class="text-sm text-slate-600" data-i18n="svc-step-3-desc">No work starts and no fee is charged until you approve the quote. Support continues until handover.</p>
         </div>
@@ -420,29 +437,29 @@
     </div>
 
     <!-- Buyer FAQ -->
-    <section class="mb-10">
+    <section class="mb-10 sgj-reveal">
       <h2 class="text-2xl font-bold text-slate-900 mb-6" data-i18n="svc-faq-title">Frequently Asked Questions</h2>
-      <div class="space-y-4">
-        <div class="bg-white border border-slate-200 rounded-xl p-5">
-          <h3 class="font-bold text-slate-900" data-i18n="svc-faq-1-q">How fast do you reply to enquiries?</h3>
-          <p class="text-sm text-slate-600 mt-2" data-i18n="svc-faq-1-a">We reply within one business day by email (and WhatsApp or LINE if configured). Urgent translation or city hall requests should mention the deadline in the message.</p>
-        </div>
-        <div class="bg-white border border-slate-200 rounded-xl p-5">
-          <h3 class="font-bold text-slate-900" data-i18n="svc-faq-2-q">Which languages do you support?</h3>
-          <p class="text-sm text-slate-600 mt-2" data-i18n="svc-faq-2-a">We support English, Japanese (日本語), Nepali (नेपाली) and Hindi (हिन्दी). You can message us in the language you are most comfortable with.</p>
-        </div>
-        <div class="bg-white border border-slate-200 rounded-xl p-5">
-          <h3 class="font-bold text-slate-900" data-i18n="svc-faq-3-q">Do I have to pay before receiving a quote?</h3>
-          <p class="text-sm text-slate-600 mt-2" data-i18n="svc-faq-3-a">No. You always receive a written fixed-price quote and turnaround timeline first. Work begins only after you approve it.</p>
-        </div>
-        <div class="bg-white border border-slate-200 rounded-xl p-5">
-          <h3 class="font-bold text-slate-900" data-i18n="svc-faq-4-q">Do you help outside Tokyo?</h3>
-          <p class="text-sm text-slate-600 mt-2" data-i18n="svc-faq-4-a">Yes. Visa document review, certified translations, Rirekisho writing and monthly Settle-In Support are handled remotely anywhere in Japan and overseas. In-person city hall accompaniment is available in the Tokyo area.</p>
-        </div>
-        <div class="bg-white border border-slate-200 rounded-xl p-5">
-          <h3 class="font-bold text-slate-900" data-i18n="svc-faq-5-q">Are you licensed immigration lawyers (行政書士)?</h3>
-          <p class="text-sm text-slate-600 mt-2" data-i18n="svc-faq-5-a">No. We provide document preparation, translation, Rirekisho writing and administrative support. When a case requires legal representation or a licensed gyoseishoshi, we tell you clearly and refer you to one.</p>
-        </div>
+      <div class="space-y-3">
+        <details class="sgj-faq" open>
+          <summary data-i18n="svc-faq-1-q">How fast do you reply to enquiries?</summary>
+          <div class="sgj-faq-body" data-i18n="svc-faq-1-a">We reply within one business day by email (and WhatsApp or LINE if configured). Urgent translation or city hall requests should mention the deadline in the message.</div>
+        </details>
+        <details class="sgj-faq">
+          <summary data-i18n="svc-faq-2-q">Which languages do you support?</summary>
+          <div class="sgj-faq-body" data-i18n="svc-faq-2-a">We support English, Japanese (日本語), Nepali (नेपाली) and Hindi (हिन्दी). You can message us in the language you are most comfortable with.</div>
+        </details>
+        <details class="sgj-faq">
+          <summary data-i18n="svc-faq-3-q">Do I have to pay before receiving a quote?</summary>
+          <div class="sgj-faq-body" data-i18n="svc-faq-3-a">No. You always receive a written fixed-price quote and turnaround timeline first. Work begins only after you approve it.</div>
+        </details>
+        <details class="sgj-faq">
+          <summary data-i18n="svc-faq-4-q">Do you help outside Tokyo?</summary>
+          <div class="sgj-faq-body" data-i18n="svc-faq-4-a">Yes. Visa document review, certified translations, Rirekisho writing and monthly Settle-In Support are handled remotely anywhere in Japan and overseas. In-person city hall accompaniment is available in the Tokyo area.</div>
+        </details>
+        <details class="sgj-faq">
+          <summary data-i18n="svc-faq-5-q">Are you licensed immigration lawyers (行政書士)?</summary>
+          <div class="sgj-faq-body" data-i18n="svc-faq-5-a">No. We provide document preparation, translation, Rirekisho writing and administrative support. When a case requires legal representation or a licensed gyoseishoshi, we tell you clearly and refer you to one.</div>
+        </details>
       </div>
     </section>
 
@@ -451,6 +468,7 @@
       immigration lawyer (行政書士) or attorney, and nothing here is legal advice. Where a matter requires a licensed
       professional we will say so and refer you to one.
     </p>
+    </div>
   </main>
 
   <script>

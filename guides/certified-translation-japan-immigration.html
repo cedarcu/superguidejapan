@@ -121,8 +121,9 @@
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <style> body { font-family: 'Inter', system-ui, sans-serif; } </style>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@400;500;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <style>/* typography moved to css/modern.css */</style>
+  <link rel="stylesheet" href="../css/modern.css">
 
   <script src="../js/config.js"></script>
   <script src="../js/i18n.js"></script>
@@ -172,6 +173,9 @@
   <main class="max-w-3xl mx-auto px-4 sm:px-6 py-12 flex-1">
     <nav aria-label="Breadcrumb" class="text-sm text-slate-500 mb-6"><a href="../index.html" class="hover:text-red-600">Home</a> <span class="mx-1">/</span> <a href="../index.html#hubs" class="hover:text-red-600">Guides</a> <span class="mx-1">/</span> <span class="text-slate-700">Certified Translation</span></nav>
     <h1 class="text-3xl sm:text-4xl font-extrabold mb-4 leading-tight">Certified Translation for Japan Immigration &amp; City Hall</h1>
+    <div data-cover-photo class="my-6 rounded-3xl overflow-hidden border border-slate-200 shadow-md sgj-reveal aspect-[16/9] max-h-[380px]">
+      <img src="../assets/images/learn-study.jpg" alt="Minimalist Japanese desk with fountain pen and open notebook" class="w-full h-full object-cover" loading="eager">
+    </div>
     <p class="text-lg text-slate-600 mb-8 leading-relaxed">Whenever you submit a non-Japanese document to the Immigration Services Agency (出入国在留管理庁) or a Japanese City Hall — whether it is in Nepali, English or Hindi — a complete Japanese translation is mandatory. Here is what officials actually check so your filing is accepted on the first try.</p>
 
     <div class="space-y-10">
@@ -238,22 +242,22 @@
       <section>
         <h2 class="text-2xl font-bold text-slate-900 mb-4 border-b pb-2">Frequently Asked Questions</h2>
         <div class="space-y-4">
-          <div class="bg-white border border-slate-200 rounded-xl p-5">
-            <h3 class="font-bold text-slate-900">Does Japanese Immigration require a notary stamp on translated documents?</h3>
-            <p class="text-sm text-slate-600 mt-2">Usually no. Immigration and City Halls require a complete, accurate Japanese translation with the translator’s name, contact details, date, accuracy statement and signature or seal.</p>
-          </div>
-          <div class="bg-white border border-slate-200 rounded-xl p-5">
-            <h3 class="font-bold text-slate-900">Can I use Google Translate or AI for immigration certificates?</h3>
-            <p class="text-sm text-slate-600 mt-2">No. Raw machine translations often mistranslate Nepali BS dates, names, seals and legal wording, which leads to delays or extra-document notices.</p>
-          </div>
-          <div class="bg-white border border-slate-200 rounded-xl p-5">
-            <h3 class="font-bold text-slate-900">How long does certified translation usually take?</h3>
-            <p class="text-sm text-slate-600 mt-2">Standard turnaround is 3 business days for certificates and transcripts, with rush options available for urgent filings.</p>
-          </div>
-          <div class="bg-white border border-slate-200 rounded-xl p-5">
-            <h3 class="font-bold text-slate-900">What documents should I send for an accurate quote?</h3>
-            <p class="text-sm text-slate-600 mt-2">Clear scans/photos of every page (front and back if stamped), exact passport/Zairyu Card spellings, and your target submission deadline.</p>
-          </div>
+          <details class="sgj-faq">
+            <summary>Does Japanese Immigration require a notary stamp on translated documents?</summary>
+            <div class="sgj-faq-body">Usually no. Immigration and City Halls require a complete, accurate Japanese translation with the translator’s name, contact details, date, accuracy statement and signature or seal.</div>
+          </details>
+          <details class="sgj-faq">
+            <summary>Can I use Google Translate or AI for immigration certificates?</summary>
+            <div class="sgj-faq-body">No. Raw machine translations often mistranslate Nepali BS dates, names, seals and legal wording, which leads to delays or extra-document notices.</div>
+          </details>
+          <details class="sgj-faq">
+            <summary>How long does certified translation usually take?</summary>
+            <div class="sgj-faq-body">Standard turnaround is 3 business days for certificates and transcripts, with rush options available for urgent filings.</div>
+          </details>
+          <details class="sgj-faq">
+            <summary>What documents should I send for an accurate quote?</summary>
+            <div class="sgj-faq-body">Clear scans/photos of every page (front and back if stamped), exact passport/Zairyu Card spellings, and your target submission deadline.</div>
+          </details>
         </div>
       </section>
     </div>

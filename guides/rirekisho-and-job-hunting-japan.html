@@ -129,8 +129,9 @@
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <style> body { font-family: 'Inter', system-ui, sans-serif; } </style>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@400;500;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <style>/* typography moved to css/modern.css */</style>
+  <link rel="stylesheet" href="../css/modern.css">
 
   <script src="../js/config.js"></script>
   <script src="../js/i18n.js"></script>
@@ -180,6 +181,9 @@
   <main class="max-w-3xl mx-auto px-4 sm:px-6 py-12 flex-1">
     <nav aria-label="Breadcrumb" class="text-sm text-slate-500 mb-6"><a href="../index.html" class="hover:text-red-600">Home</a> <span class="mx-1">/</span> <a href="../index.html#hubs" class="hover:text-red-600">Guides</a> <span class="mx-1">/</span> <span class="text-slate-700">Rirekisho &amp; Job Hunting</span></nav>
     <h1 class="text-3xl sm:text-4xl font-extrabold mb-4 leading-tight">Rirekisho &amp; Shokumu Keirekisho Guide for Foreigners in Japan</h1>
+    <div data-cover-photo class="my-6 rounded-3xl overflow-hidden border border-slate-200 shadow-md sgj-reveal aspect-[16/9] max-h-[380px]">
+      <img src="../assets/images/earn-tokyo-night.jpg" alt="Tokyo modern business district skyline at twilight" class="w-full h-full object-cover" loading="eager">
+    </div>
     <p class="text-lg text-slate-600 mb-8 leading-relaxed">In Japan, even strong candidates get rejected before the interview if their application documents break local formatting rules. Here is how to prepare a Japanese <strong>Rirekisho (履歴書)</strong> and <strong>Shokumu Keirekisho (職務経歴書)</strong> that recruiters actually read.</p>
 
     <div class="space-y-10">
@@ -280,26 +284,26 @@
       <section>
         <h2 class="text-2xl font-bold text-slate-900 mb-4 border-b pb-2">Frequently Asked Questions</h2>
         <div class="space-y-4">
-          <div class="bg-white border border-slate-200 rounded-xl p-5">
-            <h3 class="font-bold text-slate-900">Do I need both a Rirekisho and a Shokumu Keirekisho?</h3>
-            <p class="text-sm text-slate-600 mt-2">For part-time (baito) jobs, a Rirekisho alone is normally enough. For full-time (seishain), contract (keiyaku) and mid-career roles, Japanese employers almost always require both documents.</p>
-          </div>
-          <div class="bg-white border border-slate-200 rounded-xl p-5">
-            <h3 class="font-bold text-slate-900">Should I use Western years or Japanese era years on a Rirekisho?</h3>
-            <p class="text-sm text-slate-600 mt-2">Either style works as long as you stay 100% consistent throughout the entire document. Never mix Western years and Reiwa/Heisei dates on the same resume.</p>
-          </div>
-          <div class="bg-white border border-slate-200 rounded-xl p-5">
-            <h3 class="font-bold text-slate-900">Should I write my visa status and JLPT level on a Japanese resume?</h3>
-            <p class="text-sm text-slate-600 mt-2">Yes. Put your JLPT/JFT score in the Licenses &amp; Qualifications section, and mention your current visa status and expiry date in the remarks section so recruiters know your work eligibility immediately.</p>
-          </div>
-          <div class="bg-white border border-slate-200 rounded-xl p-5">
-            <h3 class="font-bold text-slate-900">Can I submit a Rirekisho translated directly by AI?</h3>
-            <p class="text-sm text-slate-600 mt-2">Raw machine translation is easy for recruiters to spot because honorifics and job phrasing sound unnatural. Always have a fluent speaker edit your final copy before applying.</p>
-          </div>
-          <div class="bg-white border border-slate-200 rounded-xl p-5">
-            <h3 class="font-bold text-slate-900">What size photo is required for a Japanese Rirekisho?</h3>
-            <p class="text-sm text-slate-600 mt-2">Standard size is 30mm wide by 40mm tall (3×4 cm), taken within the last 3 months in business attire against a plain light background.</p>
-          </div>
+          <details class="sgj-faq">
+            <summary>Do I need both a Rirekisho and a Shokumu Keirekisho?</summary>
+            <div class="sgj-faq-body">For part-time (baito) jobs, a Rirekisho alone is normally enough. For full-time (seishain), contract (keiyaku) and mid-career roles, Japanese employers almost always require both documents.</div>
+          </details>
+          <details class="sgj-faq">
+            <summary>Should I use Western years or Japanese era years on a Rirekisho?</summary>
+            <div class="sgj-faq-body">Either style works as long as you stay 100% consistent throughout the entire document. Never mix Western years and Reiwa/Heisei dates on the same resume.</div>
+          </details>
+          <details class="sgj-faq">
+            <summary>Should I write my visa status and JLPT level on a Japanese resume?</summary>
+            <div class="sgj-faq-body">Yes. Put your JLPT/JFT score in the Licenses &amp; Qualifications section, and mention your current visa status and expiry date in the remarks section so recruiters know your work eligibility immediately.</div>
+          </details>
+          <details class="sgj-faq">
+            <summary>Can I submit a Rirekisho translated directly by AI?</summary>
+            <div class="sgj-faq-body">Raw machine translation is easy for recruiters to spot because honorifics and job phrasing sound unnatural. Always have a fluent speaker edit your final copy before applying.</div>
+          </details>
+          <details class="sgj-faq">
+            <summary>What size photo is required for a Japanese Rirekisho?</summary>
+            <div class="sgj-faq-body">Standard size is 30mm wide by 40mm tall (3×4 cm), taken within the last 3 months in business attire against a plain light background.</div>
+          </details>
         </div>
       </section>
     </div>

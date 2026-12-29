@@ -114,8 +114,9 @@
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <style> body { font-family: 'Inter', system-ui, sans-serif; } </style>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@400;500;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <style>/* typography moved to css/modern.css */</style>
+  <link rel="stylesheet" href="../css/modern.css">
 
   <script src="../js/config.js"></script>
   <script src="../js/i18n.js"></script>
@@ -232,18 +233,18 @@
       <section>
         <h2 class="text-2xl font-bold text-slate-900 mb-4 border-b pb-2">Frequently Asked Questions</h2>
         <div class="space-y-4">
-          <div class="bg-white border border-slate-200 rounded-xl p-5">
-            <h3 class="font-bold text-slate-900">Which Japanese bank accepts foreigners immediately after arrival?</h3>
-            <p class="text-sm text-slate-600 mt-2">Japan Post Bank (Yucho Bank) is the easiest choice during your first 6 months. Bring your passport, registered Zairyu Card and Japanese phone number.</p>
-          </div>
-          <div class="bg-white border border-slate-200 rounded-xl p-5">
-            <h3 class="font-bold text-slate-900">Can I get a Japanese phone number without a Japanese bank account?</h3>
-            <p class="text-sm text-slate-600 mt-2">Yes. Providers like GTN Mobile and Mobal accept foreign credit cards or convenience store payments and issue 070/080/090 numbers.</p>
-          </div>
-          <div class="bg-white border border-slate-200 rounded-xl p-5">
-            <h3 class="font-bold text-slate-900">Why do Japanese banks reject applications from foreigners?</h3>
-            <p class="text-sm text-slate-600 mt-2">Most rejections happen because of less than 6 months residency, unregistered addresses, mismatched katakana spellings or using an 050 IP number.</p>
-          </div>
+          <details class="sgj-faq">
+            <summary>Which Japanese bank accepts foreigners immediately after arrival?</summary>
+            <div class="sgj-faq-body">Japan Post Bank (Yucho Bank) is the easiest choice during your first 6 months. Bring your passport, registered Zairyu Card and Japanese phone number.</div>
+          </details>
+          <details class="sgj-faq">
+            <summary>Can I get a Japanese phone number without a Japanese bank account?</summary>
+            <div class="sgj-faq-body">Yes. Providers like GTN Mobile and Mobal accept foreign credit cards or convenience store payments and issue 070/080/090 numbers.</div>
+          </details>
+          <details class="sgj-faq">
+            <summary>Why do Japanese banks reject applications from foreigners?</summary>
+            <div class="sgj-faq-body">Most rejections happen because of less than 6 months residency, unregistered addresses, mismatched katakana spellings or using an 050 IP number.</div>
+          </details>
         </div>
       </section>
     </div>

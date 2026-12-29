@@ -178,8 +178,9 @@
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <style> body { font-family: 'Inter', system-ui, sans-serif; } </style>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@400;500;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <style>/* typography moved to css/modern.css */</style>
+  <link rel="stylesheet" href="css/modern.css">
 
   <script src="js/config.js"></script>
   <script src="js/i18n.js"></script>
@@ -231,28 +232,73 @@
   </header>
   <main class="flex-1">
 
-    <section class="bg-white border-b border-slate-200 py-14 sm:py-20">
+    <section class="sgj-hero py-16 sm:py-24 text-white">
+      <div class="sgj-hero-media">
+        <img src="assets/images/learn-study.jpg" alt="Sunlit minimalist Japanese study desk with open notebook, laptop and green tea" fetchpriority="high">
+      </div>
+      <div class="sgj-hero-scrim"></div>
       <div class="max-w-4xl mx-auto px-4 sm:px-6 text-center">
-        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-red-50 text-red-700 text-xs font-semibold mb-6">
+        <div class="sgj-glass inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-white text-xs font-semibold mb-6">
           <span>📚</span> <span>Japanese, and the AI tools that speed it up</span>
         </div>
-        <h1 class="text-4xl sm:text-5xl font-extrabold text-slate-900 tracking-tight leading-tight" data-i18n="learn-title">
+        <h1 class="text-4xl sm:text-5xl font-extrabold text-white tracking-tight leading-tight drop-shadow-sm" data-i18n="learn-title">
           Learn Japanese &amp; Work Smarter
         </h1>
-        <p class="mt-5 text-lg text-slate-600 max-w-2xl mx-auto leading-relaxed" data-i18n="learn-desc">
+        <p class="mt-5 text-lg text-slate-100 max-w-2xl mx-auto leading-relaxed drop-shadow-sm" data-i18n="learn-desc">
           The tools that actually move you from "I can read hiragana" to passing JLPT and holding a meeting — plus the AI tools worth paying for when Japanese is not your first language.
         </p>
-        <div class="mt-8 flex flex-wrap justify-center gap-3 text-sm">
-          <a href="#path" class="bg-slate-100 hover:bg-slate-200 text-slate-700 font-medium px-4 py-2 rounded-lg transition">Where to start</a>
-          <a href="#japanese" class="bg-slate-100 hover:bg-slate-200 text-slate-700 font-medium px-4 py-2 rounded-lg transition">Japanese platforms</a>
-          <a href="#tutors" class="bg-slate-100 hover:bg-slate-200 text-slate-700 font-medium px-4 py-2 rounded-lg transition">Tutors &amp; schools</a>
-          <a href="#ai" class="bg-slate-100 hover:bg-slate-200 text-slate-700 font-medium px-4 py-2 rounded-lg transition">AI tools</a>
-          <a href="#courses" class="bg-slate-100 hover:bg-slate-200 text-slate-700 font-medium px-4 py-2 rounded-lg transition">Courses</a>
+        <div class="mt-8 flex flex-wrap justify-center gap-2.5 text-sm">
+          <a href="#jlpt-planner" class="bg-red-600 hover:bg-red-700 text-white font-semibold px-4 py-2 rounded-full transition shadow-md">JLPT Study Planner</a>
+          <a href="#path" class="sgj-glass hover:bg-white/25 text-white font-medium px-4 py-2 rounded-full transition">Where to start</a>
+          <a href="#japanese" class="sgj-glass hover:bg-white/25 text-white font-medium px-4 py-2 rounded-full transition">Japanese platforms</a>
+          <a href="#tutors" class="sgj-glass hover:bg-white/25 text-white font-medium px-4 py-2 rounded-full transition">Tutors &amp; schools</a>
+          <a href="#ai" class="sgj-glass hover:bg-white/25 text-white font-medium px-4 py-2 rounded-full transition">AI tools</a>
+          <a href="#courses" class="sgj-glass hover:bg-white/25 text-white font-medium px-4 py-2 rounded-full transition">Courses</a>
         </div>
       </div>
     </section>
 
     <div class="max-w-6xl mx-auto px-4 sm:px-6 py-14">
+
+      <!-- ============ INTERACTIVE JLPT STUDY PLANNER ============ -->
+      <section id="jlpt-planner" data-jlpt-picker class="sgj-reveal mb-16 scroll-mt-20 bg-white border border-slate-200 rounded-3xl p-6 sm:p-9 shadow-sm">
+        <div class="inline-block bg-blue-50 text-blue-700 text-xs font-bold uppercase tracking-wide px-3 py-1 rounded-full mb-2">Interactive tool</div>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900">Build your daily JLPT routine</h2>
+        <p class="mt-1.5 text-sm text-slate-600">Select your current level to see a realistic daily split, timeline, and tool stack.</p>
+
+        <div class="mt-5 flex flex-wrap gap-2">
+          <button type="button" data-jlpt-level="kana" class="sgj-pill px-4 py-2 rounded-full border border-slate-200 text-xs font-bold bg-white text-slate-700">Zero / Kana</button>
+          <button type="button" data-jlpt-level="n5" class="sgj-pill is-active px-4 py-2 rounded-full border border-slate-200 text-xs font-bold">JLPT N5</button>
+          <button type="button" data-jlpt-level="n4" class="sgj-pill px-4 py-2 rounded-full border border-slate-200 text-xs font-bold bg-white text-slate-700">JLPT N4</button>
+          <button type="button" data-jlpt-level="n3" class="sgj-pill px-4 py-2 rounded-full border border-slate-200 text-xs font-bold bg-white text-slate-700">JLPT N3</button>
+          <button type="button" data-jlpt-level="n2" class="sgj-pill px-4 py-2 rounded-full border border-slate-200 text-xs font-bold bg-white text-slate-700">JLPT N2+</button>
+        </div>
+
+        <div class="mt-6 bg-slate-50 border border-slate-200 rounded-2xl p-6">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-4 border-b border-slate-200">
+            <h3 data-jlpt-title class="text-xl font-extrabold text-slate-900">JLPT N5 → N4</h3>
+            <span data-jlpt-timeline class="inline-block self-start bg-blue-100 text-blue-800 text-xs font-bold px-3 py-1 rounded-full">4–5 months (1–1.5 hrs/day)</span>
+          </div>
+          <div class="mt-4 grid md:grid-cols-3 gap-4 text-sm">
+            <div class="bg-white p-4 rounded-xl border border-slate-200">
+              <div class="text-xs font-bold text-red-600 uppercase">SRS &amp; Vocab</div>
+              <p data-jlpt-srs class="mt-1.5 text-slate-700">25 min/day (WaniKani + core 1,500 vocab)</p>
+            </div>
+            <div class="bg-white p-4 rounded-xl border border-slate-200">
+              <div class="text-xs font-bold text-blue-600 uppercase">Grammar Path</div>
+              <p data-jlpt-grammar class="mt-1.5 text-slate-700">30 min/day (Bunpro N4 path in order)</p>
+            </div>
+            <div class="bg-white p-4 rounded-xl border border-slate-200">
+              <div class="text-xs font-bold text-green-700 uppercase">Output &amp; Listening</div>
+              <p data-jlpt-speaking class="mt-1.5 text-slate-700">20 min/day (NHK Easy + 1× tutor session/week)</p>
+            </div>
+          </div>
+          <div class="mt-4 flex flex-wrap items-center gap-2 text-xs text-slate-600">
+            <span class="font-bold text-slate-800">Recommended stack:</span>
+            <span data-jlpt-tools class="bg-white border border-slate-200 px-3 py-1 rounded-full font-semibold text-slate-800">WaniKani · Bunpro · Preply</span>
+          </div>
+        </div>
+      </section>
 
       <!-- ============ WHERE TO START ============ -->
       <section id="path" class="mb-16 scroll-mt-20">
@@ -260,17 +306,17 @@
         <p class="mt-2 text-slate-600 max-w-3xl">Most people buy four apps and finish none. You need exactly three things running at once, and only one of them has to cost money.</p>
 
         <div class="mt-8 grid md:grid-cols-3 gap-6">
-          <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
+          <div class="sgj-card bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
             <div class="text-xs font-bold text-red-600 uppercase tracking-wide">Daily, 15 min</div>
             <h3 class="mt-2 text-lg font-bold text-slate-900">1. Kanji &amp; vocabulary</h3>
             <p class="mt-2 text-slate-600 text-sm">Spaced repetition, every single day. This is the part that compounds, and the part everyone skips. Anki is free and does the job; WaniKani does it for you with a fixed order.</p>
           </div>
-          <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
+          <div class="sgj-card bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
             <div class="text-xs font-bold text-red-600 uppercase tracking-wide">Weekly</div>
             <h3 class="mt-2 text-lg font-bold text-slate-900">2. Grammar, in order</h3>
             <p class="mt-2 text-slate-600 text-sm">Follow one structured path rather than grazing YouTube. Grammar is the part where a sequence genuinely matters — N5 patterns hold up N4 patterns.</p>
           </div>
-          <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
+          <div class="sgj-card bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
             <div class="text-xs font-bold text-red-600 uppercase tracking-wide">Weekly</div>
             <h3 class="mt-2 text-lg font-bold text-slate-900">3. Speaking to a person</h3>
             <p class="mt-2 text-slate-600 text-sm">An hour a week with a tutor beats ten hours of apps for output. Living in Japan does <em>not</em> do this for you — plenty of people manage years here without it.</p>
@@ -290,7 +336,7 @@
         <p class="mt-2 text-slate-600 max-w-3xl">Each of these does one job well. Running two that overlap is how people burn out.</p>
 
         <div class="mt-8 grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
-          <div class="bg-white p-6 rounded-2xl border-2 border-red-200 shadow-sm flex flex-col">
+          <div class="sgj-card bg-white p-6 rounded-2xl border-2 border-red-200 shadow-sm flex flex-col">
             <div class="flex items-center justify-between"><div class="text-3xl">🐊</div>
               <span class="text-xs font-bold bg-red-100 text-red-700 px-2.5 py-1 rounded-full">Kanji</span></div>
             <h3 class="mt-3 text-lg font-bold text-slate-900">WaniKani</h3>
@@ -298,7 +344,7 @@
             <a href="#wanikani" class="mt-5 bg-red-600 text-white text-center font-semibold px-5 py-2.5 rounded-lg hover:bg-red-700 transition text-sm">Try WaniKani →</a>
           </div>
 
-          <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm flex flex-col">
+          <div class="sgj-card bg-white p-6 rounded-2xl border border-slate-200 shadow-sm flex flex-col">
             <div class="flex items-center justify-between"><div class="text-3xl">📐</div>
               <span class="text-xs font-bold bg-slate-100 text-slate-600 px-2.5 py-1 rounded-full">Grammar</span></div>
             <h3 class="mt-3 text-lg font-bold text-slate-900">Bunpro</h3>
@@ -306,7 +352,7 @@
             <a href="#bunpro" class="mt-5 bg-slate-900 text-white text-center font-semibold px-5 py-2.5 rounded-lg hover:bg-slate-800 transition text-sm">Try Bunpro →</a>
           </div>
 
-          <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm flex flex-col">
+          <div class="sgj-card bg-white p-6 rounded-2xl border border-slate-200 shadow-sm flex flex-col">
             <div class="flex items-center justify-between"><div class="text-3xl">🎧</div>
               <span class="text-xs font-bold bg-slate-100 text-slate-600 px-2.5 py-1 rounded-full">Listening</span></div>
             <h3 class="mt-3 text-lg font-bold text-slate-900">JapanesePod101</h3>
@@ -314,7 +360,7 @@
             <a href="#japanesepod" class="mt-5 bg-slate-900 text-white text-center font-semibold px-5 py-2.5 rounded-lg hover:bg-slate-800 transition text-sm">Browse lessons →</a>
           </div>
 
-          <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm flex flex-col">
+          <div class="sgj-card bg-white p-6 rounded-2xl border border-slate-200 shadow-sm flex flex-col">
             <div class="flex items-center justify-between"><div class="text-3xl">📕</div>
               <span class="text-xs font-bold bg-slate-100 text-slate-600 px-2.5 py-1 rounded-full">JLPT</span></div>
             <h3 class="mt-3 text-lg font-bold text-slate-900">JLPT textbooks</h3>
@@ -322,7 +368,7 @@
             <a href="#jlptbooks" class="mt-5 bg-slate-900 text-white text-center font-semibold px-5 py-2.5 rounded-lg hover:bg-slate-800 transition text-sm">Find textbooks →</a>
           </div>
 
-          <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm flex flex-col">
+          <div class="sgj-card bg-white p-6 rounded-2xl border border-slate-200 shadow-sm flex flex-col">
             <div class="flex items-center justify-between"><div class="text-3xl">🆓</div>
               <span class="text-xs font-bold bg-green-100 text-green-700 px-2.5 py-1 rounded-full">Free</span></div>
             <h3 class="mt-3 text-lg font-bold text-slate-900">Anki</h3>
@@ -330,7 +376,7 @@
             <p class="mt-5 text-xs text-slate-500">apps.ankiweb.net — free on desktop and Android, paid on iOS.</p>
           </div>
 
-          <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm flex flex-col">
+          <div class="sgj-card bg-white p-6 rounded-2xl border border-slate-200 shadow-sm flex flex-col">
             <div class="flex items-center justify-between"><div class="text-3xl">🈶</div>
               <span class="text-xs font-bold bg-slate-100 text-slate-600 px-2.5 py-1 rounded-full">Reading</span></div>
             <h3 class="mt-3 text-lg font-bold text-slate-900">Graded reading</h3>
@@ -346,19 +392,19 @@
         <p class="mt-2 text-slate-600 max-w-3xl">The fastest single upgrade to your Japanese, and the one people put off longest.</p>
 
         <div class="mt-8 grid md:grid-cols-3 gap-6">
-          <div class="bg-white p-6 rounded-2xl border-2 border-red-200 shadow-sm flex flex-col">
+          <div class="sgj-card bg-white p-6 rounded-2xl border-2 border-red-200 shadow-sm flex flex-col">
             <div class="text-3xl mb-3">💬</div>
             <h3 class="text-lg font-bold text-slate-900">italki</h3>
             <p class="mt-2 text-slate-600 text-sm flex-1">The largest pool of Japanese tutors, from qualified teachers to cheaper conversation partners. Book single lessons, so you can try five tutors before committing to one.</p>
             <a href="#italki" class="mt-5 bg-red-600 text-white text-center font-semibold px-5 py-2.5 rounded-lg hover:bg-red-700 transition text-sm">Find a tutor →</a>
           </div>
-          <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm flex flex-col">
+          <div class="sgj-card bg-white p-6 rounded-2xl border border-slate-200 shadow-sm flex flex-col">
             <div class="text-3xl mb-3">🎓</div>
             <h3 class="text-lg font-bold text-slate-900">Preply</h3>
             <p class="mt-2 text-slate-600 text-sm flex-1">Similar model, often stronger on structured lesson plans if you want someone to drive the curriculum rather than just talk.</p>
             <a href="#preply" class="mt-5 bg-slate-900 text-white text-center font-semibold px-5 py-2.5 rounded-lg hover:bg-slate-800 transition text-sm">Browse tutors →</a>
           </div>
-          <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm flex flex-col">
+          <div class="sgj-card bg-white p-6 rounded-2xl border border-slate-200 shadow-sm flex flex-col">
             <div class="text-3xl mb-3">🏫</div>
             <h3 class="text-lg font-bold text-slate-900">Language school in Japan</h3>
             <p class="mt-2 text-slate-600 text-sm flex-1">Full-time study on a student visa. Go! Go! Nihon places you in an accredited school and handles the application at no cost to you.</p>
@@ -380,37 +426,37 @@
         <p class="mt-2 text-slate-600 max-w-3xl">Living in Japan in a second language means reading contracts, tax letters and job ads you only half understand. These are the tools that close that gap.</p>
 
         <div class="mt-8 grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
-          <div class="bg-white p-6 rounded-2xl border-2 border-red-200 shadow-sm flex flex-col">
+          <div class="sgj-card bg-white p-6 rounded-2xl border-2 border-red-200 shadow-sm flex flex-col">
             <div class="text-3xl mb-3">🤖</div>
             <h3 class="text-lg font-bold text-slate-900">Claude</h3>
             <p class="mt-2 text-slate-600 text-sm flex-1">Strong at long Japanese documents — paste a rental contract or a letter from the ward office and ask what you are agreeing to. Good at explaining <em>why</em> a sentence works, which is what you need when studying.</p>
             <a href="#claudeai" class="mt-5 bg-red-600 text-white text-center font-semibold px-5 py-2.5 rounded-lg hover:bg-red-700 transition text-sm">Try Claude →</a>
           </div>
-          <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm flex flex-col">
+          <div class="sgj-card bg-white p-6 rounded-2xl border border-slate-200 shadow-sm flex flex-col">
             <div class="text-3xl mb-3">💭</div>
             <h3 class="text-lg font-bold text-slate-900">ChatGPT</h3>
             <p class="mt-2 text-slate-600 text-sm flex-1">Voice mode makes a patient, endlessly available conversation partner. Not a substitute for a tutor, but excellent for rehearsing before a real conversation.</p>
             <a href="#chatgpt" class="mt-5 bg-slate-900 text-white text-center font-semibold px-5 py-2.5 rounded-lg hover:bg-slate-800 transition text-sm">Try ChatGPT →</a>
           </div>
-          <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm flex flex-col">
+          <div class="sgj-card bg-white p-6 rounded-2xl border border-slate-200 shadow-sm flex flex-col">
             <div class="text-3xl mb-3">🌐</div>
             <h3 class="text-lg font-bold text-slate-900">DeepL</h3>
             <p class="mt-2 text-slate-600 text-sm flex-1">Still the most natural Japanese↔English machine translation, and it translates whole PDFs and Word files with formatting intact — which matters for official documents.</p>
             <a href="#deepl" class="mt-5 bg-slate-900 text-white text-center font-semibold px-5 py-2.5 rounded-lg hover:bg-slate-800 transition text-sm">Try DeepL →</a>
           </div>
-          <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm flex flex-col">
+          <div class="sgj-card bg-white p-6 rounded-2xl border border-slate-200 shadow-sm flex flex-col">
             <div class="text-3xl mb-3">🔎</div>
             <h3 class="text-lg font-bold text-slate-900">Perplexity</h3>
             <p class="mt-2 text-slate-600 text-sm flex-1">Answers with sources attached. Useful for Japanese bureaucracy questions where you want to see the actual government page rather than trust a summary.</p>
             <a href="#perplexity" class="mt-5 bg-slate-900 text-white text-center font-semibold px-5 py-2.5 rounded-lg hover:bg-slate-800 transition text-sm">Try Perplexity →</a>
           </div>
-          <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm flex flex-col">
+          <div class="sgj-card bg-white p-6 rounded-2xl border border-slate-200 shadow-sm flex flex-col">
             <div class="text-3xl mb-3">📓</div>
             <h3 class="text-lg font-bold text-slate-900">Notion</h3>
             <p class="mt-2 text-slate-600 text-sm flex-1">Somewhere to keep the paper trail — visa dates, contract scans, vocabulary notes. The renewal reminder you set today saves a panic in two years.</p>
             <a href="#notionai" class="mt-5 bg-slate-900 text-white text-center font-semibold px-5 py-2.5 rounded-lg hover:bg-slate-800 transition text-sm">Try Notion →</a>
           </div>
-          <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm flex flex-col">
+          <div class="sgj-card bg-white p-6 rounded-2xl border border-slate-200 shadow-sm flex flex-col">
             <div class="text-3xl mb-3">✍️</div>
             <h3 class="text-lg font-bold text-slate-900">Grammarly</h3>
             <p class="mt-2 text-slate-600 text-sm flex-1">If English is also not your first language, this matters for job applications — many Japan roles are advertised and interviewed in English.</p>
@@ -429,13 +475,13 @@
         <p class="mt-2 text-slate-600 max-w-3xl">Language alone rarely changes your salary in Japan. Language plus a marketable skill does.</p>
 
         <div class="mt-8 grid sm:grid-cols-2 gap-6">
-          <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm flex flex-col">
+          <div class="sgj-card bg-white p-6 rounded-2xl border border-slate-200 shadow-sm flex flex-col">
             <div class="text-3xl mb-3">🎓</div>
             <h3 class="text-lg font-bold text-slate-900">Coursera</h3>
             <p class="mt-2 text-slate-600 text-sm flex-1">University and industry certificates that carry weight on a Japanese resume, where formal qualifications are taken seriously. Financial aid is available on most courses.</p>
             <a href="#coursera" class="mt-5 bg-slate-900 text-white text-center font-semibold px-5 py-2.5 rounded-lg hover:bg-slate-800 transition text-sm">Browse Coursera →</a>
           </div>
-          <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm flex flex-col">
+          <div class="sgj-card bg-white p-6 rounded-2xl border border-slate-200 shadow-sm flex flex-col">
             <div class="text-3xl mb-3">🛠️</div>
             <h3 class="text-lg font-bold text-slate-900">Udemy</h3>
             <p class="mt-2 text-slate-600 text-sm flex-1">Practical, project-based courses. Never pay full price — Udemy runs sales constantly, and a course listed at ¥15,000 is usually ¥2,000 within a fortnight.</p>
@@ -446,6 +492,25 @@
         <div class="mt-6 bg-slate-100 border border-slate-200 rounded-xl p-5 flex flex-col sm:flex-row sm:items-center gap-4">
           <p class="text-sm text-slate-700 flex-1">Got the skills and need the Japanese-format resume? We write Rirekisho and Shokumu Keirekisho in natural business Japanese.</p>
           <a href="services.html" class="bg-slate-900 text-white font-semibold px-5 py-2.5 rounded-lg hover:bg-slate-800 transition text-sm text-center whitespace-nowrap">Resume writing →</a>
+        </div>
+      </section>
+
+      <!-- Interactive FAQ Accordion matching FAQPage JSON-LD -->
+      <section class="sgj-reveal mb-14">
+        <h2 class="text-2xl font-bold text-slate-900 mb-5">Frequently Asked Questions</h2>
+        <div class="space-y-3">
+          <details class="sgj-faq" open>
+            <summary>What is the best way to start learning Japanese?</summary>
+            <div class="sgj-faq-body">Run three things at once: daily spaced-repetition for kanji and vocabulary, one structured grammar path followed in order, and roughly an hour a week speaking with a tutor. Apps alone rarely produce output.</div>
+          </details>
+          <details class="sgj-faq">
+            <summary>Can I use AI to translate documents for Japanese immigration?</summary>
+            <div class="sgj-faq-body">No. AI translation is excellent for understanding a document and unsuitable for producing one an official body will accept. Anything submitted to immigration, a city hall or a court needs a certified human translation.</div>
+          </details>
+          <details class="sgj-faq">
+            <summary>How long before the JLPT should I start studying?</summary>
+            <div class="sgj-faq-body">About four months of focused preparation is typical for moving up one level. The exam is held in July and December, so working backwards puts the start in March or August.</div>
+          </details>
         </div>
       </section>
 
